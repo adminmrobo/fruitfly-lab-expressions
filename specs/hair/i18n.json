@@ -1,0 +1,1117 @@
+{
+ "version": "1.2",
+ "date": "2026-11-30",
+ "note": "hair.json의 한국어 글자를 외국어판 hair.{lang}.html이 바꿔 보여 줄 때 쓰는 번역. 키는 hair.json의 ID·한국어 묶음 이름.",
+ "langs": {
+  "en": {
+   "ui": {
+    "front": "Front",
+    "back": "Back",
+    "source": "Source",
+    "sheet": "Sheet",
+    "copy": "Copy sheet prompt"
+   },
+   "groups": {
+    "풀어 내림": "Loose",
+    "하프 업": "Half-up",
+    "포니테일": "Ponytails",
+    "땋기·트위스트": "Braids & twists",
+    "액세서리": "Accessory",
+    "업스타일": "Updos",
+    "짧은 머리": "Short hair"
+   },
+   "styles": {
+    "H00": {
+     "name": "Canon hair (default)",
+     "use": "Base for all expressions and motions"
+    },
+    "H01": {
+     "name": "Half-up curls",
+     "use": "Interviews·talks"
+    },
+    "H02": {
+     "name": "Low ponytail",
+     "use": "Presentations·formal scenes"
+    },
+    "H03": {
+     "name": "Wavy ponytail",
+     "use": "Experiments·active scenes"
+    },
+    "H04": {
+     "name": "Side ponytail",
+     "use": "Playful scenes"
+    },
+    "H05": {
+     "name": "High twin ponytails",
+     "use": "Matches·cheering"
+    },
+    "H06": {
+     "name": "Loose side twist",
+     "use": "Calm conversations"
+    },
+    "H07": {
+     "name": "Side rope braid",
+     "use": "Note-taking·organizing"
+    },
+    "H08": {
+     "name": "Twin braids",
+     "use": "Trips·picnics"
+    },
+    "H09": {
+     "name": "Braided half-up",
+     "use": "Events·celebrations"
+    },
+    "H10": {
+     "name": "Medium waves",
+     "use": "Rest·lounge"
+    },
+    "H11": {
+     "name": "Loose & flowing",
+     "use": "Wind·outdoor scenes"
+    },
+    "H12": {
+     "name": "Top accessory",
+     "use": "Events·photos"
+    },
+    "H13": {
+     "name": "Ribbon half-up",
+     "use": "Celebrations·presentations"
+    },
+    "H14": {
+     "name": "French twist",
+     "use": "Formal occasions"
+    },
+    "H15": {
+     "name": "Tucked updo (kururinpa)",
+     "use": "Lab work"
+    },
+    "H16": {
+     "name": "Side chignon",
+     "use": "Official events"
+    },
+    "H17": {
+     "name": "Full bun",
+     "use": "Exercise·gym"
+    },
+    "H18": {
+     "name": "Top knot",
+     "use": "All-nighters·busy scenes"
+    },
+    "H19": {
+     "name": "Braided bun",
+     "use": "Events·outfit changes"
+    },
+    "H20": {
+     "name": "Wolf cut",
+     "use": "Adventure·active scenes"
+    },
+    "H21": {
+     "name": "Asymmetric short bob",
+     "use": "Mood change·fresh start"
+    },
+    "H22": {
+     "name": "Messy low bun",
+     "use": "After work·breaks"
+    },
+    "H23": {
+     "name": "Twisted updo",
+     "use": "Formal occasions"
+    },
+    "H24": {
+     "name": "Half-up twin tails",
+     "use": "Festivals·cheering"
+    },
+    "H25": {
+     "name": "Low twin tails",
+     "use": "Picnics·everyday"
+    },
+    "H26": {
+     "name": "Loose drill twin tails",
+     "use": "Stage·parties"
+    },
+    "H27": {
+     "name": "Braided headband",
+     "use": "Photos·outings"
+    },
+    "H28": {
+     "name": "Fishtail braid",
+     "use": "Calm note-taking·organizing"
+    },
+    "H29": {
+     "name": "High ponytail",
+     "use": "Exercise·getting ready to present"
+    }
+   },
+   "characters": {
+    "haru": {
+     "name": "Haru",
+     "keep": "Pink with navy-streak two-tone (thick navy streak down the middle of the bangs, navy streak down the middle of the back hair), small ahoge, blue eyes, lavender hoodie + white lab coat",
+     "rules": [
+      "The two buns are Haru's signature, so they **may stay** in other H too (decided 2026-11-12) — buns showing with half-up, ponytail, braid and accessory styles is normal. Updos (H14–H19) follow their own shape.",
+      "Even when tied or braided, the **navy streak must continue into the tail or braid**.",
+      "Keep the ahoge in every H.",
+      "Hair ties and ribbons are navy or lavender.",
+      "H20–H29 (v1.1): keep **the two buns and the ahoge** in short hair (H20·H21) and the braided headband (H27). Only H22 messy low bun lets the buns down. H24 turns the buns into two small tails; H29 is tied at the crown just behind the buns."
+     ]
+    },
+    "sia": {
+     "name": "Sia",
+     "keep": "Black hair, side-swept bangs + two thin strands framing the face, gray eyes, silver earrings, black maid dress + large gray bow",
+     "rules": [
+      "To tell her apart from Moa: **white frills and maid headbands are banned in every H**.",
+      "H that need accessories (H05·H12·H13) use only gray or charcoal — H12 uses **a small gray clip** instead of a headband.",
+      "Show the silver earrings in updos (H14–H19).",
+      "The bangs part on the same side in every image.",
+      "H20–H29 (v1.1): the braided headband (H27) is hair itself, so it does not clash with the frilled-headband ban. In H21 the bob is longer on the side the bangs sweep to; updos (H22·H23) and H29 high ponytail show the silver earrings."
+     ]
+    },
+    "moa": {
+     "name": "Moa",
+     "keep": "Ash-beige hair, neat bangs, white frilled headband + white ribbon on the left, amber eyes, cardigan + plaid ribbon tie",
+     "rules": [
+      "**Keep the white frilled headband in every H** (in maid clothes). Only the suit (M16) goes without it.",
+      "H02 low ponytail is tied with **a pink scrunchie**, same as her suit hairstyle.",
+      "Hair ties and ribbons are pink or white.",
+      "The base spec's 'no ponytail' applies only to images with no H set.",
+      "H20–H29 (v1.1): in H27 the braid sits **right behind the frilled headband**. Keep the headband and the white ribbon on the left in short hair too; H29 high ponytail is tied with a pink scrunchie."
+     ]
+    }
+   },
+   "guide_types": {
+    "G1": {
+     "name": "Setting sheet",
+     "desc": "One full-body rear view (hair length and flow) + one side-profile bust + two face close-ups with different expressions. See on one page how the hair falls over the shoulders and back."
+    },
+    "G2": {
+     "name": "Change sketch",
+     "desc": "Four-panel sketch — ① the moment of tying the H29 high ponytail (side view, hair tie in the mouth) ② H21 bob ③ H00 canon hair brushed aside ④ H07 side braid. Shows the same person changing only her hair."
+    }
+   }
+  },
+  "ja": {
+   "ui": {
+    "front": "前",
+    "back": "後ろ",
+    "source": "出典",
+    "sheet": "生成シート",
+    "copy": "シートのプロンプトをコピー"
+   },
+   "groups": {
+    "풀어 내림": "おろし髪",
+    "하프 업": "ハーフアップ",
+    "포니테일": "ポニーテール",
+    "땋기·트위스트": "編み込み・ねじり",
+    "액세서리": "アクセサリー",
+    "업스타일": "アップスタイル",
+    "짧은 머리": "ショートヘア"
+   },
+   "styles": {
+    "H00": {
+     "name": "正本（基本の髪）",
+     "use": "すべての表情・動作の基本"
+    },
+    "H01": {
+     "name": "ハーフアップカール",
+     "use": "インタビュー・対談"
+    },
+    "H02": {
+     "name": "ローポニーテール",
+     "use": "発表・スーツの場面"
+    },
+    "H03": {
+     "name": "ウェーブポニー",
+     "use": "実験・活動的な場面"
+    },
+    "H04": {
+     "name": "サイドポニーテール",
+     "use": "いたずらな場面"
+    },
+    "H05": {
+     "name": "ハイツインテール",
+     "use": "対戦・応援"
+    },
+    "H06": {
+     "name": "ルーズサイドツイスト",
+     "use": "落ち着いた会話"
+    },
+    "H07": {
+     "name": "サイドロープ編み",
+     "use": "記録・整理の場面"
+    },
+    "H08": {
+     "name": "ツイン三つ編み",
+     "use": "合宿・ピクニック"
+    },
+    "H09": {
+     "name": "ハーフアップ編み込み",
+     "use": "イベント・お祝い"
+    },
+    "H10": {
+     "name": "ミディアムウェーブ",
+     "use": "休憩・ラウンジ"
+    },
+    "H11": {
+     "name": "ルーズ＆フローイング",
+     "use": "風・屋外の場面"
+    },
+    "H12": {
+     "name": "トップアクセサリー",
+     "use": "イベント・写真"
+    },
+    "H13": {
+     "name": "リボンハーフアップ",
+     "use": "お祝い・発表会"
+    },
+    "H14": {
+     "name": "フレンチツイスト",
+     "use": "改まった場"
+    },
+    "H15": {
+     "name": "くるりんぱアップ",
+     "use": "実験室作業"
+    },
+    "H16": {
+     "name": "サイドシニヨン",
+     "use": "公式行事"
+    },
+    "H17": {
+     "name": "フルお団子",
+     "use": "運動・トレーニング室"
+    },
+    "H18": {
+     "name": "トップノット",
+     "use": "徹夜・忙しい場面"
+    },
+    "H19": {
+     "name": "編み込みお団子",
+     "use": "イベント・衣装替え"
+    },
+    "H20": {
+     "name": "ウルフカット",
+     "use": "冒険・活動的な場面"
+    },
+    "H21": {
+     "name": "アシンメトリーボブ",
+     "use": "気分転換・新しいスタート"
+    },
+    "H22": {
+     "name": "ローメッシーバン",
+     "use": "退勤・休み時間"
+    },
+    "H23": {
+     "name": "ツイストアップ",
+     "use": "改まった場"
+    },
+    "H24": {
+     "name": "ツーサイドアップ",
+     "use": "お祭り・応援"
+    },
+    "H25": {
+     "name": "ローツインテール",
+     "use": "ピクニック・日常"
+    },
+    "H26": {
+     "name": "ゆるドリルツインテール",
+     "use": "舞台・パーティー"
+    },
+    "H27": {
+     "name": "編み込みカチューシャ",
+     "use": "写真・お出かけ"
+    },
+    "H28": {
+     "name": "フィッシュボーン編み",
+     "use": "落ち着いた記録・整理"
+    },
+    "H29": {
+     "name": "ハイポニーテール",
+     "use": "運動・発表の準備"
+    }
+   },
+   "characters": {
+    "haru": {
+     "name": "ハル",
+     "keep": "ピンク＋紺のメッシュのツートン（前髪の真ん中に太い紺のライン、後ろ髪の真ん中にも紺のライン）、小さなアホ毛、青い目、ラベンダーのパーカー＋白衣",
+     "rules": [
+      "お団子2つはハルのトレードマークなので、他のHでも**残してよい**（2026-11-12決定）— ハーフアップ・ポニーテール・編み込み・アクセサリーでお団子が一緒に見えても正常。アップスタイル（H14〜H19）はその髪型に従う。",
+      "結んだり編んだりした髪でも、**紺のラインが毛先・編んだ束の中まで続いて**見えること。",
+      "アホ毛はすべてのHで残す。",
+      "ヘアゴム・リボンは紺かラベンダー。",
+      "H20〜H29（v1.1）: ショート（H20・H21）と編み込みカチューシャ（H27）でも**お団子2つとアホ毛を残す**。H22ローメッシーバンだけお団子をほどいて下でまとめる。H24はお団子を小さな2本の毛束に変えたもの、H29はお団子のすぐ後ろの頭頂で結ぶ。"
+     ]
+    },
+    "sia": {
+     "name": "シア",
+     "keep": "黒髪、横に流した前髪＋顔の横の細い2本の毛束、グレーの目、銀のイヤリング、黒のメイドワンピース＋グレーの大きなリボン",
+     "rules": [
+      "モアと区別するため、**白いフリル・メイドのカチューシャはどのHでも禁止**。",
+      "飾りが必要なH（H05・H12・H13）はグレー・チャコールのみ — H12はカチューシャの代わりに**小さなグレーのクリップ**。",
+      "アップスタイル（H14〜H19）では銀のイヤリングが見えるように。",
+      "前髪の分け目はすべての絵で同じ側。",
+      "H20〜H29（v1.1）: 編み込みカチューシャ（H27）は髪そのものなのでフリルのカチューシャ禁止とぶつからない。H21ボブは前髪が流れる側を長く、アップ（H22・H23）とH29ハイポニーは銀のイヤリングが見えるように。"
+     ]
+    },
+    "moa": {
+     "name": "モア",
+     "keep": "アッシュベージュの髪、そろえた前髪、白いフリルのカチューシャ＋左側の白いリボン、琥珀色の目、カーディガン＋チェックのリボンタイ",
+     "rules": [
+      "**白いフリルのカチューシャはすべてのHで残す**（メイド服のとき）。スーツ（M16）のときだけなし。",
+      "H02ローポニーテールはスーツの髪型と同じく**ピンクのシュシュ**で結ぶ。",
+      "ヘアゴム・リボンはピンクか白。",
+      "基本仕様の「ポニーテール禁止」は、Hを指定しない絵にだけ当てはまる。",
+      "H20〜H29（v1.1）: H27は編んだ毛束を**フリルのカチューシャのすぐ後ろ**に置く。ショートでもカチューシャと左の白いリボンを残し、H29ハイポニーはピンクのシュシュで結ぶ。"
+     ]
+    }
+   },
+   "guide_types": {
+    "G1": {
+     "name": "設定シート型",
+     "desc": "全身の後ろ姿1（髪の長さ・流れ）＋横顔の上半身1＋顔のアップ2（違う表情）。髪が肩・背中にどう落ちるかを一枚で見る。"
+    },
+    "G2": {
+     "name": "変身スケッチ型",
+     "desc": "4コマスケッチ — ① H29ハイポニーを結ぶ瞬間（ヘアゴムを口にくわえた横顔）② H21ボブ ③ H00正本を手でかき上げる ④ H07サイドの三つ編み。同じ人が髪だけ変える流れを見せる。"
+    }
+   }
+  },
+  "zh": {
+   "ui": {
+    "front": "正面",
+    "back": "背面",
+    "source": "出处",
+    "sheet": "生成图纸",
+    "copy": "复制图纸提示词"
+   },
+   "groups": {
+    "풀어 내림": "披发",
+    "하프 업": "半扎发",
+    "포니테일": "马尾",
+    "땋기·트위스트": "编发·拧发",
+    "액세서리": "发饰",
+    "업스타일": "盘发",
+    "짧은 머리": "短发"
+   },
+   "styles": {
+    "H00": {
+     "name": "标准发型（基本）",
+     "use": "所有表情与动作的基础"
+    },
+    "H01": {
+     "name": "半扎卷发",
+     "use": "采访·对谈"
+    },
+    "H02": {
+     "name": "低马尾",
+     "use": "发表·正装场景"
+    },
+    "H03": {
+     "name": "波浪马尾",
+     "use": "实验·活泼场景"
+    },
+    "H04": {
+     "name": "侧马尾",
+     "use": "调皮场景"
+    },
+    "H05": {
+     "name": "高双马尾",
+     "use": "对战·应援"
+    },
+    "H06": {
+     "name": "松散侧拧发",
+     "use": "平静的对话"
+    },
+    "H07": {
+     "name": "侧绳编发",
+     "use": "记录·整理场景"
+    },
+    "H08": {
+     "name": "双麻花辫",
+     "use": "集训·郊游"
+    },
+    "H09": {
+     "name": "半扎编发",
+     "use": "活动·庆祝"
+    },
+    "H10": {
+     "name": "中长波浪",
+     "use": "休息·休息室"
+    },
+    "H11": {
+     "name": "自然飘逸",
+     "use": "风·户外场景"
+    },
+    "H12": {
+     "name": "头顶发饰",
+     "use": "活动·拍照"
+    },
+    "H13": {
+     "name": "蝴蝶结半扎",
+     "use": "庆祝·发表会"
+    },
+    "H14": {
+     "name": "法式盘发",
+     "use": "正式场合"
+    },
+    "H15": {
+     "name": "内翻盘发",
+     "use": "实验室工作"
+    },
+    "H16": {
+     "name": "侧发髻",
+     "use": "正式活动"
+    },
+    "H17": {
+     "name": "全盘丸子头",
+     "use": "运动·健身房"
+    },
+    "H18": {
+     "name": "头顶发髻",
+     "use": "通宵·忙碌场景"
+    },
+    "H19": {
+     "name": "编发丸子头",
+     "use": "活动·换装"
+    },
+    "H20": {
+     "name": "狼尾剪",
+     "use": "冒险·活泼场景"
+    },
+    "H21": {
+     "name": "不对称短波波头",
+     "use": "换心情·新开始"
+    },
+    "H22": {
+     "name": "低位凌乱丸子头",
+     "use": "下班·休息时间"
+    },
+    "H23": {
+     "name": "拧发盘发",
+     "use": "正式场合"
+    },
+    "H24": {
+     "name": "双侧半扎",
+     "use": "节日·应援"
+    },
+    "H25": {
+     "name": "低双马尾",
+     "use": "郊游·日常"
+    },
+    "H26": {
+     "name": "松散螺旋双马尾",
+     "use": "舞台·派对"
+    },
+    "H27": {
+     "name": "编发发箍",
+     "use": "拍照·外出"
+    },
+    "H28": {
+     "name": "鱼骨辫",
+     "use": "安静的记录·整理"
+    },
+    "H29": {
+     "name": "高马尾",
+     "use": "运动·准备发表"
+    }
+   },
+   "characters": {
+    "haru": {
+     "name": "小夏",
+     "keep": "粉色加藏青挑染的双色（刘海正中一道粗藏青线，后发正中一道藏青线），小呆毛，蓝眼睛，薰衣草色连帽衫＋白大褂",
+     "rules": [
+      "两个丸子头是小夏的标志，在其他H中也**可以保留**（2026-11-12确定）——半扎、马尾、编发、发饰中同时看到丸子头属正常。盘发（H14~H19）按其发型处理。",
+      "即使扎起或编起，**藏青线也要延续到发尾·辫子里**。",
+      "所有H都保留呆毛。",
+      "发绳·丝带用藏青或薰衣草色。",
+      "H20~H29（v1.1）：短发（H20·H21）和编发发箍（H27）也**保留两个丸子头和呆毛**。只有H22低位凌乱丸子头把丸子拆开在下方收拢。H24是把丸子头换成两束小发尾，H29在丸子头正后方的头顶扎起。"
+     ]
+    },
+    "sia": {
+     "name": "西娅",
+     "keep": "黑发，侧分刘海＋脸侧两缕细发，灰色眼睛，银耳环，黑色女仆连衣裙＋灰色大蝴蝶结",
+     "rules": [
+      "为与茉雅区分：**任何H都禁止白色荷叶边·女仆发箍**。",
+      "需要发饰的H（H05·H12·H13）只用灰色·炭灰色——H12用**灰色小发夹**代替发箍。",
+      "盘发（H14~H19）要露出银耳环。",
+      "所有图中刘海分向保持同一侧。",
+      "H20~H29（v1.1）：编发发箍（H27）本身是头发，不与荷叶边发箍禁令冲突。H21波波头在刘海偏向的一侧更长，盘发（H22·H23）与H29高马尾要露出银耳环。"
+     ]
+    },
+    "moa": {
+     "name": "茉雅",
+     "keep": "灰米色头发，整齐的刘海，白色荷叶边发箍＋左侧白丝带，琥珀色眼睛，开衫＋格纹蝴蝶结领带",
+     "rules": [
+      "**所有H都保留白色荷叶边发箍**（穿女仆装时）。只有正装（M16）时不戴。",
+      "H02低马尾与正装发型一样，用**粉色发圈**扎。",
+      "发绳·丝带用粉色或白色。",
+      "基本规格中的“禁止马尾”只适用于未指定H的图。",
+      "H20~H29（v1.1）：H27把辫子放在**荷叶边发箍正后方**。短发也保留发箍和左侧白丝带，H29高马尾用粉色发圈扎。"
+     ]
+    }
+   },
+   "guide_types": {
+    "G1": {
+     "name": "设定图型",
+     "desc": "全身背影1（头发长度·走向）＋侧面半身1＋脸部特写2（不同表情）。一张图看清头发如何落到肩背。"
+    },
+    "G2": {
+     "name": "变身速写型",
+     "desc": "四格速写——① 扎H29高马尾的瞬间（嘴里叼着发绳的侧脸）② H21波波头 ③ 用手拨开H00标准发型 ④ H07侧编辫。展示同一个人只换发型的过程。"
+    }
+   }
+  },
+  "ru": {
+   "ui": {
+    "front": "Спереди",
+    "back": "Сзади",
+    "source": "Источник",
+    "sheet": "Лист",
+    "copy": "Копировать промпт листа"
+   },
+   "groups": {
+    "풀어 내림": "Распущенные",
+    "하프 업": "Полусобранные",
+    "포니테일": "Хвосты",
+    "땋기·트위스트": "Косы и жгуты",
+    "액세서리": "Аксессуары",
+    "업스타일": "Собранные причёски",
+    "짧은 머리": "Короткие"
+   },
+   "styles": {
+    "H00": {
+     "name": "Эталон (базовая причёска)",
+     "use": "Основа для всех эмоций и движений"
+    },
+    "H01": {
+     "name": "Полусобранные локоны",
+     "use": "Интервью·беседы"
+    },
+    "H02": {
+     "name": "Низкий хвост",
+     "use": "Выступления·деловые сцены"
+    },
+    "H03": {
+     "name": "Хвост с волнами",
+     "use": "Эксперименты·активные сцены"
+    },
+    "H04": {
+     "name": "Боковой хвост",
+     "use": "Озорные сцены"
+    },
+    "H05": {
+     "name": "Высокие два хвоста",
+     "use": "Поединки·поддержка"
+    },
+    "H06": {
+     "name": "Свободный боковой жгут",
+     "use": "Спокойные разговоры"
+    },
+    "H07": {
+     "name": "Боковая коса-жгут",
+     "use": "Записи·наведение порядка"
+    },
+    "H08": {
+     "name": "Две косы",
+     "use": "Поездки·пикники"
+    },
+    "H09": {
+     "name": "Полусобранные с косой",
+     "use": "События·праздники"
+    },
+    "H10": {
+     "name": "Средние волны",
+     "use": "Отдых·лаунж"
+    },
+    "H11": {
+     "name": "Свободные и струящиеся",
+     "use": "Ветер·сцены на улице"
+    },
+    "H12": {
+     "name": "Аксессуар на макушке",
+     "use": "События·фото"
+    },
+    "H13": {
+     "name": "Полусобранные с лентой",
+     "use": "Праздники·выступления"
+    },
+    "H14": {
+     "name": "Французский жгут",
+     "use": "Официальные случаи"
+    },
+    "H15": {
+     "name": "Подвёрнутая причёска",
+     "use": "Работа в лаборатории"
+    },
+    "H16": {
+     "name": "Боковой шиньон",
+     "use": "Официальные мероприятия"
+    },
+    "H17": {
+     "name": "Пучок",
+     "use": "Спорт·тренажёрный зал"
+    },
+    "H18": {
+     "name": "Пучок на макушке",
+     "use": "Бессонная ночь·суета"
+    },
+    "H19": {
+     "name": "Пучок из косы",
+     "use": "События·смена наряда"
+    },
+    "H20": {
+     "name": "Стрижка «волк»",
+     "use": "Приключения·активные сцены"
+    },
+    "H21": {
+     "name": "Асимметричное каре",
+     "use": "Смена настроения·новое начало"
+    },
+    "H22": {
+     "name": "Небрежный низкий пучок",
+     "use": "После работы·перерыв"
+    },
+    "H23": {
+     "name": "Причёска из жгутов",
+     "use": "Официальные случаи"
+    },
+    "H24": {
+     "name": "Полусобранные два хвостика",
+     "use": "Фестивали·поддержка"
+    },
+    "H25": {
+     "name": "Низкие два хвоста",
+     "use": "Пикники·будни"
+    },
+    "H26": {
+     "name": "Свободные хвосты-спирали",
+     "use": "Сцена·вечеринки"
+    },
+    "H27": {
+     "name": "Коса-ободок",
+     "use": "Фото·прогулки"
+    },
+    "H28": {
+     "name": "Коса «рыбий хвост»",
+     "use": "Спокойные записи·порядок"
+    },
+    "H29": {
+     "name": "Высокий хвост",
+     "use": "Спорт·подготовка к выступлению"
+    }
+   },
+   "characters": {
+    "haru": {
+     "name": "Хару",
+     "keep": "Розовые волосы с тёмно-синими прядями (широкая прядь посередине чёлки и прядь посередине затылка), маленькая «антенна», голубые глаза, лавандовое худи + белый халат",
+     "rules": [
+      "Два пучка — фирменный знак Хару, их **можно оставлять** и в других H (решено 2026-11-12): пучки вместе с полусобранными, хвостами, косами и аксессуарами — норма. Собранные причёски (H14–H19) следуют своей форме.",
+      "Даже в хвосте или косе **тёмно-синяя прядь должна продолжаться в хвост или косу**.",
+      "«Антенну» сохранять во всех H.",
+      "Резинки и ленты — тёмно-синие или лавандовые.",
+      "H20–H29 (v1.1): в коротких (H20·H21) и с косой-ободком (H27) **сохранять два пучка и «антенну»**. Только в H22 пучки распускаются и собираются внизу. H24 — пучки превращены в два хвостика, H29 завязан на макушке сразу за пучками."
+     ]
+    },
+    "sia": {
+     "name": "Сия",
+     "keep": "Чёрные волосы, чёлка набок + две тонкие пряди у лица, серые глаза, серебряные серьги, чёрное платье горничной + большой серый бант",
+     "rules": [
+      "Чтобы отличать от Моа: **белые оборки и ободок горничной запрещены во всех H**.",
+      "Если нужен аксессуар (H05·H12·H13) — только серый или угольный; в H12 **маленькая серая заколка** вместо ободка.",
+      "В собранных причёсках (H14–H19) серебряные серьги должны быть видны.",
+      "Пробор чёлки на одной и той же стороне во всех рисунках.",
+      "H20–H29 (v1.1): коса-ободок (H27) — это сами волосы, поэтому запрет на ободок с оборками не нарушается. В H21 каре длиннее с той стороны, куда уходит чёлка; в собранных (H22·H23) и H29 видны серебряные серьги."
+     ]
+    },
+    "moa": {
+     "name": "Моа",
+     "keep": "Пепельно-бежевые волосы, ровная чёлка, белый ободок с оборками + белая лента слева, янтарные глаза, кардиган + клетчатый бант",
+     "rules": [
+      "**Белый ободок с оборками сохраняется во всех H** (в форме горничной). Без него — только в костюме (M16).",
+      "H02 низкий хвост завязан **розовой резинкой-скранчи**, как в костюме.",
+      "Резинки и ленты — розовые или белые.",
+      "Запрет «никаких хвостов» из базовой спецификации действует только для рисунков без H.",
+      "H20–H29 (v1.1): в H27 коса лежит **сразу за ободком с оборками**. В коротких тоже сохранять ободок и белую ленту слева; H29 высокий хвост — с розовой скранчи."
+     ]
+    }
+   },
+   "guide_types": {
+    "G1": {
+     "name": "Лист настроек",
+     "desc": "Один вид со спины в полный рост (длина и ход волос) + профиль по грудь + два крупных плана лица с разными эмоциями. На одном листе видно, как волосы ложатся на плечи и спину."
+    },
+    "G2": {
+     "name": "Скетч смены причёски",
+     "desc": "Скетч из 4 кадров — ① момент, когда завязывают высокий хвост H29 (профиль, резинка во рту) ② каре H21 ③ эталон H00, откинутый рукой ④ боковая коса H07. Один и тот же человек меняет только причёску."
+    }
+   }
+  },
+  "uz": {
+   "ui": {
+    "front": "Old",
+    "back": "Orqa",
+    "source": "Manba",
+    "sheet": "Varaq",
+    "copy": "Varaq promptini nusxalash"
+   },
+   "groups": {
+    "풀어 내림": "Yoyiq soch",
+    "하프 업": "Yarim yigʻma",
+    "포니테일": "Dumcha soch",
+    "땋기·트위스트": "Oʻrim va burama",
+    "액세서리": "Aksessuar",
+    "업스타일": "Yigʻma soch",
+    "짧은 머리": "Qisqa soch"
+   },
+   "styles": {
+    "H00": {
+     "name": "Asosiy soch (standart)",
+     "use": "Barcha ifoda va harakatlar asosi"
+    },
+    "H01": {
+     "name": "Yarim yigʻma jingalak",
+     "use": "Intervyu·suhbat"
+    },
+    "H02": {
+     "name": "Past dumcha",
+     "use": "Taqdimot·rasmiy sahna"
+    },
+    "H03": {
+     "name": "Toʻlqinli dumcha",
+     "use": "Tajriba·faol sahna"
+    },
+    "H04": {
+     "name": "Yon dumcha",
+     "use": "Shoʻx sahna"
+    },
+    "H05": {
+     "name": "Baland qoʻsh dumcha",
+     "use": "Bellashuv·qoʻllab-quvvatlash"
+    },
+    "H06": {
+     "name": "Boʻsh yon burama",
+     "use": "Xotirjam suhbat"
+    },
+    "H07": {
+     "name": "Yon arqon oʻrim",
+     "use": "Yozib olish·tartiblash"
+    },
+    "H08": {
+     "name": "Qoʻsh oʻrim",
+     "use": "Sayohat·piknik"
+    },
+    "H09": {
+     "name": "Oʻrimli yarim yigʻma",
+     "use": "Tadbir·bayram"
+    },
+    "H10": {
+     "name": "Oʻrta toʻlqin",
+     "use": "Dam olish·lounge"
+    },
+    "H11": {
+     "name": "Erkin va oqqan",
+     "use": "Shamol·ochiq havo"
+    },
+    "H12": {
+     "name": "Tepa aksessuar",
+     "use": "Tadbir·surat"
+    },
+    "H13": {
+     "name": "Lentali yarim yigʻma",
+     "use": "Bayram·taqdimot"
+    },
+    "H14": {
+     "name": "Fransuz buramasi",
+     "use": "Rasmiy davra"
+    },
+    "H15": {
+     "name": "Ichkariga qayrilgan yigʻma",
+     "use": "Laboratoriya ishi"
+    },
+    "H16": {
+     "name": "Yon tugun",
+     "use": "Rasmiy tadbir"
+    },
+    "H17": {
+     "name": "Toʻliq tugun",
+     "use": "Sport·trenajor zali"
+    },
+    "H18": {
+     "name": "Tepa tugun",
+     "use": "Tun boʻyi ish·band sahna"
+    },
+    "H19": {
+     "name": "Oʻrimli tugun",
+     "use": "Tadbir·kiyim almashtirish"
+    },
+    "H20": {
+     "name": "Boʻri soch turmagi (wolf cut)",
+     "use": "Sarguzasht·faol sahna"
+    },
+    "H21": {
+     "name": "Asimmetrik kalta bob",
+     "use": "Kayfiyat almashuvi·yangi boshlanish"
+    },
+    "H22": {
+     "name": "Tartibsiz past tugun",
+     "use": "Ishdan keyin·tanaffus"
+    },
+    "H23": {
+     "name": "Burama yigʻma",
+     "use": "Rasmiy davra"
+    },
+    "H24": {
+     "name": "Yarim yigʻma qoʻsh dumcha",
+     "use": "Festival·qoʻllab-quvvatlash"
+    },
+    "H25": {
+     "name": "Past qoʻsh dumcha",
+     "use": "Piknik·kundalik"
+    },
+    "H26": {
+     "name": "Boʻsh spiral qoʻsh dumcha",
+     "use": "Sahna·bazm"
+    },
+    "H27": {
+     "name": "Oʻrim bosh tasma",
+     "use": "Surat·sayr"
+    },
+    "H28": {
+     "name": "Baliq dumi oʻrim",
+     "use": "Xotirjam yozuv·tartib"
+    },
+    "H29": {
+     "name": "Baland dumcha",
+     "use": "Sport·taqdimotga tayyorgarlik"
+    }
+   },
+   "characters": {
+    "haru": {
+     "name": "Haru",
+     "keep": "Pushti va toʻq koʻk tolali ikki rang (pechak oʻrtasida qalin toʻq koʻk tola, orqa soch oʻrtasida ham), kichik tik tola, koʻk koʻzlar, lavanda xudi + oq laboratoriya xalati",
+     "rules": [
+      "Ikki tugun — Haruning belgisi, shuning uchun boshqa H larda ham **qoldirsa boʻladi** (2026-11-12 qaror) — yarim yigʻma, dumcha, oʻrim va aksessuarda tugunlar koʻrinishi odatiy. Yigʻma sochlar (H14–H19) oʻz shakliga amal qiladi.",
+      "Bogʻlangan yoki oʻrilgan sochda ham **toʻq koʻk tola dum yoki oʻrim ichiga davom etib** koʻrinishi kerak.",
+      "Tik tola barcha H larda saqlanadi.",
+      "Soch rezinkasi va lentalar toʻq koʻk yoki lavanda rangda.",
+      "H20–H29 (v1.1): qisqa soch (H20·H21) va oʻrim bosh tasmada (H27) ham **ikki tugun va tik tolani qoldiring**. Faqat H22 da tugunlar yechilib pastda yigʻiladi. H24 — tugunlar ikki kichik dumchaga aylangan, H29 tugunlarning darhol orqasida tepada bogʻlanadi."
+     ]
+    },
+    "sia": {
+     "name": "Sia",
+     "keep": "Qora soch, yonga taralgan pechak + yuz yonida ikki ingichka tola, kulrang koʻzlar, kumush sirgʻalar, qora xizmatchi koʻylagi + katta kulrang bant",
+     "rules": [
+      "Moadan farqlash uchun: **oq burma va xizmatchi bosh tasmasi hech bir H da mumkin emas**.",
+      "Aksessuar kerak boʻlgan H (H05·H12·H13) faqat kulrang yoki koʻmir rangda — H12 da bosh tasma oʻrniga **kichik kulrang qisqich**.",
+      "Yigʻma sochlarda (H14–H19) kumush sirgʻalar koʻrinsin.",
+      "Pechak ayirmasi barcha rasmlarda bir tomonda.",
+      "H20–H29 (v1.1): oʻrim bosh tasma (H27) sochning oʻzi, shuning uchun burmali tasma taqiqiga zid emas. H21 bob pechak ketgan tomonda uzunroq; yigʻma (H22·H23) va H29 baland dumchada kumush sirgʻalar koʻrinsin."
+     ]
+    },
+    "moa": {
+     "name": "Moa",
+     "keep": "Kulrang-bej soch, tekis pechak, oq burmali bosh tasma + chap tomonda oq lenta, qahrabo koʻzlar, kardigan + katakli lenta galstuk",
+     "rules": [
+      "**Oq burmali bosh tasma barcha H larda qoladi** (xizmatchi kiyimida). Faqat kostyumda (M16) yoʻq.",
+      "H02 past dumcha kostyumdagi kabi **pushti skranchi** bilan bogʻlanadi.",
+      "Soch rezinkasi va lentalar pushti yoki oq.",
+      "Asosiy spetsifikatsiyadagi «dumcha mumkin emas» faqat H belgilanmagan rasmlarga tegishli.",
+      "H20–H29 (v1.1): H27 da oʻrim **burmali bosh tasmaning darhol orqasida** turadi. Qisqa sochda ham tasma va chapdagi oq lenta qoladi; H29 baland dumcha pushti skranchi bilan bogʻlanadi."
+     ]
+    }
+   },
+   "guide_types": {
+    "G1": {
+     "name": "Sozlama varagʻi",
+     "desc": "Butun boʻy orqa koʻrinish 1 (soch uzunligi va oqimi) + yon profil koʻkrakkacha 1 + turli ifodali yuz yaqindan 2. Soch yelka va belga qanday tushishini bitta varaqda koʻring."
+    },
+    "G2": {
+     "name": "Oʻzgarish eskizi",
+     "desc": "4 kadrli eskiz — ① H29 baland dumchani bogʻlash lahzasi (rezinka ogʻizda, yon koʻrinish) ② H21 bob ③ H00 asosiy sochni qoʻl bilan surish ④ H07 yon oʻrim. Bitta odam faqat sochini oʻzgartirishini koʻrsatadi."
+    }
+   }
+  },
+  "vi": {
+   "ui": {
+    "front": "Trước",
+    "back": "Sau",
+    "source": "Nguồn",
+    "sheet": "Tờ tạo",
+    "copy": "Sao chép prompt tờ"
+   },
+   "groups": {
+    "풀어 내림": "Tóc xõa",
+    "하프 업": "Buộc nửa đầu",
+    "포니테일": "Đuôi ngựa",
+    "땋기·트위스트": "Tết·xoắn",
+    "액세서리": "Phụ kiện",
+    "업스타일": "Tóc búi",
+    "짧은 머리": "Tóc ngắn"
+   },
+   "styles": {
+    "H00": {
+     "name": "Tóc chuẩn (mặc định)",
+     "use": "Nền cho mọi biểu cảm và động tác"
+    },
+    "H01": {
+     "name": "Nửa đầu uốn xoăn",
+     "use": "Phỏng vấn·trò chuyện"
+    },
+    "H02": {
+     "name": "Đuôi ngựa thấp",
+     "use": "Thuyết trình·cảnh trang trọng"
+    },
+    "H03": {
+     "name": "Đuôi ngựa gợn sóng",
+     "use": "Thí nghiệm·cảnh năng động"
+    },
+    "H04": {
+     "name": "Đuôi ngựa lệch",
+     "use": "Cảnh tinh nghịch"
+    },
+    "H05": {
+     "name": "Hai đuôi ngựa cao",
+     "use": "Thi đấu·cổ vũ"
+    },
+    "H06": {
+     "name": "Xoắn lệch lỏng",
+     "use": "Trò chuyện điềm tĩnh"
+    },
+    "H07": {
+     "name": "Tết thừng lệch",
+     "use": "Ghi chép·sắp xếp"
+    },
+    "H08": {
+     "name": "Hai bím tóc",
+     "use": "Dã ngoại·đi chơi"
+    },
+    "H09": {
+     "name": "Nửa đầu tết",
+     "use": "Sự kiện·chúc mừng"
+    },
+    "H10": {
+     "name": "Sóng dài vừa",
+     "use": "Nghỉ ngơi·phòng chờ"
+    },
+    "H11": {
+     "name": "Buông tự nhiên",
+     "use": "Gió·cảnh ngoài trời"
+    },
+    "H12": {
+     "name": "Phụ kiện đỉnh đầu",
+     "use": "Sự kiện·chụp ảnh"
+    },
+    "H13": {
+     "name": "Nửa đầu thắt nơ",
+     "use": "Chúc mừng·buổi trình bày"
+    },
+    "H14": {
+     "name": "Búi xoắn kiểu Pháp",
+     "use": "Dịp trang trọng"
+    },
+    "H15": {
+     "name": "Búi lộn vòng",
+     "use": "Làm việc phòng thí nghiệm"
+    },
+    "H16": {
+     "name": "Búi lệch",
+     "use": "Sự kiện chính thức"
+    },
+    "H17": {
+     "name": "Búi tròn",
+     "use": "Thể thao·phòng tập"
+    },
+    "H18": {
+     "name": "Búi đỉnh đầu",
+     "use": "Thức trắng·cảnh bận rộn"
+    },
+    "H19": {
+     "name": "Búi tết",
+     "use": "Sự kiện·thay trang phục"
+    },
+    "H20": {
+     "name": "Tóc wolf cut",
+     "use": "Phiêu lưu·cảnh năng động"
+    },
+    "H21": {
+     "name": "Tóc bob ngắn lệch",
+     "use": "Đổi gió·khởi đầu mới"
+    },
+    "H22": {
+     "name": "Búi thấp rối",
+     "use": "Tan làm·giờ nghỉ"
+    },
+    "H23": {
+     "name": "Búi xoắn",
+     "use": "Dịp trang trọng"
+    },
+    "H24": {
+     "name": "Hai chùm nửa đầu",
+     "use": "Lễ hội·cổ vũ"
+    },
+    "H25": {
+     "name": "Hai đuôi thấp",
+     "use": "Dã ngoại·thường ngày"
+    },
+    "H26": {
+     "name": "Hai đuôi xoắn lò xo lỏng",
+     "use": "Sân khấu·tiệc"
+    },
+    "H27": {
+     "name": "Tết vòng cài",
+     "use": "Chụp ảnh·đi chơi"
+    },
+    "H28": {
+     "name": "Tết đuôi cá",
+     "use": "Ghi chép·sắp xếp điềm tĩnh"
+    },
+    "H29": {
+     "name": "Đuôi ngựa cao",
+     "use": "Thể thao·chuẩn bị thuyết trình"
+    }
+   },
+   "characters": {
+    "haru": {
+     "name": "Haru",
+     "keep": "Tóc hồng hai tông với vệt xanh navy (vệt navy dày giữa mái, vệt navy giữa tóc sau), sợi tóc vểnh nhỏ, mắt xanh, áo hoodie oải hương + áo blouse trắng",
+     "rules": [
+      "Hai búi tóc là dấu hiệu riêng của Haru nên **được giữ lại** ở các H khác (chốt 2026-11-12) — búi xuất hiện cùng kiểu nửa đầu, đuôi ngựa, tết hay phụ kiện là bình thường. Kiểu búi (H14–H19) theo hình dạng riêng.",
+      "Kể cả khi buộc hay tết, **vệt navy phải chạy tiếp vào đuôi tóc hoặc bím tóc**.",
+      "Giữ sợi tóc vểnh ở mọi H.",
+      "Dây buộc và ruy băng màu navy hoặc oải hương.",
+      "H20–H29 (v1.1): tóc ngắn (H20·H21) và tết vòng cài (H27) vẫn **giữ hai búi và sợi tóc vểnh**. Chỉ H22 tháo búi gom xuống thấp. H24 biến hai búi thành hai chùm nhỏ, H29 buộc ở đỉnh đầu ngay sau hai búi."
+     ]
+    },
+    "sia": {
+     "name": "Sia",
+     "keep": "Tóc đen, mái rẽ lệch + hai lọn mảnh hai bên mặt, mắt xám, khuyên tai bạc, váy hầu gái đen + nơ xám lớn",
+     "rules": [
+      "Để phân biệt với Moa: **cấm viền bèo trắng và băng đô hầu gái ở mọi H**.",
+      "H cần phụ kiện (H05·H12·H13) chỉ dùng xám hoặc xám than — H12 dùng **kẹp xám nhỏ** thay băng đô.",
+      "Ở kiểu búi (H14–H19) phải thấy khuyên tai bạc.",
+      "Đường rẽ mái cùng một phía ở mọi hình.",
+      "H20–H29 (v1.1): tết vòng cài (H27) là chính tóc nên không vi phạm lệnh cấm băng đô bèo. Ở H21 tóc bob dài hơn ở phía mái rẽ sang; kiểu búi (H22·H23) và H29 đuôi ngựa cao phải thấy khuyên tai bạc."
+     ]
+    },
+    "moa": {
+     "name": "Moa",
+     "keep": "Tóc màu be tro, mái bằng gọn, băng đô viền bèo trắng + ruy băng trắng bên trái, mắt hổ phách, áo cardigan + nơ cổ caro",
+     "rules": [
+      "**Giữ băng đô bèo trắng ở mọi H** (khi mặc đồ hầu gái). Chỉ bộ vest (M16) là không có.",
+      "H02 đuôi ngựa thấp buộc bằng **dây scrunchie hồng**, giống kiểu tóc khi mặc vest.",
+      "Dây buộc và ruy băng màu hồng hoặc trắng.",
+      "Quy định “không buộc đuôi ngựa” trong đặc tả gốc chỉ áp dụng cho hình không chọn H.",
+      "H20–H29 (v1.1): ở H27 bím tết nằm **ngay sau băng đô bèo**. Tóc ngắn vẫn giữ băng đô và ruy băng trắng bên trái; H29 đuôi ngựa cao buộc bằng scrunchie hồng."
+     ]
+    }
+   },
+   "guide_types": {
+    "G1": {
+     "name": "Dạng bảng thiết lập",
+     "desc": "1 dáng sau toàn thân (độ dài·dòng chảy tóc) + 1 nửa người nghiêng + 2 cận mặt khác biểu cảm. Nhìn trên một trang tóc rơi xuống vai·lưng thế nào."
+    },
+    "G2": {
+     "name": "Dạng phác thảo biến hóa",
+     "desc": "Phác thảo 4 khung — ① khoảnh khắc buộc đuôi ngựa cao H29 (nghiêng, ngậm dây buộc) ② tóc bob H21 ③ vuốt tóc chuẩn H00 sang bên ④ bím tết lệch H07. Cho thấy cùng một người chỉ đổi kiểu tóc."
+    }
+   }
+  }
+ }
+}

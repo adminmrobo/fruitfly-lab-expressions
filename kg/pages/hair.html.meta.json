@@ -1,9 +1,9 @@
 {
- "title": "초파리 연구실 · 헤어 어레인지 벡터",
+ "title": "초파리 연구실 · 헤어스타일 설정 스타일 가이드",
  "number": "01",
  "series": "초파리 연구실 · 캐릭터 표정 라이브러리",
- "date": "2026-11-29",
- "version": "1.1",
+ "date": "2026-11-30",
+ "version": "1.2",
  "creator": [
   {
    "name": "안상선",
@@ -21,7 +21,10 @@
   "lab:concept/hair-style-set",
   "lab:concept/canonical-hair-h00",
   "lab:concept/front-back-image-pair",
-  "lab:concept/identity-preservation"
+  "lab:concept/identity-preservation",
+  "lab:concept/hairstyle-setting-style-guide",
+  "lab:method/guide-g1-setting-sheet",
+  "lab:method/guide-g2-change-sketch"
  ],
  "basedOn": [],
  "educationalLevel": "입문~중급",
