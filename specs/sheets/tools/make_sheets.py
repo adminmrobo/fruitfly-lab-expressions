@@ -6,7 +6,7 @@ import json, os, zipfile
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
 OUT = os.path.join(ROOT, "specs", "sheets")
-VERSION, DATE = "1.2", "2026-11-30"
+VERSION, DATE = "1.3", "2026-11-30"
 BASE_URL = "https://adminmrobo.github.io/fruitfly-lab-expressions/"
 
 NO_TEXT = ("no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, "
@@ -229,6 +229,14 @@ def s6(k):
     return p, neg
 
 
+STATUS = {}  # 그림 반영 상태: id -> (status, note)
+NOTES = {
+ "doctor_SH1_ref_3d": "3D판 체형이 성인 비율이 아니라 꼬마에 가까움 — 성인 비율로 재생성 권장",
+ "jupanbot_SH3_eras": "네 연대가 거의 같은 화풍 — 연대별 차이가 약함, 재생성 선택",
+ "fruitfly_SH3_eras": "네 연대가 거의 같은 화풍 — 연대별 차이가 약함, 재생성 선택",
+}
+
+
 def build():
     items = []
     for sh in SHEETS:
@@ -248,7 +256,11 @@ def build():
                     p, n = s6(k); sid = "SH6_gag9"; rko = "컬러 애니 고운·개그"
                 it = dict(id=f"{k}_{sid}", who=k, sheet=sh["id"], render=r, render_ko=rko,
                           ratio=sh["ratio"], size=sh["size"], file=f"images/sheets/{k}/{sid}.png",
-                          attach=CH[k]["attach"], status="planned", prompt_en=p, negative_en=n)
+                          attach=CH[k]["attach"], status="generated", prompt_en=p, negative_en=n,
+                          original=f"images/_sheets/sheets/{k}/{sid}.png")
+                it["file"] = f"images/sheets/{k}/{sid}.webp"
+                if it["id"] in NOTES:
+                    it["note"] = NOTES[it["id"]]
                 if sh["id"] == "S4":
                     it["outfit_ko"] = CH[k]["card"]["ko"]
                 items.append(it)

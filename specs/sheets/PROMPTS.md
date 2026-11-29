@@ -8,7 +8,7 @@
 - 비율은 각 항목에 적힌 대로, 가장 큰 해상도. 저장 후 `sheets.json`의 `status`를 `generated`로 바꿉니다.
 - 구획 제목·이름이 그림에 글자로 찍혀 나오면 다시 생성합니다(페이지에서 HTML로 얹습니다).
 
-## 하루 · S1 기본 설정 시트 · 벡터판 → `images/sheets/haru/SH1_ref_vector.png`
+## 하루 · S1 기본 설정 시트 · 벡터판 → `images/sheets/haru/SH1_ref_vector.webp`
 - 비율 4:5 · 첨부: 1) `refs/original/haru_sheet.png` 2) `images/haru/E13_neutral.png` 3) `images/haru/E01_joy.png`
 - 구성: 기본 프로필(빈 카드) · 전신 5각도 · 얼굴 5각도 · 표정 5종 · 머리 3방향 · 이목구비 5 · 피부 2 · 신체 부위 5 · 일상 장면 5
 
@@ -20,7 +20,7 @@ Vertical 4:5 character reference sheet on a warm off-white background, organized
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, dithering, photorealistic, 3D render, painterly texture, short hair, missing hair buns, missing navy streak, different eye color, glasses, twin tails
 ```
 
-## 하루 · S1 기본 설정 시트 · 3D판 → `images/sheets/haru/SH1_ref_3d.png`
+## 하루 · S1 기본 설정 시트 · 3D판 → `images/sheets/haru/SH1_ref_3d.webp`
 - 비율 4:5 · 첨부: 1) `refs/original/haru_sheet.png` 2) `images/haru/E13_neutral.png` 3) `images/haru/E01_joy.png`
 - 구성: 기본 프로필(빈 카드) · 전신 5각도 · 얼굴 5각도 · 표정 5종 · 머리 3방향 · 이목구비 5 · 피부 2 · 신체 부위 5 · 일상 장면 5
 
@@ -32,7 +32,7 @@ Vertical 4:5 character reference sheet on a warm off-white background, organized
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, flat 2D illustration, photorealistic photo, uncanny realistic skin pores, short hair, missing hair buns, missing navy streak, different eye color, glasses, twin tails
 ```
 
-## 하루 · S1 기본 설정 시트 · 실사 코스프레판 → `images/sheets/haru/SH1_ref_photo.png`
+## 하루 · S1 기본 설정 시트 · 실사 코스프레판 → `images/sheets/haru/SH1_ref_photo.webp`
 - 비율 4:5 · 첨부: 1) `refs/original/haru_sheet.png` 2) `images/haru/E13_neutral.png` 3) `images/haru/E01_joy.png`
 - 구성: 기본 프로필(빈 카드) · 전신 5각도 · 얼굴 5각도 · 표정 5종 · 머리 3방향 · 이목구비 5 · 피부 2 · 신체 부위 5 · 일상 장면 5
 
@@ -44,7 +44,7 @@ Vertical 4:5 character reference sheet on a warm off-white background, organized
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, anime, cartoon, illustration, drawing, 3D render, resemblance to a real celebrity, heavy makeup, revealing costume, short hair, missing hair buns, missing navy streak, different eye color, glasses, twin tails
 ```
 
-## 시아 · S1 기본 설정 시트 · 벡터판 → `images/sheets/sia/SH1_ref_vector.png`
+## 시아 · S1 기본 설정 시트 · 벡터판 → `images/sheets/sia/SH1_ref_vector.webp`
 - 비율 4:5 · 첨부: 1) `refs/original/sia_vector_base.png` 2) `refs/original/sia_E13_1024.png`
 - 구성: 기본 프로필(빈 카드) · 전신 5각도 · 얼굴 5각도 · 표정 5종 · 머리 3방향 · 이목구비 5 · 피부 2 · 신체 부위 5 · 일상 장면 5
 
@@ -56,7 +56,7 @@ Vertical 4:5 character reference sheet on a warm off-white background, organized
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, dithering, photorealistic, 3D render, painterly texture, headdress, maid headband, glasses, colored hair, blonde hair, brown hair, hair accessories
 ```
 
-## 시아 · S1 기본 설정 시트 · 3D판 → `images/sheets/sia/SH1_ref_3d.png`
+## 시아 · S1 기본 설정 시트 · 3D판 → `images/sheets/sia/SH1_ref_3d.webp`
 - 비율 4:5 · 첨부: 1) `refs/original/sia_vector_base.png` 2) `refs/original/sia_E13_1024.png`
 - 구성: 기본 프로필(빈 카드) · 전신 5각도 · 얼굴 5각도 · 표정 5종 · 머리 3방향 · 이목구비 5 · 피부 2 · 신체 부위 5 · 일상 장면 5
 
@@ -68,7 +68,7 @@ Vertical 4:5 character reference sheet on a warm off-white background, organized
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, flat 2D illustration, photorealistic photo, uncanny realistic skin pores, headdress, maid headband, glasses, colored hair, blonde hair, brown hair, hair accessories
 ```
 
-## 시아 · S1 기본 설정 시트 · 실사 코스프레판 → `images/sheets/sia/SH1_ref_photo.png`
+## 시아 · S1 기본 설정 시트 · 실사 코스프레판 → `images/sheets/sia/SH1_ref_photo.webp`
 - 비율 4:5 · 첨부: 1) `refs/original/sia_vector_base.png` 2) `refs/original/sia_E13_1024.png`
 - 구성: 기본 프로필(빈 카드) · 전신 5각도 · 얼굴 5각도 · 표정 5종 · 머리 3방향 · 이목구비 5 · 피부 2 · 신체 부위 5 · 일상 장면 5
 
@@ -80,7 +80,7 @@ Vertical 4:5 character reference sheet on a warm off-white background, organized
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, anime, cartoon, illustration, drawing, 3D render, resemblance to a real celebrity, heavy makeup, revealing costume, headdress, maid headband, glasses, colored hair, blonde hair, brown hair, hair accessories
 ```
 
-## 모아 · S1 기본 설정 시트 · 벡터판 → `images/sheets/moa/SH1_ref_vector.png`
+## 모아 · S1 기본 설정 시트 · 벡터판 → `images/sheets/moa/SH1_ref_vector.webp`
 - 비율 4:5 · 첨부: 1) `refs/original/moa_vector_base.png` 2) `refs/original/moa_E13_1024.png`
 - 구성: 기본 프로필(빈 카드) · 전신 5각도 · 얼굴 5각도 · 표정 5종 · 머리 3방향 · 이목구비 5 · 피부 2 · 신체 부위 5 · 일상 장면 5
 
@@ -92,7 +92,7 @@ Vertical 4:5 character reference sheet on a warm off-white background, organized
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, dithering, photorealistic, 3D render, painterly texture, missing white frill headband, ribbon on the right side, glasses, short hair, blonde hair
 ```
 
-## 모아 · S1 기본 설정 시트 · 3D판 → `images/sheets/moa/SH1_ref_3d.png`
+## 모아 · S1 기본 설정 시트 · 3D판 → `images/sheets/moa/SH1_ref_3d.webp`
 - 비율 4:5 · 첨부: 1) `refs/original/moa_vector_base.png` 2) `refs/original/moa_E13_1024.png`
 - 구성: 기본 프로필(빈 카드) · 전신 5각도 · 얼굴 5각도 · 표정 5종 · 머리 3방향 · 이목구비 5 · 피부 2 · 신체 부위 5 · 일상 장면 5
 
@@ -104,7 +104,7 @@ Vertical 4:5 character reference sheet on a warm off-white background, organized
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, flat 2D illustration, photorealistic photo, uncanny realistic skin pores, missing white frill headband, ribbon on the right side, glasses, short hair, blonde hair
 ```
 
-## 모아 · S1 기본 설정 시트 · 실사 코스프레판 → `images/sheets/moa/SH1_ref_photo.png`
+## 모아 · S1 기본 설정 시트 · 실사 코스프레판 → `images/sheets/moa/SH1_ref_photo.webp`
 - 비율 4:5 · 첨부: 1) `refs/original/moa_vector_base.png` 2) `refs/original/moa_E13_1024.png`
 - 구성: 기본 프로필(빈 카드) · 전신 5각도 · 얼굴 5각도 · 표정 5종 · 머리 3방향 · 이목구비 5 · 피부 2 · 신체 부위 5 · 일상 장면 5
 
@@ -116,7 +116,7 @@ Vertical 4:5 character reference sheet on a warm off-white background, organized
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, anime, cartoon, illustration, drawing, 3D render, resemblance to a real celebrity, heavy makeup, revealing costume, missing white frill headband, ribbon on the right side, glasses, short hair, blonde hair
 ```
 
-## 박사 · S1 기본 설정 시트 · 벡터판 → `images/sheets/doctor/SH1_ref_vector.png`
+## 박사 · S1 기본 설정 시트 · 벡터판 → `images/sheets/doctor/SH1_ref_vector.webp`
 - 비율 4:5 · 첨부: 1) `refs/original/doctor_sheet.png` 2) `images/doctor/E13_neutral.png`
 - 구성: 기본 프로필(빈 카드) · 전신 5각도 · 얼굴 5각도 · 표정 5종 · 머리 3방향 · 이목구비 5 · 피부 2 · 신체 부위 5 · 일상 장면 5
 
@@ -128,7 +128,7 @@ Vertical 4:5 character reference sheet on a warm off-white background, organized
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, dithering, photorealistic, 3D render, painterly texture, missing glasses, round glasses, missing white streak, beard, mustache, elderly man, chibi proportions, big head
 ```
 
-## 박사 · S1 기본 설정 시트 · 3D판 → `images/sheets/doctor/SH1_ref_3d.png`
+## 박사 · S1 기본 설정 시트 · 3D판 → `images/sheets/doctor/SH1_ref_3d.webp`
 - 비율 4:5 · 첨부: 1) `refs/original/doctor_sheet.png` 2) `images/doctor/E13_neutral.png`
 - 구성: 기본 프로필(빈 카드) · 전신 5각도 · 얼굴 5각도 · 표정 5종 · 머리 3방향 · 이목구비 5 · 피부 2 · 신체 부위 5 · 일상 장면 5
 
@@ -140,7 +140,7 @@ Vertical 4:5 character reference sheet on a warm off-white background, organized
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, flat 2D illustration, photorealistic photo, uncanny realistic skin pores, missing glasses, round glasses, missing white streak, beard, mustache, elderly man, chibi proportions, big head
 ```
 
-## 박사 · S1 기본 설정 시트 · 실사 코스프레판 → `images/sheets/doctor/SH1_ref_photo.png`
+## 박사 · S1 기본 설정 시트 · 실사 코스프레판 → `images/sheets/doctor/SH1_ref_photo.webp`
 - 비율 4:5 · 첨부: 1) `refs/original/doctor_sheet.png` 2) `images/doctor/E13_neutral.png`
 - 구성: 기본 프로필(빈 카드) · 전신 5각도 · 얼굴 5각도 · 표정 5종 · 머리 3방향 · 이목구비 5 · 피부 2 · 신체 부위 5 · 일상 장면 5
 
@@ -152,7 +152,7 @@ Vertical 4:5 character reference sheet on a warm off-white background, organized
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, anime, cartoon, illustration, drawing, 3D render, resemblance to a real celebrity, heavy makeup, revealing costume, missing glasses, round glasses, missing white streak, beard, mustache, elderly man, chibi proportions, big head
 ```
 
-## 하루 · S2 캐릭터 레퍼런스·턴어라운드 · 펜 선화 + 평면 채색 → `images/sheets/haru/SH2_turnaround.png`
+## 하루 · S2 캐릭터 레퍼런스·턴어라운드 · 펜 선화 + 평면 채색 → `images/sheets/haru/SH2_turnaround.webp`
 - 비율 1:1 · 첨부: 1) `refs/original/haru_sheet.png` 2) `images/haru/E13_neutral.png` 3) `images/haru/E01_joy.png`
 - 구성: 바디샷 4(전신·반신·앉은 3/4·클로즈업) · 턴어라운드 3(앞·옆·뒤, 키 가이드 점선) · 팔레트 점 · 표정 4 · 포즈 2(달리기·점프)
 
@@ -164,7 +164,7 @@ Square character reference page on a cream paper background, clean hand-drawn in
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, heavy shading, short hair, missing hair buns, missing navy streak, different eye color, glasses, twin tails
 ```
 
-## 시아 · S2 캐릭터 레퍼런스·턴어라운드 · 펜 선화 + 평면 채색 → `images/sheets/sia/SH2_turnaround.png`
+## 시아 · S2 캐릭터 레퍼런스·턴어라운드 · 펜 선화 + 평면 채색 → `images/sheets/sia/SH2_turnaround.webp`
 - 비율 1:1 · 첨부: 1) `refs/original/sia_vector_base.png` 2) `refs/original/sia_E13_1024.png`
 - 구성: 바디샷 4(전신·반신·앉은 3/4·클로즈업) · 턴어라운드 3(앞·옆·뒤, 키 가이드 점선) · 팔레트 점 · 표정 4 · 포즈 2(달리기·점프)
 
@@ -176,7 +176,7 @@ Square character reference page on a cream paper background, clean hand-drawn in
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, heavy shading, headdress, maid headband, glasses, colored hair, blonde hair, brown hair, hair accessories
 ```
 
-## 모아 · S2 캐릭터 레퍼런스·턴어라운드 · 펜 선화 + 평면 채색 → `images/sheets/moa/SH2_turnaround.png`
+## 모아 · S2 캐릭터 레퍼런스·턴어라운드 · 펜 선화 + 평면 채색 → `images/sheets/moa/SH2_turnaround.webp`
 - 비율 1:1 · 첨부: 1) `refs/original/moa_vector_base.png` 2) `refs/original/moa_E13_1024.png`
 - 구성: 바디샷 4(전신·반신·앉은 3/4·클로즈업) · 턴어라운드 3(앞·옆·뒤, 키 가이드 점선) · 팔레트 점 · 표정 4 · 포즈 2(달리기·점프)
 
@@ -188,7 +188,7 @@ Square character reference page on a cream paper background, clean hand-drawn in
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, heavy shading, missing white frill headband, ribbon on the right side, glasses, short hair, blonde hair
 ```
 
-## 박사 · S2 캐릭터 레퍼런스·턴어라운드 · 펜 선화 + 평면 채색 (꼬마 체형 유지) → `images/sheets/doctor/SH2_turnaround.png`
+## 박사 · S2 캐릭터 레퍼런스·턴어라운드 · 펜 선화 + 평면 채색 (꼬마 체형 유지) → `images/sheets/doctor/SH2_turnaround.webp`
 - 비율 1:1 · 첨부: 1) `refs/original/doctor_sheet.png` 2) `images/doctor/E13_neutral.png`
 - 구성: 바디샷 4(전신·반신·앉은 3/4·클로즈업) · 턴어라운드 3(앞·옆·뒤, 키 가이드 점선) · 팔레트 점 · 표정 4 · 포즈 2(달리기·점프)
 
@@ -200,7 +200,7 @@ Square character reference page on a cream paper background, clean hand-drawn in
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, heavy shading, missing glasses, round glasses, missing white streak, beard, mustache, elderly man
 ```
 
-## 주판봇 · S2 캐릭터 레퍼런스·턴어라운드 · 펜 선화 + 평면 채색 → `images/sheets/jupanbot/SH2_turnaround.png`
+## 주판봇 · S2 캐릭터 레퍼런스·턴어라운드 · 펜 선화 + 평면 채색 → `images/sheets/jupanbot/SH2_turnaround.webp`
 - 비율 1:1 · 첨부: 1) `refs/original/jupanbot_ref_genspark_v0.png` 2) `images/jupanbot/E13_neutral.png`
 - 구성: 바디샷 4(전신·반신·앉은 3/4·클로즈업) · 턴어라운드 3(앞·옆·뒤, 키 가이드 점선) · 팔레트 점 · 표정 4 · 포즈 2(달리기·점프)
 
@@ -212,7 +212,7 @@ Square character reference page on a cream paper background, clean hand-drawn in
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, heavy shading, legs, feet, human face, round ball on the antenna, gold coins, dollar sign
 ```
 
-## 초파리 · S2 캐릭터 레퍼런스·턴어라운드 · 펜 선화 + 평면 채색 → `images/sheets/fruitfly/SH2_turnaround.png`
+## 초파리 · S2 캐릭터 레퍼런스·턴어라운드 · 펜 선화 + 평면 채색 → `images/sheets/fruitfly/SH2_turnaround.webp`
 - 비율 1:1 · 첨부: 1) `refs/original/fruitfly_sprites_6.png` 2) `images/fruitfly/E13_neutral.png`
 - 구성: 바디샷 4(전신·반신·앉은 3/4·클로즈업) · 턴어라운드 3(앞·옆·뒤, 키 가이드 점선) · 팔레트 점 · 표정 4 · 포즈 2(달리기·점프)
 
@@ -224,7 +224,7 @@ Square character reference page on a cream paper background, clean hand-drawn in
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, heavy shading, human body, human face, missing helmet, blue eyes, mosquito, bee
 ```
 
-## 하루 · S3 연대별 화풍 4분할 · 80·90·2000·2010년대 애니 → `images/sheets/haru/SH3_eras.png`
+## 하루 · S3 연대별 화풍 4분할 · 80·90·2000·2010년대 애니 → `images/sheets/haru/SH3_eras.webp`
 - 비율 2:3 · 첨부: 1) `refs/original/haru_sheet.png` 2) `images/haru/E13_neutral.png` 3) `images/haru/E01_joy.png`
 - 구성: 같은 바스트업을 80년대·90년대·2000년대·2010년대 작화로 2×2 비교
 
@@ -236,7 +236,7 @@ Vertical 2:3 comparison image divided into a 2 by 2 grid with thick black border
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, different pose between panels, different outfit between panels, short hair, missing hair buns, missing navy streak, different eye color, glasses, twin tails
 ```
 
-## 시아 · S3 연대별 화풍 4분할 · 80·90·2000·2010년대 애니 → `images/sheets/sia/SH3_eras.png`
+## 시아 · S3 연대별 화풍 4분할 · 80·90·2000·2010년대 애니 → `images/sheets/sia/SH3_eras.webp`
 - 비율 2:3 · 첨부: 1) `refs/original/sia_vector_base.png` 2) `refs/original/sia_E13_1024.png`
 - 구성: 같은 바스트업을 80년대·90년대·2000년대·2010년대 작화로 2×2 비교
 
@@ -248,7 +248,7 @@ Vertical 2:3 comparison image divided into a 2 by 2 grid with thick black border
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, different pose between panels, different outfit between panels, headdress, maid headband, glasses, colored hair, blonde hair, brown hair, hair accessories
 ```
 
-## 모아 · S3 연대별 화풍 4분할 · 80·90·2000·2010년대 애니 → `images/sheets/moa/SH3_eras.png`
+## 모아 · S3 연대별 화풍 4분할 · 80·90·2000·2010년대 애니 → `images/sheets/moa/SH3_eras.webp`
 - 비율 2:3 · 첨부: 1) `refs/original/moa_vector_base.png` 2) `refs/original/moa_E13_1024.png`
 - 구성: 같은 바스트업을 80년대·90년대·2000년대·2010년대 작화로 2×2 비교
 
@@ -260,7 +260,7 @@ Vertical 2:3 comparison image divided into a 2 by 2 grid with thick black border
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, different pose between panels, different outfit between panels, missing white frill headband, ribbon on the right side, glasses, short hair, blonde hair
 ```
 
-## 박사 · S3 연대별 화풍 4분할 · 80·90·2000·2010년대 애니 → `images/sheets/doctor/SH3_eras.png`
+## 박사 · S3 연대별 화풍 4분할 · 80·90·2000·2010년대 애니 → `images/sheets/doctor/SH3_eras.webp`
 - 비율 2:3 · 첨부: 1) `refs/original/doctor_sheet.png` 2) `images/doctor/E13_neutral.png`
 - 구성: 같은 바스트업을 80년대·90년대·2000년대·2010년대 작화로 2×2 비교
 
@@ -272,7 +272,7 @@ Vertical 2:3 comparison image divided into a 2 by 2 grid with thick black border
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, different pose between panels, different outfit between panels, missing glasses, round glasses, missing white streak, beard, mustache, elderly man
 ```
 
-## 주판봇 · S3 연대별 화풍 4분할 · 80·90·2000·2010년대 애니 → `images/sheets/jupanbot/SH3_eras.png`
+## 주판봇 · S3 연대별 화풍 4분할 · 80·90·2000·2010년대 애니 → `images/sheets/jupanbot/SH3_eras.webp`
 - 비율 2:3 · 첨부: 1) `refs/original/jupanbot_ref_genspark_v0.png` 2) `images/jupanbot/E13_neutral.png`
 - 구성: 같은 바스트업을 80년대·90년대·2000년대·2010년대 작화로 2×2 비교
 
@@ -284,7 +284,7 @@ Vertical 2:3 comparison image divided into a 2 by 2 grid with thick black border
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, different pose between panels, different outfit between panels, legs, feet, human face, round ball on the antenna, gold coins, dollar sign
 ```
 
-## 초파리 · S3 연대별 화풍 4분할 · 80·90·2000·2010년대 애니 → `images/sheets/fruitfly/SH3_eras.png`
+## 초파리 · S3 연대별 화풍 4분할 · 80·90·2000·2010년대 애니 → `images/sheets/fruitfly/SH3_eras.webp`
 - 비율 2:3 · 첨부: 1) `refs/original/fruitfly_sprites_6.png` 2) `images/fruitfly/E13_neutral.png`
 - 구성: 같은 바스트업을 80년대·90년대·2000년대·2010년대 작화로 2×2 비교
 
@@ -296,7 +296,7 @@ Vertical 2:3 comparison image divided into a 2 by 2 grid with thick black border
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, different pose between panels, different outfit between panels, human body, human face, missing helmet, blue eyes, mosquito, bee
 ```
 
-## 하루 · S4 외출복 프로필 카드 · 현대 애니풍 → `images/sheets/haru/SH4_card.png`
+## 하루 · S4 외출복 프로필 카드 · 현대 애니풍 → `images/sheets/haru/SH4_card.webp`
 - 비율 3:4 · 첨부: 1) `refs/original/haru_sheet.png` 2) `images/haru/E13_neutral.png` 3) `images/haru/E01_joy.png`
 - 구성: 창가 거실 장면 띠 + 전신(외출복) + 오른쪽 아래 얼굴 인셋 + 왼쪽 세로 이름 자리(비움)
 
@@ -308,7 +308,7 @@ Vertical 3:4 character profile card on a soft cream background. The upper half h
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, short skirt, bare shoulders, short hair, missing hair buns, missing navy streak, different eye color, glasses, twin tails
 ```
 
-## 시아 · S4 외출복 프로필 카드 · 현대 애니풍 → `images/sheets/sia/SH4_card.png`
+## 시아 · S4 외출복 프로필 카드 · 현대 애니풍 → `images/sheets/sia/SH4_card.webp`
 - 비율 3:4 · 첨부: 1) `refs/original/sia_vector_base.png` 2) `refs/original/sia_E13_1024.png`
 - 구성: 창가 거실 장면 띠 + 전신(외출복) + 오른쪽 아래 얼굴 인셋 + 왼쪽 세로 이름 자리(비움)
 
@@ -320,7 +320,7 @@ Vertical 3:4 character profile card on a soft cream background. The upper half h
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, short skirt, bare shoulders, headdress, maid headband, glasses, colored hair, blonde hair, brown hair, hair accessories
 ```
 
-## 모아 · S4 외출복 프로필 카드 · 현대 애니풍 → `images/sheets/moa/SH4_card.png`
+## 모아 · S4 외출복 프로필 카드 · 현대 애니풍 → `images/sheets/moa/SH4_card.webp`
 - 비율 3:4 · 첨부: 1) `refs/original/moa_vector_base.png` 2) `refs/original/moa_E13_1024.png`
 - 구성: 창가 거실 장면 띠 + 전신(외출복) + 오른쪽 아래 얼굴 인셋 + 왼쪽 세로 이름 자리(비움)
 
@@ -332,7 +332,7 @@ Vertical 3:4 character profile card on a soft cream background. The upper half h
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, short skirt, bare shoulders, missing white frill headband, ribbon on the right side, glasses, short hair, blonde hair
 ```
 
-## 박사 · S4 외출복 프로필 카드 · 현대 애니풍 → `images/sheets/doctor/SH4_card.png`
+## 박사 · S4 외출복 프로필 카드 · 현대 애니풍 → `images/sheets/doctor/SH4_card.webp`
 - 비율 3:4 · 첨부: 1) `refs/original/doctor_sheet.png` 2) `images/doctor/E13_neutral.png`
 - 구성: 창가 거실 장면 띠 + 전신(외출복) + 오른쪽 아래 얼굴 인셋 + 왼쪽 세로 이름 자리(비움)
 
@@ -344,7 +344,7 @@ Vertical 3:4 character profile card on a soft cream background. The upper half h
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, short skirt, bare shoulders, missing glasses, round glasses, missing white streak, beard, mustache, elderly man, chibi proportions, big head
 ```
 
-## 하루 · S5 흑백 만화·컬러 애니 표정 9분할 · 흑백 만화 5 + 컬러 애니 4 → `images/sheets/haru/SH5_mix9.png`
+## 하루 · S5 흑백 만화·컬러 애니 표정 9분할 · 흑백 만화 5 + 컬러 애니 4 → `images/sheets/haru/SH5_mix9.webp`
 - 비율 1:1 · 첨부: 1) `refs/original/haru_sheet.png` 2) `images/haru/E13_neutral.png` 3) `images/haru/E01_joy.png`
 - 구성: 3×3 얼굴 클로즈업 — 흑백 만화 펜화 5장과 컬러 애니 4장을 바둑판처럼 번갈아 배치, 눈가 그림자 노려보기·쉿·놀람·눈물·당황 등
 
@@ -356,7 +356,7 @@ Square 3 by 3 grid of nine tight face close-ups of the same character, thin whit
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, katakana, sound effect lettering, onomatopoeia text, all panels in color, all panels in black and white, short hair, missing hair buns, missing navy streak, different eye color, glasses, twin tails
 ```
 
-## 시아 · S5 흑백 만화·컬러 애니 표정 9분할 · 흑백 만화 5 + 컬러 애니 4 → `images/sheets/sia/SH5_mix9.png`
+## 시아 · S5 흑백 만화·컬러 애니 표정 9분할 · 흑백 만화 5 + 컬러 애니 4 → `images/sheets/sia/SH5_mix9.webp`
 - 비율 1:1 · 첨부: 1) `refs/original/sia_vector_base.png` 2) `refs/original/sia_E13_1024.png`
 - 구성: 3×3 얼굴 클로즈업 — 흑백 만화 펜화 5장과 컬러 애니 4장을 바둑판처럼 번갈아 배치, 눈가 그림자 노려보기·쉿·놀람·눈물·당황 등
 
@@ -368,7 +368,7 @@ Square 3 by 3 grid of nine tight face close-ups of the same character, thin whit
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, katakana, sound effect lettering, onomatopoeia text, all panels in color, all panels in black and white, headdress, maid headband, glasses, colored hair, blonde hair, brown hair, hair accessories
 ```
 
-## 모아 · S5 흑백 만화·컬러 애니 표정 9분할 · 흑백 만화 5 + 컬러 애니 4 → `images/sheets/moa/SH5_mix9.png`
+## 모아 · S5 흑백 만화·컬러 애니 표정 9분할 · 흑백 만화 5 + 컬러 애니 4 → `images/sheets/moa/SH5_mix9.webp`
 - 비율 1:1 · 첨부: 1) `refs/original/moa_vector_base.png` 2) `refs/original/moa_E13_1024.png`
 - 구성: 3×3 얼굴 클로즈업 — 흑백 만화 펜화 5장과 컬러 애니 4장을 바둑판처럼 번갈아 배치, 눈가 그림자 노려보기·쉿·놀람·눈물·당황 등
 
@@ -380,7 +380,7 @@ Square 3 by 3 grid of nine tight face close-ups of the same character, thin whit
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, katakana, sound effect lettering, onomatopoeia text, all panels in color, all panels in black and white, missing white frill headband, ribbon on the right side, glasses, short hair, blonde hair
 ```
 
-## 박사 · S5 흑백 만화·컬러 애니 표정 9분할 · 흑백 만화 5 + 컬러 애니 4 → `images/sheets/doctor/SH5_mix9.png`
+## 박사 · S5 흑백 만화·컬러 애니 표정 9분할 · 흑백 만화 5 + 컬러 애니 4 → `images/sheets/doctor/SH5_mix9.webp`
 - 비율 1:1 · 첨부: 1) `refs/original/doctor_sheet.png` 2) `images/doctor/E13_neutral.png`
 - 구성: 3×3 얼굴 클로즈업 — 흑백 만화 펜화 5장과 컬러 애니 4장을 바둑판처럼 번갈아 배치, 눈가 그림자 노려보기·쉿·놀람·눈물·당황 등
 
@@ -392,7 +392,7 @@ Square 3 by 3 grid of nine tight face close-ups of the same character, thin whit
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, katakana, sound effect lettering, onomatopoeia text, all panels in color, all panels in black and white, missing glasses, round glasses, missing white streak, beard, mustache, elderly man, chibi proportions, big head
 ```
 
-## 하루 · S6 컬러 애니 고운 얼굴·개그 얼굴 9분할 · 컬러 애니 고운·개그 → `images/sheets/haru/SH6_gag9.png`
+## 하루 · S6 컬러 애니 고운 얼굴·개그 얼굴 9분할 · 컬러 애니 고운·개그 → `images/sheets/haru/SH6_gag9.webp`
 - 비율 1:1 · 첨부: 1) `refs/original/haru_sheet.png` 2) `images/haru/E13_neutral.png` 3) `images/haru/E01_joy.png`
 - 구성: 3×3 컬러 애니 장면 캡처풍 — 같은 작화 안에서 고운 표정과 무너진 개그 표정을 오가며, 옥상·숲·계단 같은 실제 배경
 
@@ -404,7 +404,7 @@ Square 3 by 3 grid of nine full-color TV anime screenshot-style close-ups of the
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, black and white manga, different art style per panel, short hair, missing hair buns, missing navy streak, different eye color, glasses, twin tails
 ```
 
-## 시아 · S6 컬러 애니 고운 얼굴·개그 얼굴 9분할 · 컬러 애니 고운·개그 → `images/sheets/sia/SH6_gag9.png`
+## 시아 · S6 컬러 애니 고운 얼굴·개그 얼굴 9분할 · 컬러 애니 고운·개그 → `images/sheets/sia/SH6_gag9.webp`
 - 비율 1:1 · 첨부: 1) `refs/original/sia_vector_base.png` 2) `refs/original/sia_E13_1024.png`
 - 구성: 3×3 컬러 애니 장면 캡처풍 — 같은 작화 안에서 고운 표정과 무너진 개그 표정을 오가며, 옥상·숲·계단 같은 실제 배경
 
@@ -416,7 +416,7 @@ Square 3 by 3 grid of nine full-color TV anime screenshot-style close-ups of the
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, black and white manga, different art style per panel, headdress, maid headband, glasses, colored hair, blonde hair, brown hair, hair accessories
 ```
 
-## 모아 · S6 컬러 애니 고운 얼굴·개그 얼굴 9분할 · 컬러 애니 고운·개그 → `images/sheets/moa/SH6_gag9.png`
+## 모아 · S6 컬러 애니 고운 얼굴·개그 얼굴 9분할 · 컬러 애니 고운·개그 → `images/sheets/moa/SH6_gag9.webp`
 - 비율 1:1 · 첨부: 1) `refs/original/moa_vector_base.png` 2) `refs/original/moa_E13_1024.png`
 - 구성: 3×3 컬러 애니 장면 캡처풍 — 같은 작화 안에서 고운 표정과 무너진 개그 표정을 오가며, 옥상·숲·계단 같은 실제 배경
 
@@ -428,7 +428,7 @@ Square 3 by 3 grid of nine full-color TV anime screenshot-style close-ups of the
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, black and white manga, different art style per panel, missing white frill headband, ribbon on the right side, glasses, short hair, blonde hair
 ```
 
-## 박사 · S6 컬러 애니 고운 얼굴·개그 얼굴 9분할 · 컬러 애니 고운·개그 → `images/sheets/doctor/SH6_gag9.png`
+## 박사 · S6 컬러 애니 고운 얼굴·개그 얼굴 9분할 · 컬러 애니 고운·개그 → `images/sheets/doctor/SH6_gag9.webp`
 - 비율 1:1 · 첨부: 1) `refs/original/doctor_sheet.png` 2) `images/doctor/E13_neutral.png`
 - 구성: 3×3 컬러 애니 장면 캡처풍 — 같은 작화 안에서 고운 표정과 무너진 개그 표정을 오가며, 옥상·숲·계단 같은 실제 배경
 

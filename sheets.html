@@ -28,14 +28,14 @@ details{font-size:13px}details pre{white-space:pre-wrap;word-break:break-word;ba
 footer{color:var(--mute);font-size:13px;padding-bottom:40px}
 @media (max-width:760px){header,main,footer,nav{padding-left:16px;padding-right:16px}h1{font-size:26px}.grid{grid-template-columns:1fr}}
 </style></head><body>
-<header><div class="eyebrow">Fruit Fly Lab · Character Sheet Vector v1.2</div>
+<header><div class="eyebrow">Fruit Fly Lab · Character Sheet Vector v1.3</div>
 <h1>캐릭터 설정 시트</h1>
 <p class="lede">한 식구를 여러 각도·표정·부위·화풍·옷으로 한 장에 모은 기준 그림입니다. <b>S1 기본 설정 시트</b>(벡터·3D·실사 코스프레 세 화풍), <b>S2 레퍼런스·턴어라운드</b>, <b>S3 연대별 화풍 4분할</b>, <b>S4 외출복 프로필 카드</b>, <b>S5 흑백 만화·컬러 애니 표정 9분할</b>, <b>S6 컬러 애니 고운 얼굴·개그 얼굴 9분할</b> 여섯 가지로 모두 36장입니다. 그림 안에는 글자를 넣지 않고, 구획 이름은 이 페이지에서 얹습니다.</p>
 <p class="links"><a href="index.html">← 표정 라이브러리</a> · <a href="phone.html">폰 배경 셀카</a> · <a href="hair.html">헤어</a> · <a href="characters3d.html">3D 설정 화면</a> · <a href="gallery_import.html">갤러리 가져오기</a> · <a href="specs/sheets/README.md">명세 README</a> · <a href="specs/sheets/PROMPTS.md">생성 프롬프트</a> · <a href="specs/sheets/sheets.json">sheets.json</a></p>
 </header>
 <nav id="tabs" aria-label="캐릭터·시트 고르기"></nav>
 <main><div class="rules" id="rules"></div><div class="grid" id="grid"></div></main>
-<footer>그림이 아직 없으면 구획 배치도가 대신 보입니다. 캐릭터 DB(엑셀)는 <code>db/</code> 폴더에 판마다 쌓입니다(이 벡터는 v1.17 <code>sheet_vector</code> 탭).</footer>
+<footer>그림은 페이지용 WebP이고, 원본 PNG는 카드마다 링크해 두었습니다. 그림이 없으면 구획 배치도가 대신 보입니다. 캐릭터 DB(엑셀)는 <code>db/</code> 폴더에 판마다 쌓입니다(이 벡터는 v1.18 <code>sheet_vector</code> 탭).</footer>
 <script>
 const G={};let cur="all",sheet="all";
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -61,7 +61,8 @@ function render(){
     const c=D.characters[it.who], sh=D.sheets.find(s=>s.id===it.sheet), idx=D.items.indexOf(it), L=LAYOUT[it.sheet];
     return `<article class="card"><div class="frame" style="aspect-ratio:${L.ar}"><img src="${it.file}" alt="${esc(c.ko)} ${esc(sh.ko)} ${esc(it.render_ko)}" loading="lazy" onerror="this.parentNode.innerHTML=window.todoHTML(${idx})"></div><div class="body">
       <div class="id">${esc(it.id)}</div><h3>${esc(c.ko)} · ${esc(sh.ko)}</h3>
-      <div><span class="badge">${esc(it.render_ko)}</span><span class="badge">${esc(it.ratio)}</span><span class="badge ${it.status==="approved"?"ok":""}">${esc(it.status)}</span></div>
+      <div><span class="badge">${esc(it.render_ko)}</span><span class="badge">${esc(it.ratio)}</span><span class="badge ${it.status==="approved"?"ok":""}">${esc(it.status)}</span>${it.note?`<span class="badge" style="border-color:#d9822b;color:#b0611a">재생성 권장</span>`:""}</div>${it.note?`<div style="font-size:12.5px;color:#b0611a">${esc(it.note)}</div>`:""}
+      ${it.original?`<div style="font-size:12px;color:var(--mute)"><a href="${it.original}">원본 PNG</a></div>`:""}
       ${it.outfit_ko?`<div style="font-size:13px">외출복: ${esc(it.outfit_ko)}</div>`:""}
       ${D.expression_map[it.sheet]?`<div style="font-size:12.5px;color:var(--mute)">표정 구획: ${esc(D.expression_map[it.sheet])}</div>`:""}
       <details><summary>프롬프트 · 첨부 ${it.attach.length}장</summary><pre>첨부: ${esc(it.attach.join(", "))}</pre><pre>${esc(it.prompt_en)}</pre><pre>Negative: ${esc(it.negative_en)}</pre></details>
