@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><!-- i18n:switcher --><style data-i18n-sw>.i18n-pick{display:inline-flex;align-items:center;gap:4px;margin:0 8px;font:inherit;font-size:13px;white-space:nowrap}.i18n-pick select{font:inherit;font-size:13px;padding:3px 6px;border-radius:8px;border:1px solid var(--rule,rgba(128,128,128,.5));background:var(--panel,Canvas);color:var(--text,CanvasText)}.i18n-pick.float{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));z-index:9998}#i18nBanner{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9999;font:14px/1.3 var(--font,system-ui,sans-serif)}#i18nBanner>button{border-radius:999px;padding:9px 14px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);color:var(--text,#eceaf3);box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer;font:inherit}#i18nBanner ul{position:absolute;right:0;bottom:calc(100% + 8px);margin:0;padding:6px;list-style:none;min-width:150px;border-radius:12px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);box-shadow:0 8px 24px rgba(0,0,0,.4)}#i18nBanner ul[hidden]{display:none}#i18nBanner a{display:block;padding:7px 10px;border-radius:8px;color:var(--text,#eceaf3);text-decoration:none}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--panel2,#25283a)}#i18nBanner a[aria-current]{color:var(--amber,#f1b646);font-weight:700}@media print{#i18nBanner,.i18n-pick{display:none!important}}</style><script data-i18n-skip>(function(){var C={"langs": [["ko", "한국어"], ["en", "English"], ["zh", "中文"], ["ja", "日本語"], ["uz", "Oʻzbekcha"], ["ru", "Русский"], ["vi", "Tiếng Việt"]], "urls": {"ko": "characters3d.html", "en": "characters3d.en.html", "zh": "characters3d.zh.html", "ja": "characters3d.ja.html", "uz": "characters3d.uz.html", "ru": "characters3d.ru.html", "vi": "characters3d.vi.html"}, "cur": "zh", "auto": true, "key": "fruitfly_lab_expressions_lang", "hosts": [["#langSw", "append"], ["nav.top .brand", "after"], ["nav .in", "append"], ["nav", "append"]], "banner": true, "select": true},cur=C.cur,ok={},de=document.documentElement;C.langs.forEach(function(l){ok[l[0]]=1});
+function U(l){return C.urls[l]}
+function save(l){try{localStorage.setItem(C.key,l)}catch(e){}}
+function saved(){try{return localStorage.getItem(C.key)}catch(e){return null}}
+function go(l){location.replace(U(l)+'?lang='+l+location.hash)}
+var shown=function(){de.style.visibility=''};
+function tryGo(l){if(location.protocol==='file:'){go(l);return}
+ de.style.visibility='hidden';var t=setTimeout(shown,2500);
+ try{fetch(U(l),{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)go(l);else{clearTimeout(t);shown()}},function(){clearTimeout(t);shown()})}catch(e){clearTimeout(t);shown()}}
+var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+if(q&&ok[q]){save(q);if(q!==cur){tryGo(q);}}
+else if(cur==='ko'&&C.auto){var s=saved(),to=null;
+ if(s&&ok[s]){if(s!=='ko')to=s;}
+ else if(location.protocol!=='file:'){var same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
+  if(!same){var nav=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()});
+   for(var i=0;i<nav.length;i++){if(nav[i]==='ko')break;if(ok[nav[i]]){to=nav[i];break;}}}}
+ if(to)tryGo(to);}
+function pick(l){save(l);location.href=U(l)+'?lang='+l+location.hash;}
+function name(l){for(var i=0;i<C.langs.length;i++)if(C.langs[i][0]===l)return C.langs[i][1];return l}
+function mount(){if(document.getElementById('i18nSel'))return;
+ if(C.select){var w=document.createElement('span');w.className='i18n-pick';w.innerHTML='<span aria-hidden="true">🌐</span>';
+  var s=document.createElement('select');s.id='i18nSel';s.setAttribute('aria-label','Language');
+  C.langs.forEach(function(l){var o=document.createElement('option');o.value=l[0];o.textContent=l[1];if(l[0]===cur)o.selected=true;s.appendChild(o);});
+  s.addEventListener('change',function(){pick(s.value)});w.appendChild(s);var put=false;
+  for(var i=0;i<C.hosts.length&&!put;i++){var h=document.querySelector(C.hosts[i][0]);if(!h)continue;var m=C.hosts[i][1];
+   if(m==='after')h.insertAdjacentElement('afterend',w);else if(m==='before')h.insertAdjacentElement('beforebegin',w);else h.appendChild(w);put=true;}
+  if(!put){w.classList.add('float');document.body.appendChild(w);}}
+ if(C.banner&&!document.getElementById('i18nBanner')){var b=document.createElement('div');b.id='i18nBanner';
+  var bt=document.createElement('button');bt.type='button';bt.setAttribute('aria-haspopup','true');bt.setAttribute('aria-expanded','false');bt.textContent='🌐 '+name(cur);
+  var ul=document.createElement('ul');ul.hidden=true;ul.setAttribute('role','menu');
+  C.langs.forEach(function(l){var li=document.createElement('li'),a=document.createElement('a');a.href=U(l[0])+'?lang='+l[0];a.textContent=l[1];a.lang=l[0];a.setAttribute('role','menuitem');
+   if(l[0]===cur)a.setAttribute('aria-current','true');a.addEventListener('click',function(e){e.preventDefault();pick(l[0])});li.appendChild(a);ul.appendChild(li);});
+  function close(){ul.hidden=true;bt.setAttribute('aria-expanded','false')}
+  bt.addEventListener('click',function(e){e.stopPropagation();ul.hidden=!ul.hidden;bt.setAttribute('aria-expanded',String(!ul.hidden))});
+  document.addEventListener('click',function(e){if(!b.contains(e.target))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();bt.focus&&!ul.hidden&&bt.focus()}});
+  b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>果蝇研究室 · 3D 角色设定界面</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<style>
+:root{--bg:#f4f2ee;--panel:#fff;--fg:#1d1b20;--mute:#77727b;--line:#e2ded8;--accent:oklch(0.62 0.15 30);--accent-soft:oklch(0.95 0.03 30);--mono:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--fg);font-family:"IBM Plex Sans KR",system-ui,sans-serif;font-size:15px;line-height:1.5}
+a{color:inherit}
+header,main,footer{max-width:1360px;margin:0 auto;padding:0 32px}
+header{padding-top:40px;padding-bottom:14px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--mute);text-transform:uppercase}
+h1{font-size:32px;margin:8px 0;letter-spacing:-.01em}
+.lede{color:var(--mute);max-width:820px;margin:0;text-wrap:pretty}
+.links{font-size:14px;margin-top:10px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in oklab,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .in{max-width:1360px;margin:0 auto;padding:10px 32px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+nav button{border:1px solid var(--line);background:var(--panel);font:inherit;padding:6px 14px;border-radius:999px;cursor:pointer;color:var(--fg)}
+nav button[aria-pressed=true]{background:var(--fg);color:#fff;border-color:var(--fg)}
+nav button.lock{margin-left:auto;border-style:dashed}
+nav button.secret[aria-pressed=false]{background:#2a2840;color:#d9d4f4;border-color:#2a2840}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:20px;padding:20px 0}
+.stagewrap{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+#stage{position:relative;height:min(64vh,620px);min-height:380px;background:linear-gradient(#ecebf0,#dcd9de)}
+#stage canvas{display:block;width:100%;height:100%}
+#stage.pixel canvas{image-rendering:pixelated}
+#err{display:none;position:absolute;inset:0;align-items:center;justify-content:center;text-align:center;padding:24px;color:var(--mute)}
+.hud{position:absolute;left:12px;top:10px;font-family:var(--mono);font-size:12px;color:#55505a;background:rgba(255,255,255,.75);padding:4px 8px;border-radius:6px;pointer-events:none}
+.tools{display:flex;flex-direction:column;gap:10px;padding:12px 14px;border-top:1px solid var(--line)}
+.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.row > b{font-size:12px;font-family:var(--mono);color:var(--mute);font-weight:600;min-width:62px}
+.seg button{border:1px solid var(--line);background:#faf9f7;font:inherit;font-size:13px;padding:4px 10px;border-radius:7px;cursor:pointer;color:var(--fg)}
+.seg button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);background:var(--accent-soft);font-weight:600}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;min-width:0}
+.card h2{margin:0;font-size:24px}.card .sub{color:var(--mute);font-size:14px;margin-top:2px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:13px;margin:12px 0}
+.kv dt{color:var(--mute)}.kv dd{margin:0}
+.pal{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}
+.sw{display:flex;align-items:center;gap:6px;font-size:12px;border:1px solid var(--line);border-radius:6px;padding:2px 8px 2px 3px;background:#faf9f7}
+.sw i{width:18px;height:18px;border-radius:4px;border:1px solid rgba(0,0,0,.15);display:block}
+.sw code{font-family:var(--mono);font-size:11px;color:var(--mute)}
+.card h3,.sec h3{font-size:12px;font-family:var(--mono);color:var(--mute);letter-spacing:.06em;text-transform:uppercase;margin:14px 0 6px}
+.card ul{margin:0;padding-left:18px;font-size:13.5px}.card li{margin:2px 0}
+.card .lk{display:flex;flex-direction:column;gap:5px;font-family:var(--mono);font-size:12px;margin-top:10px}
+.card .lk a{color:var(--mute);text-decoration:none;border:1px solid var(--line);padding:5px 9px;border-radius:6px;background:#faf9f7}
+.card .lk a:hover{color:var(--fg)}
+.sec{padding:8px 0 40px}
+.sec h3{display:flex;gap:10px;align-items:center;font-size:13px;margin:22px 0 10px}.sec h3::after{content:"";flex:1;height:1px;background:var(--line)}
+.vec{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px}
+.vec.faces{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.vec figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;cursor:pointer}
+.vec img{width:100%;aspect-ratio:1;display:block;object-fit:contain;background:#f1f0f2}
+.vec figcaption{font-size:12px;padding:4px 7px;display:flex;justify-content:space-between;gap:4px}
+.vec figcaption code{font-family:var(--mono);font-size:10.5px;color:var(--mute)}
+.note{font-size:13px;color:var(--mute)}
+footer{color:var(--mute);font-size:13px;padding-bottom:40px}
+@media (max-width:980px){.layout{grid-template-columns:1fr}.vec{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:760px){header,main,footer,nav .in{padding-left:16px;padding-right:16px}h1{font-size:26px}}
+</style>
+<!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix --><link rel="alternate" hreflang="ko" href="characters3d.html"><link rel="alternate" hreflang="en" href="characters3d.en.html"><link rel="alternate" hreflang="zh-CN" href="characters3d.zh.html"><link rel="alternate" hreflang="ja" href="characters3d.ja.html"><link rel="alternate" hreflang="uz" href="characters3d.uz.html"><link rel="alternate" hreflang="ru" href="characters3d.ru.html"><link rel="alternate" hreflang="vi" href="characters3d.vi.html"><link rel="alternate" hreflang="x-default" href="characters3d.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"Noto Sans SC",system-ui,sans-serif}</style><style data-i18n-cjk>*{word-break:normal!important;line-break:strict}</style>
+<style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head>
+<body>
+<header>
+  <div class="eyebrow">Fruit Fly Lab · 3D Character Settings v1.0</div>
+  <h1>3D 角色设定界面</h1>
+  <p class="lede">研究室成员 6 人（含莫亚正装）与未公开的 3 人，已按同一比例做成 3D 模型。可拖动旋转，并切换 8 个方向、2 种高度（平视 / 工厂视角）、8 种姿势、3 种表情。下方的<b>图像矢量</b>是同一模型按固定角度拍下的画面，可直接放入 3D 工厂（水泥 World）等场景。</p>
+  <p class="links"><a href="index.html">← 表情库</a> · <a href="gallery_import.html">图库导入</a> · <a href="motions.html">动作·服装库</a> · <a href="specs/3d/README.md">3D 设定书</a> · <a href="specs/3d/characters3d.json">characters3d.json</a> · <a href="specs/3d/views.json">views.json</a> · <a href="https://adminmrobo.github.io/smart_factory_world/cement/">水泥工厂 World →</a> · <a href="scenes.html">场景画</a></p>
+</header>
+<nav aria-label="选择角色"><div class="in" id="tabs"></div></nav>
+<main>
+  <div class="layout">
+    <div class="stagewrap">
+      <div id="stage"><div class="hud" id="hud">-</div><div id="err">无法加载 3D 画面。请检查网络连接（three.js）和 WebGL 支持。<br>下方的图像矢量仍可正常查看。</div></div>
+      <div class="tools">
+        <div class="row"><b>方向</b><div class="seg" id="dirs"></div></div>
+        <div class="row"><b>高度</b><div class="seg" id="elevs"></div><b style="margin-left:12px">表情</b><div class="seg" id="exprs"></div></div>
+        <div class="row"><b>姿势</b><div class="seg" id="poses"></div></div>
+        <div class="row"><b>视角</b><div class="seg" id="views"></div><div class="seg" id="flags"></div></div>
+      </div>
+    </div>
+    <aside class="card" id="info"></aside>
+  </div>
+  <section class="sec" id="vectors"></section>
+</main>
+<footer>模型：<code>chars3d/lab3d.js</code>（three.js 0.170，低多边形卡通）。图像矢量可用 <code>chars3d/tools/render_views.py</code> 重新生成。角色名与设定 © 安相善 — 未经版权人许可，不得使用画作与模型。</footer>
+
+<script type="module">
+const $ = id => document.getElementById(id);
+const [SPEC, VIEWS] = await Promise.all([fetch('specs/3d/characters3d.json').then(r => r.json()), fetch('specs/3d/views.json').then(r => r.json()).catch(() => ({ views: [] }))]);
+const ENTRIES = [];  // 탭 = 캐릭터(+모아 정장)
+SPEC.characters.forEach(c => (c.variants || [null]).forEach(v => ENTRIES.push({ c, v, id: c.key + (v && v !== 'maid' ? '_' + v : ''), label: c.ko + (v === 'suit' ? ' · 正装' : '') })));
+const S = { id: 'doctor', dir: 1, elev: 'e08', expr: 'E13', pose: 'idle', view: 'one', outline: true, pixel: false, spin: false, showHidden: false };
+const ent = () => ENTRIES.find(e => e.id === S.id);
+
+// ---------- 탭 ----------
+function drawTabs() {
+  const t = $('tabs'); t.innerHTML = '';
+  ENTRIES.filter(e => !e.c.hidden || S.showHidden).forEach(e => {
+    const b = document.createElement('button'); b.textContent = (e.c.no ? 'No.' + e.c.no + ' ' : '') + e.label;
+    if (e.c.hidden) b.className = 'secret';
+    b.setAttribute('aria-pressed', String(e.id === S.id)); b.onclick = () => { S.id = e.id; S.pose = e.c.default_pose === 'hold' ? 'hold' : 'idle'; refresh(true); };
+    t.appendChild(b);
+  });
+  const lk = document.createElement('button'); lk.className = 'lock'; lk.setAttribute('aria-expanded', String(S.showHidden));
+  lk.textContent = S.showHidden ? '隐藏未公开成员' : '🔒 查看未公开成员 (3)';
+  lk.onclick = () => { S.showHidden = !S.showHidden; if (!S.showHidden && ent().c.hidden) S.id = 'doctor'; refresh(true); };
+  t.appendChild(lk);
+}
+function seg(host, items, cur, on) {
+  const h = $(host); h.innerHTML = '';
+  items.forEach(([k, label, title]) => { const b = document.createElement('button'); b.textContent = label; if (title) b.title = title; b.setAttribute('aria-pressed', String(k === cur)); b.onclick = () => on(k); h.appendChild(b); });
+}
+function drawTools() {
+  seg('dirs', SPEC.directions.map((d, i) => [i, d.ko, d.id + ' · ' + d.yaw + '°']), S.dir, k => { S.dir = k; S.spin = false; snapCam(); drawTools(); });
+  seg('elevs', SPEC.elevations.map(e => [e.id, e.ko, e.deg + '° · ' + e.use]), S.elev, k => { S.elev = k; snapCam(); drawTools(); });
+  seg('exprs', Object.entries(SPEC.expressions).map(([k, v]) => [k, v, k]), S.expr, k => { S.expr = k; rebuild(); drawTools(); });
+  seg('poses', Object.entries(SPEC.poses).map(([k, v]) => [k, v]), S.pose, k => { S.pose = k; three?.setPose(k); drawTools(); });
+  seg('views', [['one', '单人'], ['lineup', '全员阵容'], ['factory', '工厂比例']], S.view, k => { S.view = k; rebuild(); snapCam(); drawTools(); });
+  seg('flags', [['spin', '自动旋转' + (S.spin ? ' ●' : '')], ['outline', '轮廓线' + (S.outline ? ' ●' : '')], ['pixel', '点阵模式' + (S.pixel ? ' ●' : '')]], null, k => {
+    if (k === 'spin') S.spin = !S.spin; if (k === 'outline') { S.outline = !S.outline; three?.relab(); rebuild(); } if (k === 'pixel') { S.pixel = !S.pixel; three?.resize(); }
+    drawTools();
+  });
+}
+
+// ---------- 설정 카드 ----------
+function drawInfo() {
+  const { c, v } = ent();
+  const pal = Object.entries(c.palette).map(([k, hex]) => `<span class="sw"><i style="background:${hex}"></i>${k} <code>${hex}</code></span>`).join('');
+  const ids = (v === 'suit' ? c.suit : c.identity_3d).map(x => `<li>${x}</li>`).join('');
+  const props = Object.entries(c.props || {}).map(([k, x]) => `<li><code>${k}</code> — ${x}</li>`).join('') || '<li>无</li>';
+  const f = c.factory || {};
+  const sheet = 'images/3d/_sheets/' + ent().id + '_3d_sheet.png';
+  $('info').innerHTML = `<div class="eyebrow">${c.no ? 'No.' + c.no + ' · ' : ''}${c.key}${v ? ' · ' + v : ''}</div>\n    <h2>${c.ko}${v === 'suit' ? ' (정장)' : ''}</h2><div class="sub">${c.en || ''}${c.hidden ? ' · 공개 전 실루엣' : ''}</div>\n    <dl class="kv"><dt>身高</dt><dd>相对博士 ${c.height.toFixed(2)}</dd><dt>轮廓线</dt><dd><code>${c.outline}</code></dd>\n    <dt>基础姿势</dt><dd>${SPEC.poses[c.default_pose]}</dd><dt>工厂角色</dt><dd>${f.role || '-'}${f.zone ? ' · <code>' + f.zone + '</code>' : ''}</dd></dl>\n    <h3>色板</h3><div class="pal">${pal}</div>\n    <h3>3D 固定值</h3><ul>${ids}</ul>\n    <h3>道具</h3><ul>${props}</ul>\n    <div class="lk"><a href="specs/${c.key}/00_character_core.md">2D 正式设定 · 00_character_core.md</a><a href="${sheet}">3D 设定图 PNG</a><a href="images/3d/_sheets/lab10_lineup_3d_e32.png">全员阵容（工厂视角）</a></div>`;
+}
+
+// ---------- 이미지 벡터 ----------
+function drawVectors() {
+  const { c, v } = ent(); const vv = v || '';
+  const rows = VIEWS.views.filter(r => r.key === c.key && (r.variant || '') === (vv === 'maid' ? 'maid' : vv) );
+  const fig = (r, cap) => `<figure data-dir="${r.dir}" data-elev="${r.elev}" data-pose="${r.pose}" data-expr="${r.expr}"><img loading="lazy" src="${r.file}" alt="${c.ko} ${cap}"><figcaption>${cap}<code>${r.file.split('/').pop().replace('.webp', '')}</code></figcaption></figure>`;
+  const dirKo = id => (SPEC.directions.find(d => d.id === id) || {}).ko || id;
+  let html = `<h3>图像矢量 · ${c.ko}${v === 'suit' ? ' 정장' : ''}（${rows.length} 张）</h3><p class="note">512×512 透明 WebP。所有角色比例与脚底基准线一致，并排放置时身高也对得上。点击图片，上方 3D 画面会切换到该角度与姿势。完整列表见 <a href="specs/3d/views.json">views.json</a>。</p>`;
+  SPEC.elevations.forEach(e => {
+    const rs = rows.filter(r => r.kind === 'turn' && r.elev === e.deg);
+    html += `<h3>8 方向 · ${e.ko} ${e.deg}°</h3><div class="vec">${rs.map(r => fig(r, dirKo(r.dir))).join('')}</div>`;
+  });
+  html += `<h3>8 种姿势 · 右前 25°</h3><div class="vec">${rows.filter(r => r.kind === 'pose').map(r => fig(r, SPEC.poses[r.pose])).join('')}</div>`;
+  html += `<h3>3 种表情 · 面部放大</h3><div class="vec faces">${rows.filter(r => r.kind === 'face').map(r => fig(r, SPEC.expressions[r.expr])).join('')}</div>`;
+  if (!rows.length) html += '<p class="note">尚无渲染图像。</p>';
+  $('vectors').innerHTML = html;
+  $('vectors').querySelectorAll('figure').forEach(fg => fg.onclick = () => {
+    const d = fg.dataset; const di = SPEC.directions.findIndex(x => x.id === d.dir);
+    S.dir = di >= 0 ? di : 1; S.elev = 'e' + String(d.elev).padStart(2, '0'); S.pose = d.pose; S.expr = d.expr; S.view = 'one'; S.spin = false;
+    rebuild(); snapCam(); drawTools(); window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+}
+
+// ---------- 3D ----------
+let three = null;
+try { three = await initThree(); } catch (e) { console.error(e); $('err').style.display = 'flex'; $('hud').style.display = 'none'; }
+function rebuild() { three?.rebuild(); }
+function snapCam() { three?.snap(); }
+function refresh(rb) { drawTabs(); drawTools(); drawInfo(); drawVectors(); if (rb) { rebuild(); snapCam(); } }
+
+async function initThree() {
+  const THREE = await import('three');
+  const { OrbitControls } = await import('three/addons/controls/OrbitControls.js');
+  const { createLab3D } = await import('./chars3d/lab3d.js');
+  const host = $('stage');
+  const renderer = new THREE.WebGLRenderer({ antialias: true });
+  renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  host.appendChild(renderer.domElement);
+  const scene = new THREE.Scene(); scene.background = new THREE.Color('#e6e4e9');
+  scene.add(new THREE.HemisphereLight('#ffffff', '#8a8494', 1.5));
+  const sun = new THREE.DirectionalLight('#fff8ec', 2.1); sun.position.set(-3, 7, 5); sun.castShadow = true; sun.shadow.bias = -.0005;
+  sun.shadow.mapSize.set(1024, 1024); Object.assign(sun.shadow.camera, { left: -8, right: 8, top: 8, bottom: -8 }); scene.add(sun);
+  const cam = new THREE.OrthographicCamera(-1, 1, 1, -1, .01, 200);
+  const controls = new OrbitControls(cam, renderer.domElement); controls.enableDamping = true; controls.enablePan = true;
+  controls.addEventListener('start', () => { if (S.spin) { S.spin = false; drawTools(); } });
+  const floor = new THREE.Group(); scene.add(floor);
+  let lab = createLab3D(THREE, { outline: S.outline, shadow: true });
+  const actors = []; let zoomH = 1.5, minHalfW = 0, center = new THREE.Vector3(0, .5, 0);
+
+  function makeFloor() {
+    floor.clear();
+    if (S.view === 'factory') {
+      const g = new THREE.Mesh(new THREE.PlaneGeometry(14, 10), new THREE.MeshStandardMaterial({ color: '#b9bcb6', roughness: .9 }));
+      g.rotation.x = -Math.PI / 2; g.receiveShadow = true; floor.add(g);
+      const grid = new THREE.GridHelper(14, 14, '#8d918b', '#a3a7a1'); grid.position.y = .002; floor.add(grid);
+      // 공장 소품(축척 비교용): 옛 사람 기둥 · 기계 상자 · 원통
+      const M = c => new THREE.MeshStandardMaterial({ color: c, roughness: .75 });
+      const box = new THREE.Mesh(new THREE.BoxGeometry(2.4, 1.6, 1.6), M('#6e7c86')); box.position.set(-3.6, .8, -2.2); box.castShadow = box.receiveShadow = true; floor.add(box);
+      const cyl = new THREE.Mesh(new THREE.CylinderGeometry(.9, .9, 4, 24), M('#9a6a4c')); cyl.rotation.z = Math.PI / 2; cyl.position.set(2.6, 1.2, -2.6); cyl.castShadow = true; floor.add(cyl);
+      const old = new THREE.Group(); old.position.set(-1.8, 0, 1.6); floor.add(old);
+      const o1 = new THREE.Mesh(new THREE.CylinderGeometry(.24, .3, .85, 14), M('#f4f4f4')); o1.position.y = .85; old.add(o1);
+      const o2 = new THREE.Mesh(new THREE.SphereGeometry(.24, 14, 12), M('#f1d9c2')); o2.position.y = 1.52; old.add(o2);
+      const base = new THREE.Mesh(new THREE.CylinderGeometry(.35, .35, .4, 16), M('#9fa4a0')); base.position.y = .2; old.add(base);
+    } else {
+      const d = new THREE.Mesh(new THREE.CircleGeometry(S.view === 'lineup' ? 7 : 1.1, 48), new THREE.MeshStandardMaterial({ color: '#d4d1d8', roughness: 1 }));
+      d.rotation.x = -Math.PI / 2; d.receiveShadow = true; floor.add(d);
+    }
+  }
+  function build() {
+    actors.forEach(a => { scene.remove(a); lab.dispose(a); }); actors.length = 0;
+    makeFloor();
+    const opts = e => ({ variant: e.v || undefined, expr: S.expr, pose: S.pose === 'idle' && e.c.default_pose === 'hold' ? 'hold' : S.pose });
+    if (S.view === 'lineup') {
+      const list = ENTRIES.filter(e => !e.c.hidden || S.showHidden);
+      list.forEach((e, i) => { const m = lab.build(e.c.key, opts(e)); m.position.x = (i - (list.length - 1) / 2) * 1.0; scene.add(m); actors.push(m); });
+      zoomH = 2.4; minHalfW = list.length * .5 + .3; center.set(0, .55, 0);
+    } else if (S.view === 'factory') {
+      const unit = 1.75;   // smart_factory_world 와 같은 배율
+      const list = ENTRIES.filter(e => !e.c.hidden || S.showHidden);
+      const sel = ent();
+      const m = lab.build(sel.c.key, { ...opts(sel), unit }); m.position.set(0, .4, 1.6);
+      const ped = new THREE.Mesh(new THREE.CylinderGeometry(.5, .5, .4, 20), new THREE.MeshStandardMaterial({ color: '#9fa4a0' })); ped.position.set(0, .2, 1.6); ped.receiveShadow = true; floor.add(ped);
+      scene.add(m); actors.push(m);
+      list.filter(e => e !== sel).slice(0, 6).forEach((e, i) => { const a = lab.build(e.c.key, { ...opts(e), unit }); a.position.set(1.5 + i * 1.15, 0, .4 + (i % 2) * 1.0); a.rotation.y = -.5; scene.add(a); actors.push(a); });
+      zoomH = 5.6; minHalfW = 0; center.set(1.4, 1.1, 0);
+    } else {
+      const e = ent(); const m = lab.build(e.c.key, opts(e)); scene.add(m); actors.push(m);
+      zoomH = 1.42; minHalfW = 0; center.set(0, e.c.height * .5, 0);
+    }
+    $('hud').textContent = `${ent().label} · ${SPEC.poses[S.pose]} · ${SPEC.expressions[S.expr]}` + (S.view === 'factory' ? ' · 工厂比例 ×1.75（灰色柱 = 旧版人物标记）' : '');
+  }
+  function snap() {
+    const e = SPEC.elevations.find(x => x.id === S.elev).deg * Math.PI / 180;
+    let yaw = (S.view === 'factory' ? -45 : SPEC.directions[S.dir].yaw) * Math.PI / 180;
+    if (S.view === 'lineup') { actors.forEach(a => { a.rotation.y = yaw; }); yaw = 0; }   // 라인업은 각자 같은 방향으로 돌고 카메라는 정면
+    // 방향 버튼은 모델 대신 카메라를 돌린다 — 모델 yaw만큼 돌린 것과 같은 그림
+    const dist = 20;
+    cam.position.set(center.x - Math.sin(yaw) * Math.cos(e) * dist, center.y + Math.sin(e) * dist, center.z + Math.cos(yaw) * Math.cos(e) * dist);
+    controls.target.copy(center); cam.zoom = 1; controls.update(); resize();
+  }
+  function resize() {
+    const w = host.clientWidth, h = host.clientHeight;
+    renderer.setPixelRatio(S.pixel ? .3 : Math.min(devicePixelRatio || 1, 2));
+    host.classList.toggle('pixel', S.pixel);
+    renderer.setSize(w, h);
+    const a = w / h; let hh = zoomH / 2; if (hh * a < minHalfW) hh = minHalfW / a;
+    cam.left = -hh * a; cam.right = hh * a; cam.top = hh; cam.bottom = -hh; cam.updateProjectionMatrix();
+  }
+  addEventListener('resize', resize);
+  const clock = new THREE.Clock();
+  renderer.setAnimationLoop(() => {
+    const t = clock.getElapsedTime(), dt = clock.getDelta();
+    actors.forEach(a => a.userData.update(t));
+    if (S.spin) { const v = cam.position.clone().sub(controls.target); v.applyAxisAngle(new THREE.Vector3(0, 1, 0), .006); cam.position.copy(controls.target).add(v); }
+    controls.update(); renderer.render(scene, cam);
+  });
+  build(); snap();
+  return {
+    rebuild: build, snap, resize,
+    setPose(p) { actors.forEach(a => { const c = SPEC.characters.find(x => x.key === a.userData.key); a.userData.setPose(p === 'idle' && c.default_pose === 'hold' ? 'hold' : p); }); $('hud').textContent = `${ent().label} · ${SPEC.poses[p]} · ${SPEC.expressions[S.expr]}`; },
+    relab() { lab = createLab3D(THREE, { outline: !S.outline ? false : true, shadow: true }); },
+  };
+}
+refresh(false);
+</script>
+</body>
+</html>

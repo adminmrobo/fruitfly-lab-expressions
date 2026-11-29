@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><!-- i18n:switcher --><style data-i18n-sw>.i18n-pick{display:inline-flex;align-items:center;gap:4px;margin:0 8px;font:inherit;font-size:13px;white-space:nowrap}.i18n-pick select{font:inherit;font-size:13px;padding:3px 6px;border-radius:8px;border:1px solid var(--rule,rgba(128,128,128,.5));background:var(--panel,Canvas);color:var(--text,CanvasText)}.i18n-pick.float{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));z-index:9998}#i18nBanner{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9999;font:14px/1.3 var(--font,system-ui,sans-serif)}#i18nBanner>button{border-radius:999px;padding:9px 14px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);color:var(--text,#eceaf3);box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer;font:inherit}#i18nBanner ul{position:absolute;right:0;bottom:calc(100% + 8px);margin:0;padding:6px;list-style:none;min-width:150px;border-radius:12px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);box-shadow:0 8px 24px rgba(0,0,0,.4)}#i18nBanner ul[hidden]{display:none}#i18nBanner a{display:block;padding:7px 10px;border-radius:8px;color:var(--text,#eceaf3);text-decoration:none}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--panel2,#25283a)}#i18nBanner a[aria-current]{color:var(--amber,#f1b646);font-weight:700}@media print{#i18nBanner,.i18n-pick{display:none!important}}</style><script data-i18n-skip>(function(){var C={"langs": [["ko", "한국어"], ["en", "English"], ["zh", "中文"], ["ja", "日本語"], ["uz", "Oʻzbekcha"], ["ru", "Русский"], ["vi", "Tiếng Việt"]], "urls": {"ko": "index.html", "en": "index.en.html", "zh": "index.zh.html", "ja": "index.ja.html", "uz": "index.uz.html", "ru": "index.ru.html", "vi": "index.vi.html"}, "cur": "en", "auto": true, "key": "fruitfly_lab_expressions_lang", "hosts": [["#langSw", "append"], ["nav.top .brand", "after"], ["nav .in", "append"], ["nav", "append"]], "banner": true, "select": true},cur=C.cur,ok={},de=document.documentElement;C.langs.forEach(function(l){ok[l[0]]=1});
+function U(l){return C.urls[l]}
+function save(l){try{localStorage.setItem(C.key,l)}catch(e){}}
+function saved(){try{return localStorage.getItem(C.key)}catch(e){return null}}
+function go(l){location.replace(U(l)+'?lang='+l+location.hash)}
+var shown=function(){de.style.visibility=''};
+function tryGo(l){if(location.protocol==='file:'){go(l);return}
+ de.style.visibility='hidden';var t=setTimeout(shown,2500);
+ try{fetch(U(l),{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)go(l);else{clearTimeout(t);shown()}},function(){clearTimeout(t);shown()})}catch(e){clearTimeout(t);shown()}}
+var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+if(q&&ok[q]){save(q);if(q!==cur){tryGo(q);}}
+else if(cur==='ko'&&C.auto){var s=saved(),to=null;
+ if(s&&ok[s]){if(s!=='ko')to=s;}
+ else if(location.protocol!=='file:'){var same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
+  if(!same){var nav=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()});
+   for(var i=0;i<nav.length;i++){if(nav[i]==='ko')break;if(ok[nav[i]]){to=nav[i];break;}}}}
+ if(to)tryGo(to);}
+function pick(l){save(l);location.href=U(l)+'?lang='+l+location.hash;}
+function name(l){for(var i=0;i<C.langs.length;i++)if(C.langs[i][0]===l)return C.langs[i][1];return l}
+function mount(){if(document.getElementById('i18nSel'))return;
+ if(C.select){var w=document.createElement('span');w.className='i18n-pick';w.innerHTML='<span aria-hidden="true">🌐</span>';
+  var s=document.createElement('select');s.id='i18nSel';s.setAttribute('aria-label','Language');
+  C.langs.forEach(function(l){var o=document.createElement('option');o.value=l[0];o.textContent=l[1];if(l[0]===cur)o.selected=true;s.appendChild(o);});
+  s.addEventListener('change',function(){pick(s.value)});w.appendChild(s);var put=false;
+  for(var i=0;i<C.hosts.length&&!put;i++){var h=document.querySelector(C.hosts[i][0]);if(!h)continue;var m=C.hosts[i][1];
+   if(m==='after')h.insertAdjacentElement('afterend',w);else if(m==='before')h.insertAdjacentElement('beforebegin',w);else h.appendChild(w);put=true;}
+  if(!put){w.classList.add('float');document.body.appendChild(w);}}
+ if(C.banner&&!document.getElementById('i18nBanner')){var b=document.createElement('div');b.id='i18nBanner';
+  var bt=document.createElement('button');bt.type='button';bt.setAttribute('aria-haspopup','true');bt.setAttribute('aria-expanded','false');bt.textContent='🌐 '+name(cur);
+  var ul=document.createElement('ul');ul.hidden=true;ul.setAttribute('role','menu');
+  C.langs.forEach(function(l){var li=document.createElement('li'),a=document.createElement('a');a.href=U(l[0])+'?lang='+l[0];a.textContent=l[1];a.lang=l[0];a.setAttribute('role','menuitem');
+   if(l[0]===cur)a.setAttribute('aria-current','true');a.addEventListener('click',function(e){e.preventDefault();pick(l[0])});li.appendChild(a);ul.appendChild(li);});
+  function close(){ul.hidden=true;bt.setAttribute('aria-expanded','false')}
+  bt.addEventListener('click',function(e){e.stopPropagation();ul.hidden=!ul.hidden;bt.setAttribute('aria-expanded',String(!ul.hidden))});
+  document.addEventListener('click',function(e){if(!b.contains(e.target))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();bt.focus&&!ul.hidden&&bt.focus()}});
+  b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fruit Fly Lab · Character Expression Library</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f2ee; --panel:#ffffff; --fg:#1d1b20; --mute:#77727b; --line:#e2ded8;
+  --accent:oklch(0.62 0.15 30); --accent-soft:oklch(0.95 0.03 30);
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--fg);font-family:"IBM Plex Sans KR",system-ui,sans-serif;font-size:15px;line-height:1.5}
+a{color:inherit}
+header.top{padding:40px 32px 20px;max-width:1360px;margin:0 auto}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--mute);text-transform:uppercase}
+h1{font-size:34px;line-height:1.15;margin:8px 0 10px;font-weight:700;letter-spacing:-.01em}
+.lede{color:var(--mute);max-width:720px;margin:0;text-wrap:pretty}
+.stats{display:flex;gap:28px;margin-top:18px;font-family:var(--mono);font-size:13px;color:var(--mute)}
+.stats b{color:var(--fg);font-size:18px;display:block;font-weight:600}
+
+nav.bar{position:sticky;top:0;z-index:5;background:color-mix(in oklab,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .in{max-width:1360px;margin:0 auto;padding:12px 32px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.chip{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--panel);padding:6px 14px 6px 6px;border-radius:999px;font:inherit;font-weight:500;cursor:pointer;color:var(--fg)}
+.chip img{width:30px;height:30px;border-radius:50%;object-fit:cover;image-rendering:pixelated;background:#eee}
+.chip.on{background:var(--fg);color:#fff;border-color:var(--fg)}
+.spacer{flex:1}
+.filters{display:flex;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px}
+.filters button{border:0;background:none;font:inherit;font-size:13px;padding:5px 12px;border-radius:999px;cursor:pointer;color:var(--mute)}
+.filters button.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+
+main{max-width:1360px;margin:0 auto;padding:8px 32px 80px}
+.charhead{display:grid;grid-template-columns:160px 1fr auto;gap:24px;align-items:center;padding:28px 0 8px}
+.charhead img{width:160px;height:160px;object-fit:contain;image-rendering:pixelated;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.charhead h2{margin:0 0 4px;font-size:26px}
+.charhead .alias{color:var(--mute);font-size:14px}
+.charhead p{margin:8px 0 0;max-width:640px;color:var(--fg);text-wrap:pretty}
+.links{display:flex;flex-direction:column;gap:6px;font-family:var(--mono);font-size:12px}
+.links a{color:var(--mute);text-decoration:none;border:1px solid var(--line);background:var(--panel);padding:6px 10px;border-radius:6px}
+.links a:hover{color:var(--fg)}
+
+h3{font-size:13px;font-family:var(--mono);color:var(--mute);font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin:32px 0 12px;display:flex;gap:10px;align-items:center}
+h3::after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;cursor:pointer;transition:transform .15s,box-shadow .15s;text-align:left;padding:0;font:inherit;color:inherit}
+.card:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.card img{width:100%;aspect-ratio:1;object-fit:contain;display:block;image-rendering:pixelated;background:#f8f7f5}
+.card .cap{padding:9px 11px;display:flex;justify-content:space-between;align-items:baseline;gap:6px}
+.card .ko{font-weight:500}
+.card .id{font-family:var(--mono);font-size:11px;color:var(--mute)}
+.badge{font-family:var(--mono);font-size:10px;color:var(--accent);background:var(--accent-soft);padding:1px 6px;border-radius:4px;margin-left:4px}
+
+dialog{border:0;border-radius:14px;padding:0;max-width:980px;width:calc(100% - 40px);max-height:calc(100vh - 40px);box-shadow:0 30px 80px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(20,18,22,.55)}
+.dlg{display:grid;grid-template-columns:380px 1fr;min-height:0}
+.dlg .pic{background:#f8f7f5;display:flex;align-items:center;justify-content:center;padding:20px;border-right:1px solid var(--line)}
+.dlg .pic img{width:100%;image-rendering:pixelated}
+.dlg .info{padding:24px 26px;overflow:auto;max-height:calc(100vh - 40px)}
+.dlg h4{margin:0;font-size:22px}
+.dlg .meta{font-family:var(--mono);font-size:12px;color:var(--mute);margin:4px 0 16px}
+.dlg dl{display:grid;grid-template-columns:96px 1fr;gap:6px 14px;margin:0 0 16px;font-size:14px}
+.dlg dt{color:var(--mute)}
+.dlg dd{margin:0}
+.dlg .lbl{font-family:var(--mono);font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em;margin:16px 0 6px;display:flex;justify-content:space-between;align-items:center}
+.dlg pre{margin:0;background:#1d1b20;color:#eae6ee;font-family:var(--mono);font-size:12px;line-height:1.55;padding:12px 14px;border-radius:8px;white-space:pre-wrap;word-break:break-word}
+.copy{border:1px solid var(--line);background:var(--panel);font:inherit;font-size:11px;padding:3px 9px;border-radius:5px;cursor:pointer}
+.close{position:absolute;top:12px;right:12px;border:0;background:rgba(255,255,255,.9);width:32px;height:32px;border-radius:50%;font-size:18px;cursor:pointer}
+.nav2{display:flex;gap:8px;margin-top:18px}
+.nav2 button{flex:1;border:1px solid var(--line);background:var(--panel);font:inherit;padding:8px;border-radius:8px;cursor:pointer}
+footer{max-width:1360px;margin:0 auto;padding:0 32px 40px;color:var(--mute);font-size:13px}
+@media (max-width:760px){
+  .charhead{grid-template-columns:96px 1fr}.charhead img{width:96px;height:96px}.links{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}
+  .dlg{grid-template-columns:1fr}.dlg .pic{border-right:0;border-bottom:1px solid var(--line)}
+  header.top,nav .in,main{padding-left:18px;padding-right:18px}
+}
+</style>
+<!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix --><!-- lab-kg:head -->
+<meta name="citation_title" content="Fruit Fly Lab · Character Expression Library">
+<meta name="dc.title" content="Fruit Fly Lab · Character Expression Library">
+<meta name="dc.date" content="2026-11-29">
+<meta name="dc.language" content="ko">
+<meta name="dc.type" content="InteractiveResource">
+<meta name="citation_author" content="Ahn Sangsun">
+<meta name="dcterms.isPartOf" content="Fruit Fly Lab · Character Expression Library">
+<!-- /lab-kg:head -->
+<link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="alternate" hreflang="zh-CN" href="index.zh.html"><link rel="alternate" hreflang="ja" href="index.ja.html"><link rel="alternate" hreflang="uz" href="index.uz.html"><link rel="alternate" hreflang="ru" href="index.ru.html"><link rel="alternate" hreflang="vi" href="index.vi.html"><link rel="alternate" hreflang="x-default" href="index.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"IBM Plex Sans","IBM Plex Sans KR",system-ui,sans-serif}</style>
+<style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head>
+<body>
+<header class="top">
+  <div class="eyebrow">Fruit Fly Lab · Expression Library v1.1</div>
+  <h1>Fruit Fly Lab Character Expression Library</h1>
+  <p class="lede">4 characters × 24 shared expressions. Every image links 1:1 to the spec MD with the same ID (E01–E24), and each spec includes a ready-to-use generation prompt. Click a card to see its spec and prompt.</p>
+  <div class="stats"><div><b>4</b> characters</div><div><b>24</b> expressions / character</div><div><b>96</b> images · specs</div></div>
+</header>
+
+<nav class="bar"><div class="in">
+  <div id="chars" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+  <div class="spacer"></div>
+  <div class="filters" id="filters"></div>
+</div></nav>
+
+<main id="main"></main>
+
+<!-- lab-kg:body -->
+<section class="kgx kgx-sec" id="kg"><div class="kgx-wrap">
+<h2>Knowledge index — look things up on this page</h2>
+<p class="kgx-sub">This page gathers its concepts, methods, biological counterparts, claims, and open questions in one place. Search, click an item to see its neighbors, and use "Go to explanation" to return to the main text.</p>
+<div id="kg-mount"></div>
+</div></section>
+<section class="kgx kgx-sec" id="export"><div class="kgx-wrap">
+<h2>Ontology & bibliography package — take this page's knowledge with you</h2>
+<p class="kgx-sub">Download the knowledge index as files, with sources. Use them with Zotero (BibTeX, RIS), Protégé (Turtle), Neo4j and Gephi (CSV), or to merge multiple pages (kg.json).</p>
+<div id="export-mount"></div>
+</div></section>
+<script type="application/json" id="kg-raw">{"version": "1.0", "page": "design_handoff_expression_library/index", "nodes": [{"id": "lab:term/library", "type": "Term", "label": {"ko": "표정 라이브러리", "en": "expression-library"}, "page": "design_handoff_expression_library/index", "anchor": "#main", "level": 2, "status": "known", "confidence": "low", "coverage": "explained", "domain": ["ml"], "match": [], "auto": "llmkg-2026-11-29", "definition": {"ko": "캐릭터 4명이 공통으로 가진 표정 24종의 이미지를 모아 둔 라이브러리이다.", "en": "A library of images of the 24 expressions shared by all four characters."}}, {"id": "lab:term/expression-id", "type": "Term", "label": {"ko": "표정 ID(E01~E24)", "en": "expression-id"}, "page": "design_handoff_expression_library/index", "anchor": "#main", "level": 2, "status": "known", "confidence": "low", "coverage": "explained", "domain": ["ml"], "match": [], "auto": "llmkg-2026-11-29", "definition": {"ko": "각 표정 이미지에 붙는 E01~E24 형식의 고유 번호로, 이미지와 명세 문서를 연결하는 기준이다.", "en": "A unique number in the form E01–E24 attached to each expression image, serving as the key that links an image to its spec document."}}, {"id": "lab:term/spec-md", "type": "Term", "label": {"ko": "표정 명세 MD", "en": "expression-spec-md"}, "page": "design_handoff_expression_library/index", "anchor": "#dlgBody", "level": 2, "status": "known", "confidence": "low", "coverage": "explained", "domain": ["ml"], "match": [], "auto": "llmkg-2026-11-29", "definition": {"ko": "같은 ID의 이미지와 1:1로 연결된 마크다운 문서로, 바로 쓸 수 있는 생성 프롬프트가 들어 있다.", "en": "A Markdown document linked 1:1 to the image with the same ID, containing a ready-to-use generation prompt."}}, {"id": "lab:concept/prompt", "type": "Concept", "label": {"ko": "생성 프롬프트", "en": "generation-prompt"}, "page": "design_handoff_expression_library/index", "anchor": "#dlgBody", "level": 2, "status": "known", "confidence": "low", "coverage": "explained", "domain": ["ml"], "match": [], "auto": "llmkg-2026-11-29", "definition": {"ko": "표정 이미지를 만들어 내기 위해 명세에 적어 둔, 바로 쓸 수 있는 지시문이다.", "en": "A ready-to-use instruction written in the spec for producing the expression image."}}, {"id": "lab:term/one-to-one-mapping", "type": "Term", "label": {"ko": "이미지-명세 1:1 연결", "en": "image-spec-mapping"}, "page": "design_handoff_expression_library/index", "anchor": "#main", "level": 2, "status": "known", "confidence": "low", "coverage": "explained", "domain": ["ml"], "match": [], "auto": "llmkg-2026-11-29", "definition": {"ko": "모든 이미지가 같은 ID의 명세 문서와 하나씩 짝지어지도록 하는 연결 규칙이다.", "en": "A linking rule that pairs every image with exactly one spec document of the same ID."}}, {"id": "lab:term/readme", "type": "Term", "label": {"ko": "README 안내", "en": "readme"}, "page": "design_handoff_expression_library/index", "anchor": "#main", "level": 2, "status": "known", "confidence": "low", "coverage": "explained", "domain": ["ml"], "match": [], "auto": "llmkg-2026-11-29", "definition": {"ko": "표정 ID 체계와 연결 규칙, 저장소 구성을 설명하는 안내 문서이다.", "en": "A guide document explaining the expression ID scheme, the linking rule, and the repository layout."}}, {"id": "lab:topic/prompting", "type": "Topic", "label": {"ko": "프롬프팅", "en": "Prompting"}, "page": "design_handoff_expression_library/index", "anchor": "#kg", "level": 1, "status": "known", "confidence": "medium", "auto": "llmkg-2026-11-29"}], "edges": [{"s": "lab:concept/prompt", "p": "lab:broader", "o": "lab:topic/prompting", "anchor": "#dlgBody", "confidence": "low"}, {"s": "lab:term/spec-md", "p": "lab:broader", "o": "lab:topic/prompting", "anchor": "#dlgBody", "confidence": "low"}, {"s": "lab:term/expression-id", "p": "lab:prerequisiteOf", "o": "lab:term/one-to-one-mapping", "anchor": "#main", "confidence": "low"}, {"s": "lab:term/one-to-one-mapping", "p": "lab:relatedTo", "o": "lab:term/spec-md", "anchor": "#main", "confidence": "low"}, {"s": "lab:term/spec-md", "p": "lab:partOf", "o": "lab:term/library", "anchor": "#dlgBody", "confidence": "low"}, {"s": "lab:concept/prompt", "p": "lab:partOf", "o": "lab:term/spec-md", "anchor": "#dlgBody", "confidence": "low"}, {"s": "lab:term/readme", "p": "lab:relatedTo", "o": "lab:term/expression-id", "anchor": "#main", "confidence": "low"}]}</script>
+<script type="application/ld+json" id="kg-ld">{"@context":{"@vocab":"urn:lab:","lab":"urn:lab:","skos":"http://www.w3.org/2004/02/skos/core#","schema":"https://schema.org/","dct":"http://purl.org/dc/terms/","prov":"http://www.w3.org/ns/prov#","rdfs":"http://www.w3.org/2000/01/rdf-schema#"},"@graph":[{"@id":"urn:lab:page/01","@type":["schema:LearningResource","schema:WebPage"],"schema:name":"초파리 연구실 · 캐릭터 표정 라이브러리","schema:dateCreated":"2026-11-29","schema:version":"1.1","dct:isPartOf":"초파리 연구실 · 캐릭터 표정 라이브러리","schema:about":[{"@id":"lab:term/library"},{"@id":"lab:term/expression-id"},{"@id":"lab:term/spec-md"},{"@id":"lab:concept/prompt"},{"@id":"lab:term/one-to-one-mapping"}],"schema:educationalLevel":"입문~중급","dct:source":[]},{"@id":"lab:term/library","@type":["lab:Term","skos:Concept"],"skos:prefLabel":[{"@value":"표정 라이브러리","@language":"ko"},{"@value":"expression-library","@language":"en"}],"skos:definition":[{"@value":"캐릭터 4명이 공통으로 가진 표정 24종의 이미지를 모아 둔 라이브러리이다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"design_handoff_expression_library/index","lab:anchor":"#main"},{"@id":"lab:term/expression-id","@type":["lab:Term","skos:Concept"],"skos:prefLabel":[{"@value":"표정 ID(E01~E24)","@language":"ko"},{"@value":"expression-id","@language":"en"}],"skos:definition":[{"@value":"각 표정 이미지에 붙는 E01~E24 형식의 고유 번호로, 이미지와 명세 문서를 연결하는 기준이다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"design_handoff_expression_library/index","lab:anchor":"#main","lab:prerequisiteOf":[{"@id":"lab:term/one-to-one-mapping"}]},{"@id":"lab:term/spec-md","@type":["lab:Term","skos:Concept"],"skos:prefLabel":[{"@value":"표정 명세 MD","@language":"ko"},{"@value":"expression-spec-md","@language":"en"}],"skos:definition":[{"@value":"같은 ID의 이미지와 1:1로 연결된 마크다운 문서로, 바로 쓸 수 있는 생성 프롬프트가 들어 있다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"design_handoff_expression_library/index","lab:anchor":"#dlgBody","lab:broader":[{"@id":"lab:topic/prompting"}],"skos:broader":[{"@id":"lab:topic/prompting"}],"lab:partOf":[{"@id":"lab:term/library"}]},{"@id":"lab:concept/prompt","@type":["lab:Concept","skos:Concept"],"skos:prefLabel":[{"@value":"생성 프롬프트","@language":"ko"},{"@value":"generation-prompt","@language":"en"}],"skos:definition":[{"@value":"표정 이미지를 만들어 내기 위해 명세에 적어 둔, 바로 쓸 수 있는 지시문이다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"design_handoff_expression_library/index","lab:anchor":"#dlgBody","lab:broader":[{"@id":"lab:topic/prompting"}],"skos:broader":[{"@id":"lab:topic/prompting"}],"lab:partOf":[{"@id":"lab:term/spec-md"}]},{"@id":"lab:term/one-to-one-mapping","@type":["lab:Term","skos:Concept"],"skos:prefLabel":[{"@value":"이미지-명세 1:1 연결","@language":"ko"},{"@value":"image-spec-mapping","@language":"en"}],"skos:definition":[{"@value":"모든 이미지가 같은 ID의 명세 문서와 하나씩 짝지어지도록 하는 연결 규칙이다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"design_handoff_expression_library/index","lab:anchor":"#main","lab:relatedTo":[{"@id":"lab:term/spec-md"}],"skos:related":[{"@id":"lab:term/spec-md"}]},{"@id":"lab:term/readme","@type":["lab:Term","skos:Concept"],"skos:prefLabel":[{"@value":"README 안내","@language":"ko"},{"@value":"readme","@language":"en"}],"skos:definition":[{"@value":"표정 ID 체계와 연결 규칙, 저장소 구성을 설명하는 안내 문서이다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"design_handoff_expression_library/index","lab:anchor":"#main","lab:relatedTo":[{"@id":"lab:term/expression-id"}],"skos:related":[{"@id":"lab:term/expression-id"}]},{"@id":"lab:topic/prompting","@type":["lab:Topic","skos:Concept"],"skos:prefLabel":[{"@value":"프롬프팅","@language":"ko"},{"@value":"Prompting","@language":"en"}],"lab:level":1,"lab:status":"known","lab:confidence":"medium","lab:page":"design_handoff_expression_library/index","lab:anchor":"#kg"}]}</script>
+<script type="application/json" id="refs-csl">[]</script>
+<script type="application/json" id="page-meta">{"title": "Fruit Fly Lab · Character Expression Library", "number": "01", "series": "Fruit Fly Lab · Character Expression Library", "date": "2026-11-29", "version": "1.1", "creator": [{"name": "안상선", "role": "author"}], "contributor": [{"name": "AI 보조 제작", "role": "assistant"}], "about": ["lab:term/library", "lab:term/expression-id", "lab:term/spec-md", "lab:concept/prompt", "lab:term/one-to-one-mapping"], "basedOn": [], "educationalLevel": "입문~중급", "license": "", "url": "https://adminmrobo.github.io/fruitfly-lab-expressions/design_handoff_expression_library/index.html", "registry": "KG_00_registry 0.3", "seeAlso": "", "suggestedCitation": "Ahn Sangsun (2026). Fruit Fly Lab · Character Expression Library.", "title_ko": "초파리 연구실 · 캐릭터 표정 라이브러리", "series_ko": "초파리 연구실 · 캐릭터 표정 라이브러리", "suggestedCitation_ko": "안상선 (2026). 초파리 연구실 · 캐릭터 표정 라이브러리.", "language": ["en"], "translationOf": "index.html"}</script>
+<!-- /lab-kg:body -->
+<footer>For the expression ID system and linking rules, see <a href="specs/README.md">specs/README.md</a>; for repo guide, see <a href="README.md">README.md</a>.</footer>
+
+<dialog id="dlg"><button class="close" onclick="dlg.close()" aria-label="Close">×</button><div class="dlg" id="dlgBody"></div></dialog>
+
+<script>
+const CHARS = {
+  haru:{name:'Haru',alias:'Stage name Sena · Assistant',desc:'The researcher who actually does all the work. Handles careful experiments, records, and score tracking. Long hair in pink-and-navy two-tone, two bun tops, lavender hoodie + white lab coat.'},
+  doctor:{name:'Doctor',alias:'Professor · Commentator, judge, host',desc:'A confident chibi scientist who judges by theory and by shouting. Charcoal spiky hair with a white stripe, bold brows, teal glasses, white coat + black vest. Signature: purple flames.'},
+  jupanbot:{name:'AbaBot',alias:'AbaBot · Rival B "Certain"',desc:'A boxy retro computer robot holding an abacus. A certainty type who trusts numbers. "The data says so!" Screen colors (green, red, blue, amber), pixel effects and abacus moves show emotion boldly.'},
+  fruitfly:{name:'Fruit Fly',alias:'Fruit Fly Researcher · Rival A "Doubtful"',desc:'A small but sharp researcher who judges by curiosity and biological intuition. "Is that really so?" Red compound eyes, navy helmet with cables, white coat.'}
+};
+const CAT = {all:'All',basic:'Basic emotions',assistant:'Work',subtle:'Subtle emotions',comic:'Comic exaggeration'};
+const cache = {};
+let cur = localStorage.getItem('lib_char') || 'haru';
+let filt = localStorage.getItem('lib_filter') || 'all';
+let list = [], idx = 0;
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+async function load(k){
+  if(!cache[k]) cache[k] = await (await fetch(`specs/${k}/expressions.json`)).json();
+  return cache[k];
+}
+
+function drawNav(){
+  $('#chars').innerHTML = Object.entries(CHARS).map(([k,c]) =>
+    `<button class="chip ${k===cur?'on':''}" data-k="${k}"><img src="images/${k}/E13_neutral.png" alt="">${c.name}</button>`).join('');
+  $('#chars').querySelectorAll('button').forEach(b => b.onclick = () => { cur=b.dataset.k; localStorage.setItem('lib_char',cur); render(); });
+  $('#filters').innerHTML = Object.entries(CAT).map(([k,v]) => `<button class="${k===filt?'on':''}" data-k="${k}">${v}</button>`).join('');
+  $('#filters').querySelectorAll('button').forEach(b => b.onclick = () => { filt=b.dataset.k; localStorage.setItem('lib_filter',filt); render(); });
+}
+
+async function render(){
+  drawNav();
+  const data = await load(cur);
+  const c = CHARS[cur];
+  list = data.filter(d => filt==='all' || d.category===filt);
+  const groups = {};
+  list.forEach(d => (groups[d.category] = groups[d.category] || []).push(d));
+  let html = `<section class="charhead" data-screen-label="${c.name}">\n    <img src="images/${cur}/E13_neutral.png" alt="${esc(c.name)}">\n    <div><h2>${esc(c.name)}</h2><div class="alias">${esc(c.alias)}</div><p>${esc(c.desc)}</p></div>\n    <div class="links">\n      <a href="specs/${cur}/00_character_core.md">00_character_core.md</a>\n      <a href="specs/${cur}/README.md">README.md (expression list)</a>\n      <a href="specs/${cur}/expressions.json">expressions.json</a>\n    </div></section>`;
+  for(const k of ['basic','assistant','subtle','comic']){
+    if(!groups[k]) continue;
+    html += `<h3>${CAT[k]}</h3><div class="grid">` + groups[k].map(d => {
+      const i = list.indexOf(d);
+      return `<button class="card" data-i="${i}"><img loading="lazy" src="${d.image}" alt="${esc(d.ko)}">
+        <div class="cap"><span class="ko">${esc(d.ko)}</span><span class="id">${d.id}${d.original_match?'<span class="badge">원본</span>':''}</span></div></button>`;
+    }).join('') + `</div>`;
+  }
+  $('#main').innerHTML = html;
+  $('#main').querySelectorAll('.card').forEach(b => b.onclick = () => openDlg(+b.dataset.i));
+}
+
+function openDlg(i){
+  idx = (i + list.length) % list.length;
+  const d = list[idx];
+  const lines = (d.lines || [d.line_haru, d.line_sena]).filter(Boolean);
+  $('#dlgBody').innerHTML = `\n    <div class="pic"><img src="${d.image}" alt="${esc(d.ko)}"></div>\n    <div class="info">\n      <h4>${esc(d.ko)} <span style="color:var(--mute);font-weight:400;font-size:16px">${esc(d.en)}</span></h4>\n      <div class="meta">${CHARS[cur].name} · ${d.id} · ${esc(d.category_ko)}</div>\n      <dl>\n        <dt>Image</dt><dd><a href="${d.image}">${d.image}</a></dd>\n        <dt>Spec</dt><dd><a href="${d.spec}">${d.spec}</a></dd>\n        <dt>Source match</dt><dd>${esc(d.original_match || '신규 표정')}</dd>\n        ${lines.length ? `<dt>대사 예시</dt><dd>${lines.map(l=>'“'+esc(l)+'”').join('<br>')}</dd>` : ''}\n      </dl>\n      <div class="lbl">Generation prompt (EN)<button class="copy" data-t="p">Copy</button></div>\n      <pre id="pP">${esc(d.prompt_en)}</pre>\n      ${d.negative_en ? `<div class="lbl">네거티브 프롬프트<button class="copy" data-t="n">복사</button></div><pre id="pN">${esc(d.negative_en)}</pre>` : ''}\n      <div class="nav2"><button id="prev">← Prev</button><button id="next">Next →</button></div>\n    </div>`;
+  $('#dlgBody').querySelectorAll('.copy').forEach(b => b.onclick = () => {
+    navigator.clipboard.writeText(b.dataset.t==='p' ? d.prompt_en : d.negative_en);
+    b.textContent = 'Copied'; setTimeout(()=>b.textContent='Copy', 1200);
+  });
+  $('#prev').onclick = () => openDlg(idx-1);
+  $('#next').onclick = () => openDlg(idx+1);
+  if(!dlg.open) dlg.showModal();
+}
+const dlg = $('#dlg');
+document.addEventListener('keydown', e => {
+  if(!dlg.open) return;
+  if(e.key==='ArrowRight') openDlg(idx+1);
+  if(e.key==='ArrowLeft') openDlg(idx-1);
+});
+dlg.addEventListener('click', e => { if(e.target===dlg) dlg.close(); });
+render();
+</script>
+<!-- lab-kg:script -->
+<script src="../kg/kgx.en.js"></script>
+<!-- /lab-kg:script -->
+</body>
+</html>
