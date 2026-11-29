@@ -25,3 +25,4 @@
 | v1.14 | 2026-11-19 | [fruitfly_character_db_v1.14_2026-11-19.xlsx](fruitfly_character_db_v1.14_2026-11-19.xlsx) | 폰 배경 셀카 재검수 — 재생성 권장 7장(P3 팔 3~4개), 하루·모아 P3를 삼각대 타이머 촬영으로 변경 |
 | v1.15 | 2026-11-19 | [fruitfly_character_db_v1.15_2026-11-19.xlsx](fruitfly_character_db_v1.15_2026-11-19.xlsx) | 폰 배경 셀카 2차 반영 — 4장 교체, 남은 재생성 4장 + 선택 1장 |
 | v1.16 | 2026-11-30 | [fruitfly_character_db_v1.16_2026-11-30.xlsx](fruitfly_character_db_v1.16_2026-11-30.xlsx) | 캐릭터 설정 시트 벡터 추가: sheet_vector(28행, planned) — S1 기본 설정 시트(하루·시아·모아·박사 × 벡터·3D·실사 코스프레) 12 · S2 레퍼런스·턴어라운드 6 · S3 연대별 화풍 4분할 6 · S4 외출복 프로필 카드 4 |
+| v1.17 | 2026-11-30 | [fruitfly_character_db_v1.17_2026-11-30.xlsx](fruitfly_character_db_v1.17_2026-11-30.xlsx) | sheet_vector에 S5 흑백 만화·컬러 애니 표정 9분할 4행 · S6 컬러 애니 고운·개그 표정 9분할 4행 추가(총 36행, planned) |

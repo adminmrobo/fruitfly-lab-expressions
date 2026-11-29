@@ -1,4 +1,4 @@
-# Genspark 요청 R1_haru — 설정 시트 6장
+# Genspark 요청 R1_haru — 설정 시트 8장
 
 새 대화 하나에서 아래 순서대로 한 장씩 요청합니다. 매번 첨부 그림을 다시 넣습니다.
 
@@ -74,6 +74,28 @@ Vertical 3:4 character profile card on a soft cream background. The upper half h
 네거티브:
 ```
 text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, short skirt, bare shoulders, short hair, missing hair buns, missing navy streak, different eye color, glasses, twin tails
+```
+
+## 7. 하루 · S5 · 흑백 만화 5 + 컬러 애니 4
+- 비율 1:1 · 저장 이름 `SH5_mix9.png` (폴더 `images/sheets/haru/`)
+
+```
+Square 3 by 3 grid of nine tight face close-ups of the same character, thin white gutters, no borders. The panels alternate like a checkerboard between black-and-white manga ink art and full-color TV anime screenshots: corners and center are black-and-white manga ink with fine pen hatching, screentone dots and white highlights; the four edge-middle panels are full-color anime with cool blue evening lighting. Character: Haru, an adult woman in her twenties with a cute anime look, lab assistant, long straight pink hair with navy blue streaks including a thick navy streak down the center of the bangs, two round messy hair buns on top of the head, a small ahoge, big bright blue eyes, light peach skin, wearing a lavender hoodie with white drawstrings over a white t-shirt, under an open white knee-length lab coat, rolled-up jeans and lavender sneakers. Panel 1 (manga): sly confident smile, head tilted, one eye slightly narrowed. Panel 2 (color): flat unimpressed glare with a dark shadow band across the upper face over the eyes, eyes glowing in the shade, mouth a small flat line. Panel 3 (manga): playful hush gesture, index finger touching her lips, gentle blush, a small empty round speech balloon at the edge with nothing inside. Panel 4 (color): sulky sideways glare with the dark shadow band over the eyes, small pout. Panel 5 (manga, center): startled wide eyes and small open mouth, both hands pulling a plaid scarf up to her chin, short impact lines in the corner. Panel 6 (color): narrowed glare with the dark shadow band, small open mouth as if about to complain. Panel 7 (manga): teary eyes with heavy blush, one hand pressed near the mouth, screentone background. Panel 8 (color): blank wide-eyed stare with a shadowed face, surrounded by several jagged purple zigzag shapes as an ominous rumble effect, the shapes are abstract and contain no letters. Panel 9 (manga): embarrassed, covering the mouth with the back of the hand, a sweat drop, eyes looking away. Keep hair design, accessories and eye color identical in every panel; in the black-and-white panels the colors become grayscale but the same shapes. the same single character in every section, identical face, hair and outfit colors as the reference image, no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark
+```
+네거티브:
+```
+text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, katakana, sound effect lettering, onomatopoeia text, all panels in color, all panels in black and white, short hair, missing hair buns, missing navy streak, different eye color, glasses, twin tails
+```
+
+## 8. 하루 · S6 · 컬러 애니 고운·개그
+- 비율 1:1 · 저장 이름 `SH6_gag9.png` (폴더 `images/sheets/haru/`)
+
+```
+Square 3 by 3 grid of nine full-color TV anime screenshot-style close-ups of the same character, thin white gutters, soft film-like lighting and detailed painted backgrounds: a sunny rooftop with a railing and blue sky, a leafy forest path, an outdoor metal staircase, a bright window. One art style throughout, alternating between pretty expressions and comically collapsed gag faces. Character: Haru, an adult woman in her twenties with a cute anime look, lab assistant, long straight pink hair with navy blue streaks including a thick navy streak down the center of the bangs, two round messy hair buns on top of the head, a small ahoge, big bright blue eyes, light peach skin, wearing a lavender hoodie with white drawstrings over a white t-shirt, under an open white knee-length lab coat, rolled-up jeans and lavender sneakers. Panel 1: side view, eyes closed in a soft happy smile, cheeks puffed slightly, light blush, wind in her hair, rooftop sky. Panel 2: gag face, tiny pupils in big white eyes, wobbly forced smile, sweat on the cheeks, forest background. Panel 3: leaning in with eyes squeezed shut and a big toothy grin, blush. Panel 4: head tilted down, eyes softly closed, calm sleepy smile. Panel 5: extreme close-up gag face, small round pupils, furrowed brows, mouth squeezed into a wavy pout, sweat drop, warm light from one side. Panel 6: eyes shut in > < shapes, mouth wide open laughing with the tongue showing. Panel 7: lying sideways on a step, drowsy half-closed eyes, a little dazed. Panel 8: half-lidded unimpressed look, small open mouth, slumped shoulders, staircase background. Panel 9: blank stare with big round dark dot eyes, mouth a tiny line, holding a bag strap. Keep the hair design, accessories, eye color and outfit identical in every panel even in the gag faces. the same single character in every section, identical face, hair and outfit colors as the reference image, no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark
+```
+네거티브:
+```
+text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, black and white manga, different art style per panel, short hair, missing hair buns, missing navy streak, different eye color, glasses, twin tails
 ```
 
 ## 받은 뒤 확인

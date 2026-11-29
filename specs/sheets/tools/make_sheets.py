@@ -6,7 +6,7 @@ import json, os, zipfile
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
 OUT = os.path.join(ROOT, "specs", "sheets")
-VERSION, DATE = "1.0", "2026-11-30"
+VERSION, DATE = "1.2", "2026-11-30"
 BASE_URL = "https://adminmrobo.github.io/fruitfly-lab-expressions/"
 
 NO_TEXT = ("no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, "
@@ -112,10 +112,18 @@ SHEETS = [
  dict(id="S4", ko="외출복 프로필 카드", slug="card", ratio="3:4", size="1200×1600",
       what="창가 거실 장면 띠 + 전신(외출복) + 오른쪽 아래 얼굴 인셋 + 왼쪽 세로 이름 자리(비움)",
       who=HUMANS, renders=["card"]),
+ dict(id="S5", ko="흑백 만화·컬러 애니 표정 9분할", slug="mix9", ratio="1:1", size="1600×1600",
+      what="3×3 얼굴 클로즈업 — 흑백 만화 펜화 5장과 컬러 애니 4장을 바둑판처럼 번갈아 배치, 눈가 그림자 노려보기·쉿·놀람·눈물·당황 등",
+      who=HUMANS, renders=["mix"]),
+ dict(id="S6", ko="컬러 애니 고운 얼굴·개그 얼굴 9분할", slug="gag9", ratio="1:1", size="1600×1600",
+      what="3×3 컬러 애니 장면 캡처풍 — 같은 작화 안에서 고운 표정과 무너진 개그 표정을 오가며, 옥상·숲·계단 같은 실제 배경",
+      who=HUMANS, renders=["gag"]),
 ]
 
 EXPR_MAP = {"S1": "중립 E13 · 옅은 미소 E01 · 진지 E09 · 놀람 E04 · 곤란 E14",
-            "S2": "기쁨 E01 · 슬픔 E02 · 화남 E03 · 멍 E23"}
+            "S2": "기쁨 E01 · 슬픔 E02 · 화남 E03 · 멍 E23",
+            "S6": "고운: 눈 감은 미소 E01 · 이 드러낸 웃음 E16 · 졸린 눈 E17 · 혀 내민 웃음 E25 / 개그: 작은 동공 땀 미소 E20 · 오므린 입 클로즈업 E14 · 멍한 점 눈 E23 · 반쯤 감은 시큰둥 E18 · 멍한 큰 눈 E15",
+            "S5": "흑백: 능청 미소 E16 · 쉿 E25 · 깜짝 E04 · 눈물 E21 · 입 가린 당황 E15 / 컬러: 그림자 노려보기 E03 · 삐죽 노려보기 E18 · 입 벌린 노려보기 E22 · 무표정 압박 E23"}
 
 
 def s1(k, r):
@@ -181,6 +189,46 @@ def s4(k):
     return p, neg
 
 
+def s5(k):
+    c = CH[k]; he = c["he"]; his = "his" if he == "he" else "her"
+    p = ("Square 3 by 3 grid of nine tight face close-ups of the same character, thin white gutters, no borders. "
+         "The panels alternate like a checkerboard between black-and-white manga ink art and full-color TV anime screenshots: "
+         "corners and center are black-and-white manga ink with fine pen hatching, screentone dots and white highlights; "
+         "the four edge-middle panels are full-color anime with cool blue evening lighting. "
+         f"Character: {c['core']}. "
+         f"Panel 1 (manga): sly confident smile, head tilted, one eye slightly narrowed. "
+         f"Panel 2 (color): flat unimpressed glare with a dark shadow band across the upper face over the eyes, eyes glowing in the shade, mouth a small flat line. "
+         f"Panel 3 (manga): playful hush gesture, index finger touching {his} lips, gentle blush, a small empty round speech balloon at the edge with nothing inside. "
+         f"Panel 4 (color): sulky sideways glare with the dark shadow band over the eyes, small pout. "
+         f"Panel 5 (manga, center): startled wide eyes and small open mouth, both hands pulling a plaid scarf up to {his} chin, short impact lines in the corner. "
+         f"Panel 6 (color): narrowed glare with the dark shadow band, small open mouth as if about to complain. "
+         f"Panel 7 (manga): teary eyes with heavy blush, one hand pressed near the mouth, screentone background. "
+         f"Panel 8 (color): blank wide-eyed stare with a shadowed face, surrounded by several jagged purple zigzag shapes as an ominous rumble effect, the shapes are abstract and contain no letters. "
+         f"Panel 9 (manga): embarrassed, covering the mouth with the back of the hand, a sweat drop, eyes looking away. "
+         f"Keep hair design, accessories and eye color identical in every panel; in the black-and-white panels the colors become grayscale but the same shapes. {SAME}, {NO_TEXT}")
+    neg = ", ".join([COMMON_NEG, "pixel art, photorealistic, 3D render, katakana, sound effect lettering, onomatopoeia text, all panels in color, all panels in black and white", c["neg"]] + (["chibi proportions, big head"] if k == "doctor" else []))
+    return p, neg
+
+
+def s6(k):
+    c = CH[k]; he = c["he"]; his = "his" if he == "he" else "her"
+    p = ("Square 3 by 3 grid of nine full-color TV anime screenshot-style close-ups of the same character, thin white gutters, soft film-like lighting and detailed painted backgrounds: a sunny rooftop with a railing and blue sky, a leafy forest path, an outdoor metal staircase, a bright window. "
+         "One art style throughout, alternating between pretty expressions and comically collapsed gag faces. "
+         f"Character: {c['core']}. "
+         f"Panel 1: side view, eyes closed in a soft happy smile, cheeks puffed slightly, light blush, wind in {his} hair, rooftop sky. "
+         f"Panel 2: gag face, tiny pupils in big white eyes, wobbly forced smile, sweat on the cheeks, forest background. "
+         f"Panel 3: leaning in with eyes squeezed shut and a big toothy grin, blush. "
+         f"Panel 4: head tilted down, eyes softly closed, calm sleepy smile. "
+         f"Panel 5: extreme close-up gag face, small round pupils, furrowed brows, mouth squeezed into a wavy pout, sweat drop, warm light from one side. "
+         f"Panel 6: eyes shut in > < shapes, mouth wide open laughing with the tongue showing. "
+         f"Panel 7: lying sideways on a step, drowsy half-closed eyes, a little dazed. "
+         f"Panel 8: half-lidded unimpressed look, small open mouth, slumped shoulders, staircase background. "
+         f"Panel 9: blank stare with big round dark dot eyes, mouth a tiny line, holding a bag strap. "
+         f"Keep the hair design, accessories, eye color and outfit identical in every panel even in the gag faces. {SAME}, {NO_TEXT}")
+    neg = ", ".join([COMMON_NEG, "pixel art, photorealistic, 3D render, black and white manga, different art style per panel", c["neg"]] + (["chibi proportions, big head"] if k == "doctor" else []))
+    return p, neg
+
+
 def build():
     items = []
     for sh in SHEETS:
@@ -192,8 +240,12 @@ def build():
                     p, n = s2(k); sid = "SH2_turnaround"; rko = "펜 선화 + 평면 채색" + (" (꼬마 체형 유지)" if k == "doctor" else "")
                 elif sh["id"] == "S3":
                     p, n = s3(k); sid = "SH3_eras"; rko = "80·90·2000·2010년대 애니"
-                else:
+                elif sh["id"] == "S4":
                     p, n = s4(k); sid = "SH4_card"; rko = "현대 애니풍"
+                elif sh["id"] == "S5":
+                    p, n = s5(k); sid = "SH5_mix9"; rko = "흑백 만화 5 + 컬러 애니 4"
+                else:
+                    p, n = s6(k); sid = "SH6_gag9"; rko = "컬러 애니 고운·개그"
                 it = dict(id=f"{k}_{sid}", who=k, sheet=sh["id"], render=r, render_ko=rko,
                           ratio=sh["ratio"], size=sh["size"], file=f"images/sheets/{k}/{sid}.png",
                           attach=CH[k]["attach"], status="planned", prompt_en=p, negative_en=n)
@@ -206,8 +258,8 @@ def build():
 def write_all():
     items = build()
     data = dict(vector="sheets", version=VERSION, date=DATE, applies_to=ALL,
-        note="캐릭터 설정 시트 벡터. 한 캐릭터를 여러 각도·표정·부위·화풍·옷으로 한 장에 모아, 다른 연구실 해설에서 캐릭터를 일관되게 그리는 기준 그림으로 쓴다. S1·S4는 사람 모습 식구(하루·시아·모아·박사), S2·S3는 여섯 식구 모두. 미공개 X1~X3는 예고 규칙에 따라 제외.",
-        source="참고 양식 그림 8장(2026-11-29)에서 시트의 배치·구획만 빌림: 기본 프로필+전신 5각도+얼굴 각도+표정+머리·이목구비·피부·신체 부위+일상 장면 5종 양식(실사·3D 두 장), 바디샷·턴어라운드·표정·포즈 양식 한 장, 80·90·2000·2010년대 작화 비교 4분할 한 장, 창가 거실+전신+얼굴 인셋+세로 이름의 프로필 카드 4장. 그림 속 인물·캐릭터의 얼굴·머리·의상·이름은 쓰지 않고, 참고 그림은 생성 도구에 첨부하지 않으며 저장소에도 넣지 않음.",
+        note="캐릭터 설정 시트 벡터. 한 캐릭터를 여러 각도·표정·부위·화풍·옷으로 한 장에 모아, 다른 연구실 해설에서 캐릭터를 일관되게 그리는 기준 그림으로 쓴다. S1·S4·S5·S6은 사람 모습 식구(하루·시아·모아·박사), S2·S3는 여섯 식구 모두. 미공개 X1~X3는 예고 규칙에 따라 제외.",
+        source="참고 양식 그림 8장(2026-11-29)에서 시트의 배치·구획만 빌림: 기본 프로필+전신 5각도+얼굴 각도+표정+머리·이목구비·피부·신체 부위+일상 장면 5종 양식(실사·3D 두 장), 바디샷·턴어라운드·표정·포즈 양식 한 장, 80·90·2000·2010년대 작화 비교 4분할 한 장, 창가 거실+전신+얼굴 인셋+세로 이름의 프로필 카드 4장, 흑백 만화 컷과 컬러 애니 컷을 섞은 얼굴 표정 9분할 한 장(v1.1 추가), 같은 컬러 애니 작화에서 고운 얼굴과 개그 얼굴을 오가는 표정 9분할 한 장(v1.2 추가). 그림 속 인물·캐릭터의 얼굴·머리·의상·이름은 쓰지 않고, 참고 그림은 생성 도구에 첨부하지 않으며 저장소에도 넣지 않음.",
         rules_ko=[
           "모든 식구는 20대 성인으로 그린다. 박사는 S1·S3·S4에서 성인 남성 비율, S2에서는 표정 라이브러리와 같은 꼬마 체형을 유지한다.",
           "그림 안에는 글자·숫자·이름을 넣지 않는다. 구획 제목과 이름은 이 저장소 페이지에서 HTML 글자로 얹는다.",
@@ -262,7 +314,7 @@ def write_all():
         with open(p, "w", encoding="utf-8") as f:
             f.write("\n".join(L))
         paths.append(p)
-    z = os.path.join(ROOT, "..", "sheets_image_requests_v1.0.zip")
+    z = os.path.join(ROOT, "..", "sheets_image_requests_v1.2.zip")
     with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as zf:
         for p in paths:
             zf.write(p, os.path.join("sheets_image_requests", os.path.basename(p)))

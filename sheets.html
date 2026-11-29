@@ -28,14 +28,14 @@ details{font-size:13px}details pre{white-space:pre-wrap;word-break:break-word;ba
 footer{color:var(--mute);font-size:13px;padding-bottom:40px}
 @media (max-width:760px){header,main,footer,nav{padding-left:16px;padding-right:16px}h1{font-size:26px}.grid{grid-template-columns:1fr}}
 </style></head><body>
-<header><div class="eyebrow">Fruit Fly Lab · Character Sheet Vector v1.0</div>
+<header><div class="eyebrow">Fruit Fly Lab · Character Sheet Vector v1.2</div>
 <h1>캐릭터 설정 시트</h1>
-<p class="lede">한 식구를 여러 각도·표정·부위·화풍·옷으로 한 장에 모은 기준 그림입니다. <b>S1 기본 설정 시트</b>(벡터·3D·실사 코스프레 세 화풍), <b>S2 레퍼런스·턴어라운드</b>, <b>S3 연대별 화풍 4분할</b>, <b>S4 외출복 프로필 카드</b> 네 가지로 모두 28장입니다. 그림 안에는 글자를 넣지 않고, 구획 이름은 이 페이지에서 얹습니다.</p>
+<p class="lede">한 식구를 여러 각도·표정·부위·화풍·옷으로 한 장에 모은 기준 그림입니다. <b>S1 기본 설정 시트</b>(벡터·3D·실사 코스프레 세 화풍), <b>S2 레퍼런스·턴어라운드</b>, <b>S3 연대별 화풍 4분할</b>, <b>S4 외출복 프로필 카드</b>, <b>S5 흑백 만화·컬러 애니 표정 9분할</b>, <b>S6 컬러 애니 고운 얼굴·개그 얼굴 9분할</b> 여섯 가지로 모두 36장입니다. 그림 안에는 글자를 넣지 않고, 구획 이름은 이 페이지에서 얹습니다.</p>
 <p class="links"><a href="index.html">← 표정 라이브러리</a> · <a href="phone.html">폰 배경 셀카</a> · <a href="hair.html">헤어</a> · <a href="characters3d.html">3D 설정 화면</a> · <a href="gallery_import.html">갤러리 가져오기</a> · <a href="specs/sheets/README.md">명세 README</a> · <a href="specs/sheets/PROMPTS.md">생성 프롬프트</a> · <a href="specs/sheets/sheets.json">sheets.json</a></p>
 </header>
 <nav id="tabs" aria-label="캐릭터·시트 고르기"></nav>
 <main><div class="rules" id="rules"></div><div class="grid" id="grid"></div></main>
-<footer>그림이 아직 없으면 구획 배치도가 대신 보입니다. 캐릭터 DB(엑셀)는 <code>db/</code> 폴더에 판마다 쌓입니다(이 벡터는 v1.16 <code>sheet_vector</code> 탭).</footer>
+<footer>그림이 아직 없으면 구획 배치도가 대신 보입니다. 캐릭터 DB(엑셀)는 <code>db/</code> 폴더에 판마다 쌓입니다(이 벡터는 v1.17 <code>sheet_vector</code> 탭).</footer>
 <script>
 const G={};let cur="all",sheet="all";
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -43,7 +43,9 @@ const LAYOUT={
  S1:{ar:"4/5",cols:5,cells:[["기본 프로필",2],["전신 앞·옆·뒤·앞3/4·뒤3/4",3],["얼굴 정면·45°·옆·위·아래",3],["표정 중립·미소·진지·놀람·곤란",2],["머리 앞·옆·뒤",2],["눈·눈썹·코·입·귀",2],["피부",1],["어깨·몸통·등·다리·손",5],["실내복·외출·카페·연구실·여행",5]]},
  S2:{ar:"1/1",cols:2,cells:[["바디샷 전신·반신·앉음·클로즈업",1],["턴어라운드 앞·옆·뒤 + 키 점선",1],["표정 기쁨·슬픔·화남·멍",1],["포즈 달리기·점프",1]]},
  S3:{ar:"2/3",cols:2,cells:[["1980년대",1],["1990년대",1],["2000년대",1],["2010년대",1]]},
- S4:{ar:"3/4",cols:3,cells:[["이름 자리",1],["창가 거실 장면 + 전신",2],["",1],["",1],["얼굴 인셋",1]]}
+ S4:{ar:"3/4",cols:3,cells:[["이름 자리",1],["창가 거실 장면 + 전신",2],["",1],["",1],["얼굴 인셋",1]]},
+ S5:{ar:"1/1",cols:3,cells:[["흑백 능청 미소",1],["컬러 그림자 노려보기",1],["흑백 쉿",1],["컬러 삐죽 노려보기",1],["흑백 목도리 놀람",1],["컬러 입 벌린 노려보기",1],["흑백 눈물",1],["컬러 무표정 압박",1],["흑백 입 가린 당황",1]]},
+ S6:{ar:"1/1",cols:3,cells:[["눈 감은 미소",1],["개그 땀 미소",1],["이 드러낸 웃음",1],["졸린 미소",1],["개그 오므린 입",1],["혀 내민 웃음",1],["누워서 멍",1],["시큰둥",1],["점 눈 멍",1]]}
 };
 function todo(it){const L=LAYOUT[it.sheet];return `<div class="todo" style="grid-template-columns:repeat(${L.cols},1fr)">${L.cells.map(([t,s])=>`<div style="grid-column:span ${s}">${esc(t)}</div>`).join("")}<div class="wait">· 그림 대기 ·</div></div>`;}
 window.todoHTML=i=>todo(G.d.items[i]);
