@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>초파리 연구실 · 캐릭터 설정 시트</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f2ee;--panel:#fff;--fg:#1d1b20;--mute:#77727b;--line:#e2ded8;--mono:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box}html,body{margin:0}body{background:var(--bg);color:var(--fg);font-family:"IBM Plex Sans KR",system-ui,sans-serif;font-size:15px;line-height:1.5}
+a{color:inherit}header,main,footer{max-width:1360px;margin:0 auto;padding:0 32px}header{padding-top:40px;padding-bottom:16px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--mute);text-transform:uppercase}h1{font-size:32px;margin:8px 0}
+.lede{color:var(--mute);max-width:860px;margin:0}.links{font-size:14px;margin-top:10px}
+nav{position:sticky;top:0;z-index:4;background:color-mix(in oklab,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:10px 32px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+nav button{border:1px solid var(--line);background:var(--panel);font:inherit;padding:6px 14px;border-radius:999px;cursor:pointer}nav button[aria-pressed=true]{background:var(--fg);color:#fff;border-color:var(--fg)}
+.sep{width:1px;height:22px;background:var(--line);margin:0 4px}
+.rules{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:16px 0 0;font-size:14px}.rules ol,.rules ul{margin:6px 0 8px;padding-left:20px}
+.rules table{border-collapse:collapse;font-size:13px;margin:6px 0 8px;width:100%}.rules td,.rules th{border:1px solid var(--line);padding:4px 8px;text-align:left;vertical-align:top}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px;padding:20px 0 40px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.frame{background:#efece6;position:relative;display:flex}
+.frame img{width:100%;height:100%;object-fit:contain;display:block}
+.todo{flex:1;display:grid;gap:4px;padding:8px;background:#2a2b3a}
+.todo div{border:1px dashed #6d6a80;border-radius:4px;color:#c9c6d6;font-family:var(--mono);font-size:11px;display:flex;align-items:center;justify-content:center;text-align:center;padding:3px;min-width:0}
+.todo .wait{grid-column:1/-1;border-style:dotted;color:#8c89a0}
+.body{padding:12px 14px;display:flex;flex-direction:column;gap:6px;min-width:0}.id{font-family:var(--mono);font-size:12px;color:var(--mute)}h3{margin:0;font-size:16px}
+.badge{display:inline-block;font-size:11px;padding:1px 7px;border-radius:5px;border:1px solid var(--line);color:var(--mute);margin:0 4px 0 0}.badge.ok{border-color:#2f9e66;color:#1f7a50}
+details{font-size:13px}details pre{white-space:pre-wrap;word-break:break-word;background:#f6f4f0;border:1px solid var(--line);padding:8px;border-radius:6px;font-family:var(--mono);font-size:11px}
+.copy{border:1px solid var(--line);background:#fff;border-radius:6px;font:inherit;font-size:12px;padding:3px 9px;cursor:pointer;align-self:flex-start}
+footer{color:var(--mute);font-size:13px;padding-bottom:40px}
+@media (max-width:760px){header,main,footer,nav{padding-left:16px;padding-right:16px}h1{font-size:26px}.grid{grid-template-columns:1fr}}
+</style></head><body>
+<header><div class="eyebrow">Fruit Fly Lab · Character Sheet Vector v1.0</div>
+<h1>캐릭터 설정 시트</h1>
+<p class="lede">한 식구를 여러 각도·표정·부위·화풍·옷으로 한 장에 모은 기준 그림입니다. <b>S1 기본 설정 시트</b>(벡터·3D·실사 코스프레 세 화풍), <b>S2 레퍼런스·턴어라운드</b>, <b>S3 연대별 화풍 4분할</b>, <b>S4 외출복 프로필 카드</b> 네 가지로 모두 28장입니다. 그림 안에는 글자를 넣지 않고, 구획 이름은 이 페이지에서 얹습니다.</p>
+<p class="links"><a href="index.html">← 표정 라이브러리</a> · <a href="phone.html">폰 배경 셀카</a> · <a href="hair.html">헤어</a> · <a href="characters3d.html">3D 설정 화면</a> · <a href="gallery_import.html">갤러리 가져오기</a> · <a href="specs/sheets/README.md">명세 README</a> · <a href="specs/sheets/PROMPTS.md">생성 프롬프트</a> · <a href="specs/sheets/sheets.json">sheets.json</a></p>
+</header>
+<nav id="tabs" aria-label="캐릭터·시트 고르기"></nav>
+<main><div class="rules" id="rules"></div><div class="grid" id="grid"></div></main>
+<footer>그림이 아직 없으면 구획 배치도가 대신 보입니다. 캐릭터 DB(엑셀)는 <code>db/</code> 폴더에 판마다 쌓입니다(이 벡터는 v1.16 <code>sheet_vector</code> 탭).</footer>
+<script>
+const G={};let cur="all",sheet="all";
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const LAYOUT={
+ S1:{ar:"4/5",cols:5,cells:[["기본 프로필",2],["전신 앞·옆·뒤·앞3/4·뒤3/4",3],["얼굴 정면·45°·옆·위·아래",3],["표정 중립·미소·진지·놀람·곤란",2],["머리 앞·옆·뒤",2],["눈·눈썹·코·입·귀",2],["피부",1],["어깨·몸통·등·다리·손",5],["실내복·외출·카페·연구실·여행",5]]},
+ S2:{ar:"1/1",cols:2,cells:[["바디샷 전신·반신·앉음·클로즈업",1],["턴어라운드 앞·옆·뒤 + 키 점선",1],["표정 기쁨·슬픔·화남·멍",1],["포즈 달리기·점프",1]]},
+ S3:{ar:"2/3",cols:2,cells:[["1980년대",1],["1990년대",1],["2000년대",1],["2010년대",1]]},
+ S4:{ar:"3/4",cols:3,cells:[["이름 자리",1],["창가 거실 장면 + 전신",2],["",1],["",1],["얼굴 인셋",1]]}
+};
+function todo(it){const L=LAYOUT[it.sheet];return `<div class="todo" style="grid-template-columns:repeat(${L.cols},1fr)">${L.cells.map(([t,s])=>`<div style="grid-column:span ${s}">${esc(t)}</div>`).join("")}<div class="wait">· 그림 대기 ·</div></div>`;}
+window.todoHTML=i=>todo(G.d.items[i]);
+function render(){
+  const D=G.d, keys=Object.keys(D.characters);
+  document.getElementById("tabs").innerHTML=[["all","전체"],...keys.map(k=>[k,D.characters[k].ko])].map(([k,n])=>`<button data-k="${k}" aria-pressed="${k===cur}">${esc(n)}</button>`).join("")+
+    `<span class="sep"></span>`+[["all","시트 전체"],...D.sheets.map(s=>[s.id,s.id+" "+s.ko])].map(([k,n])=>`<button data-s="${k}" aria-pressed="${k===sheet}">${esc(n)}</button>`).join("");
+  document.getElementById("rules").innerHTML=`<b>시트 4종</b><table><tr><th>ID</th><th>시트</th><th>비율</th><th>구성</th></tr>${D.sheets.map(s=>`<tr><td>${esc(s.id)}</td><td>${esc(s.ko)}</td><td>${esc(s.ratio)}</td><td>${esc(s.what)}</td></tr>`).join("")}</table>
+  <b>지킬 것</b><ul>${keys.map(k=>`<li>${esc(D.characters[k].ko)} — ${esc(D.characters[k].keep)}</li>`).join("")}</ul>
+  <b>규칙</b><ol>${D.rules_ko.map(r=>`<li>${esc(r)}</li>`).join("")}</ol><div style="color:var(--mute)">${esc(D.source)}</div>`;
+  const list=D.items.filter(it=>(cur==="all"||it.who===cur)&&(sheet==="all"||it.sheet===sheet));
+  document.getElementById("grid").innerHTML=list.map(it=>{
+    const c=D.characters[it.who], sh=D.sheets.find(s=>s.id===it.sheet), idx=D.items.indexOf(it), L=LAYOUT[it.sheet];
+    return `<article class="card"><div class="frame" style="aspect-ratio:${L.ar}"><img src="${it.file}" alt="${esc(c.ko)} ${esc(sh.ko)} ${esc(it.render_ko)}" loading="lazy" onerror="this.parentNode.innerHTML=window.todoHTML(${idx})"></div><div class="body">
+      <div class="id">${esc(it.id)}</div><h3>${esc(c.ko)} · ${esc(sh.ko)}</h3>
+      <div><span class="badge">${esc(it.render_ko)}</span><span class="badge">${esc(it.ratio)}</span><span class="badge ${it.status==="approved"?"ok":""}">${esc(it.status)}</span></div>
+      ${it.outfit_ko?`<div style="font-size:13px">외출복: ${esc(it.outfit_ko)}</div>`:""}
+      ${D.expression_map[it.sheet]?`<div style="font-size:12.5px;color:var(--mute)">표정 구획: ${esc(D.expression_map[it.sheet])}</div>`:""}
+      <details><summary>프롬프트 · 첨부 ${it.attach.length}장</summary><pre>첨부: ${esc(it.attach.join(", "))}</pre><pre>${esc(it.prompt_en)}</pre><pre>Negative: ${esc(it.negative_en)}</pre></details>
+      <button class="copy" data-c="${idx}">프롬프트 복사</button>
+    </div></article>`;}).join("");
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("button"); if(!b) return;
+  if(b.dataset.k){cur=b.dataset.k;render();}
+  else if(b.dataset.s){sheet=b.dataset.s;render();}
+  else if(b.dataset.c){const it=G.d.items[+b.dataset.c];navigator.clipboard&&navigator.clipboard.writeText(it.prompt_en+"\n\nNegative: "+it.negative_en).then(()=>{b.textContent="복사했습니다";setTimeout(()=>b.textContent="프롬프트 복사",1400);});}
+});
+fetch("specs/sheets/sheets.json").then(r=>r.json()).then(d=>{G.d=d;const q=new URLSearchParams(location.search);if(q.get("c")&&d.characters[q.get("c")])cur=q.get("c");if(q.get("s"))sheet=q.get("s");render();});
+</script>
+</body></html>

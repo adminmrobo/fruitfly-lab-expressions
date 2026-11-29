@@ -1,0 +1,647 @@
+{
+ "vector": "sheets",
+ "version": "1.0",
+ "date": "2026-11-30",
+ "applies_to": [
+  "haru",
+  "sia",
+  "moa",
+  "doctor",
+  "jupanbot",
+  "fruitfly"
+ ],
+ "note": "캐릭터 설정 시트 벡터. 한 캐릭터를 여러 각도·표정·부위·화풍·옷으로 한 장에 모아, 다른 연구실 해설에서 캐릭터를 일관되게 그리는 기준 그림으로 쓴다. S1·S4는 사람 모습 식구(하루·시아·모아·박사), S2·S3는 여섯 식구 모두. 미공개 X1~X3는 예고 규칙에 따라 제외.",
+ "source": "참고 양식 그림 8장(2026-11-29)에서 시트의 배치·구획만 빌림: 기본 프로필+전신 5각도+얼굴 각도+표정+머리·이목구비·피부·신체 부위+일상 장면 5종 양식(실사·3D 두 장), 바디샷·턴어라운드·표정·포즈 양식 한 장, 80·90·2000·2010년대 작화 비교 4분할 한 장, 창가 거실+전신+얼굴 인셋+세로 이름의 프로필 카드 4장. 그림 속 인물·캐릭터의 얼굴·머리·의상·이름은 쓰지 않고, 참고 그림은 생성 도구에 첨부하지 않으며 저장소에도 넣지 않음.",
+ "rules_ko": [
+  "모든 식구는 20대 성인으로 그린다. 박사는 S1·S3·S4에서 성인 남성 비율, S2에서는 표정 라이브러리와 같은 꼬마 체형을 유지한다.",
+  "그림 안에는 글자·숫자·이름을 넣지 않는다. 구획 제목과 이름은 이 저장소 페이지에서 HTML 글자로 얹는다.",
+  "교복 느낌·노출·과장된 체형은 쓰지 않는다. 참고 양식의 학교 교복(80~2010년대 비교)은 각 식구의 정본 의상으로 바꾼다.",
+  "실사 코스프레판은 캐릭터를 코스프레한 가상의 성인 모델이다. 실존 인물과 닮으면 다시 만든다.",
+  "식구마다 고정값('지킬 것')은 모든 구획에서 그대로 둔다."
+ ],
+ "sheets": [
+  {
+   "id": "S1",
+   "ko": "기본 설정 시트",
+   "slug": "ref",
+   "ratio": "4:5",
+   "size": "1600×2000",
+   "what": "기본 프로필(빈 카드) · 전신 5각도 · 얼굴 5각도 · 표정 5종 · 머리 3방향 · 이목구비 5 · 피부 2 · 신체 부위 5 · 일상 장면 5",
+   "applies_to": [
+    "haru",
+    "sia",
+    "moa",
+    "doctor"
+   ]
+  },
+  {
+   "id": "S2",
+   "ko": "캐릭터 레퍼런스·턴어라운드",
+   "slug": "turnaround",
+   "ratio": "1:1",
+   "size": "1600×1600",
+   "what": "바디샷 4(전신·반신·앉은 3/4·클로즈업) · 턴어라운드 3(앞·옆·뒤, 키 가이드 점선) · 팔레트 점 · 표정 4 · 포즈 2(달리기·점프)",
+   "applies_to": [
+    "haru",
+    "sia",
+    "moa",
+    "doctor",
+    "jupanbot",
+    "fruitfly"
+   ]
+  },
+  {
+   "id": "S3",
+   "ko": "연대별 화풍 4분할",
+   "slug": "eras",
+   "ratio": "2:3",
+   "size": "1200×1800",
+   "what": "같은 바스트업을 80년대·90년대·2000년대·2010년대 작화로 2×2 비교",
+   "applies_to": [
+    "haru",
+    "sia",
+    "moa",
+    "doctor",
+    "jupanbot",
+    "fruitfly"
+   ]
+  },
+  {
+   "id": "S4",
+   "ko": "외출복 프로필 카드",
+   "slug": "card",
+   "ratio": "3:4",
+   "size": "1200×1600",
+   "what": "창가 거실 장면 띠 + 전신(외출복) + 오른쪽 아래 얼굴 인셋 + 왼쪽 세로 이름 자리(비움)",
+   "applies_to": [
+    "haru",
+    "sia",
+    "moa",
+    "doctor"
+   ]
+  }
+ ],
+ "renders": {
+  "vector": {
+   "ko": "벡터판",
+   "en": "clean flat vector anime illustration, crisp even-width dark outlines, flat fill colors with at most one soft shade tone per color, no gradients, no pixel art"
+  },
+  "3d": {
+   "ko": "3D판",
+   "en": "stylized 3D animated-film character render, soft studio lighting, smooth shading, rounded friendly forms, the same character design translated faithfully into 3D"
+  },
+  "photo": {
+   "ko": "실사 코스프레판",
+   "en": "photorealistic studio photography of a fictional adult cosplay model dressed as this character, wig and costume matching the design exactly, natural skin texture, soft daylight studio lighting, plain light backdrops; the model is an invented person and does not resemble any real celebrity"
+  }
+ },
+ "expression_map": {
+  "S1": "중립 E13 · 옅은 미소 E01 · 진지 E09 · 놀람 E04 · 곤란 E14",
+  "S2": "기쁨 E01 · 슬픔 E02 · 화남 E03 · 멍 E23"
+ },
+ "characters": {
+  "haru": {
+   "ko": "하루",
+   "keep": "분홍+남색 줄 투톤 긴 머리, 정수리 번 2개, 앞머리 가운데 남색 줄, 바보털, 파란 눈",
+   "palette": "pink, navy, lavender, white, peach",
+   "attach": [
+    "refs/original/haru_sheet.png",
+    "images/haru/E13_neutral.png",
+    "images/haru/E01_joy.png"
+   ]
+  },
+  "sia": {
+   "ko": "시아",
+   "keep": "허리까지 오는 흑발 생머리, 회색 눈, 은 귀걸이, 머리 장식 없음",
+   "palette": "black, charcoal, gray, white, silver",
+   "attach": [
+    "refs/original/sia_vector_base.png",
+    "refs/original/sia_E13_1024.png"
+   ]
+  },
+  "moa": {
+   "ko": "모아",
+   "keep": "애쉬 베이지 긴 웨이브 머리, 흰 프릴 머리띠 + 왼쪽 귀 위 흰 리본, 호박색 눈",
+   "palette": "ash beige, camel, cream, red, navy",
+   "attach": [
+    "refs/original/moa_vector_base.png",
+    "refs/original/moa_E13_1024.png"
+   ]
+  },
+  "doctor": {
+   "ko": "박사",
+   "keep": "숯색 뾰족 머리 + 앞머리 흰 줄 + 작은 꽁지머리, 굵은 눈썹, 청록 사각 안경",
+   "palette": "charcoal, white, black, teal, peach",
+   "attach": [
+    "refs/original/doctor_sheet.png",
+    "images/doctor/E13_neutral.png"
+   ]
+  },
+  "jupanbot": {
+   "ko": "주판봇",
+   "keep": "베이지 CRT 상자 몸체, 초록 화면 얼굴(민트 픽셀 눈·입), 주판알 안테나, 무한궤도",
+   "palette": "beige, dark green, mint, gray, reddish brown",
+   "attach": [
+    "refs/original/jupanbot_ref_genspark_v0.png",
+    "images/jupanbot/E13_neutral.png"
+   ]
+  },
+  "fruitfly": {
+   "ko": "초파리",
+   "keep": "검은 몸, 빨간 겹눈, 남색 레트로 헬멧 + 색 케이블, 작은 흰 가운",
+   "palette": "charcoal black, red, dark blue, magenta, white",
+   "attach": [
+    "refs/original/fruitfly_sprites_6.png",
+    "images/fruitfly/E13_neutral.png"
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "haru_SH1_ref_vector",
+   "who": "haru",
+   "sheet": "S1",
+   "render": "vector",
+   "render_ko": "벡터판",
+   "ratio": "4:5",
+   "size": "1600×2000",
+   "file": "images/sheets/haru/SH1_ref_vector.png",
+   "attach": [
+    "refs/original/haru_sheet.png",
+    "images/haru/E13_neutral.png",
+    "images/haru/E01_joy.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Vertical 4:5 character reference sheet on a warm off-white background, organized into rounded rectangular sections with thin brown header bars. Character: Haru, an adult woman in her twenties with a cute anime look, lab assistant, long straight pink hair with navy blue streaks including a thick navy streak down the center of the bangs, two round messy hair buns on top of the head, a small ahoge, big bright blue eyes, light peach skin, wearing a lavender hoodie with white drawstrings over a white t-shirt, under an open white knee-length lab coat, rolled-up jeans and lavender sneakers. Top-left: a basic profile card shown as an empty light panel with blank ruled lines. Top-right: five full-body standing views in a row on one shared ground line, same height and scale: front, side, back, front three-quarter, rear three-quarter. Second row left: five head shots: front, 45-degree, side profile, slightly from above, slightly from below. Second row right: five head-and-shoulders expressions: neutral, gentle smile, serious, surprised, troubled. Third row: hair details from front, side and back; close-up crops of the eyes, eyebrows, nose, mouth and ear; two skin swatches of the cheek and the back of the hand. Fourth row: body detail crops of the shoulders, torso, back, legs and hands. Bottom row: five everyday scenes of the same character: relaxing in loungewear on a sofa, a casual outfit outdoors, holding a coffee cup in a cafe, working at a laptop in a bright lab, a travel outfit with a backpack in front of mountains; in these scenes she wears simple everyday clothes in lavender, navy and white while hair, face and eye color stay unchanged. Style: clean flat vector anime illustration, crisp even-width dark outlines, flat fill colors with at most one soft shade tone per color, no gradients, no pixel art. the same single character in every section, identical face, hair and outfit colors as the reference image, no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, dithering, photorealistic, 3D render, painterly texture, short hair, missing hair buns, missing navy streak, different eye color, glasses, twin tails"
+  },
+  {
+   "id": "haru_SH1_ref_3d",
+   "who": "haru",
+   "sheet": "S1",
+   "render": "3d",
+   "render_ko": "3D판",
+   "ratio": "4:5",
+   "size": "1600×2000",
+   "file": "images/sheets/haru/SH1_ref_3d.png",
+   "attach": [
+    "refs/original/haru_sheet.png",
+    "images/haru/E13_neutral.png",
+    "images/haru/E01_joy.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Vertical 4:5 character reference sheet on a warm off-white background, organized into rounded rectangular sections with thin brown header bars. Character: Haru, an adult woman in her twenties with a cute anime look, lab assistant, long straight pink hair with navy blue streaks including a thick navy streak down the center of the bangs, two round messy hair buns on top of the head, a small ahoge, big bright blue eyes, light peach skin, wearing a lavender hoodie with white drawstrings over a white t-shirt, under an open white knee-length lab coat, rolled-up jeans and lavender sneakers. Top-left: a basic profile card shown as an empty light panel with blank ruled lines. Top-right: five full-body standing views in a row on one shared ground line, same height and scale: front, side, back, front three-quarter, rear three-quarter. Second row left: five head shots: front, 45-degree, side profile, slightly from above, slightly from below. Second row right: five head-and-shoulders expressions: neutral, gentle smile, serious, surprised, troubled. Third row: hair details from front, side and back; close-up crops of the eyes, eyebrows, nose, mouth and ear; two skin swatches of the cheek and the back of the hand. Fourth row: body detail crops of the shoulders, torso, back, legs and hands. Bottom row: five everyday scenes of the same character: relaxing in loungewear on a sofa, a casual outfit outdoors, holding a coffee cup in a cafe, working at a laptop in a bright lab, a travel outfit with a backpack in front of mountains; in these scenes she wears simple everyday clothes in lavender, navy and white while hair, face and eye color stay unchanged. Style: stylized 3D animated-film character render, soft studio lighting, smooth shading, rounded friendly forms, the same character design translated faithfully into 3D. the same single character in every section, identical face, hair and outfit colors as the reference image, no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, flat 2D illustration, photorealistic photo, uncanny realistic skin pores, short hair, missing hair buns, missing navy streak, different eye color, glasses, twin tails"
+  },
+  {
+   "id": "haru_SH1_ref_photo",
+   "who": "haru",
+   "sheet": "S1",
+   "render": "photo",
+   "render_ko": "실사 코스프레판",
+   "ratio": "4:5",
+   "size": "1600×2000",
+   "file": "images/sheets/haru/SH1_ref_photo.png",
+   "attach": [
+    "refs/original/haru_sheet.png",
+    "images/haru/E13_neutral.png",
+    "images/haru/E01_joy.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Vertical 4:5 character reference sheet on a warm off-white background, organized into rounded rectangular sections with thin brown header bars. A fictional adult cosplay model wearing: long straight pink wig with navy streaks and a thick navy streak down the center of the bangs, two round hair buns on top, light blue colored contact lenses, lavender hoodie with white drawstrings, white t-shirt, open white knee-length lab coat, rolled-up jeans, lavender sneakers. Top-left: a basic profile card shown as an empty light panel with blank ruled lines. Top-right: five full-body standing views in a row on one shared ground line, same height and scale: front, side, back, front three-quarter, rear three-quarter. Second row left: five head shots: front, 45-degree, side profile, slightly from above, slightly from below. Second row right: five head-and-shoulders expressions: neutral, gentle smile, serious, surprised, troubled. Third row: hair details from front, side and back; close-up crops of the eyes, eyebrows, nose, mouth and ear; two skin swatches of the cheek and the back of the hand. Fourth row: body detail crops of the shoulders, torso, back, legs and hands. Bottom row: five everyday scenes of the same character: relaxing in loungewear on a sofa, a casual outfit outdoors, holding a coffee cup in a cafe, working at a laptop in a bright lab, a travel outfit with a backpack in front of mountains; in these scenes she wears simple everyday clothes in lavender, navy and white while hair, face and eye color stay unchanged. Style: photorealistic studio photography of a fictional adult cosplay model dressed as this character, wig and costume matching the design exactly, natural skin texture, soft daylight studio lighting, plain light backdrops; the model is an invented person and does not resemble any real celebrity. the same single character in every section, identical face, hair and outfit colors as the reference image, no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, anime, cartoon, illustration, drawing, 3D render, resemblance to a real celebrity, heavy makeup, revealing costume, short hair, missing hair buns, missing navy streak, different eye color, glasses, twin tails"
+  },
+  {
+   "id": "sia_SH1_ref_vector",
+   "who": "sia",
+   "sheet": "S1",
+   "render": "vector",
+   "render_ko": "벡터판",
+   "ratio": "4:5",
+   "size": "1600×2000",
+   "file": "images/sheets/sia/SH1_ref_vector.png",
+   "attach": [
+    "refs/original/sia_vector_base.png",
+    "refs/original/sia_E13_1024.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Vertical 4:5 character reference sheet on a warm off-white background, organized into rounded rectangular sections with thin brown header bars. Character: Sia, a calm adult woman in her twenties with an anime look, maid intern in a research lab, long straight jet-black hair reaching the waist with side-swept bangs and two thin strands framing the face, calm gray eyes with slightly lowered lids, small silver drop earrings, light peach skin, long-sleeved charcoal-black maid dress with puffed shoulders and white lace cuffs, white high collar with a large soft gray bow, long white frilled apron, no headdress, no glasses. Top-left: a basic profile card shown as an empty light panel with blank ruled lines. Top-right: five full-body standing views in a row on one shared ground line, same height and scale: front, side, back, front three-quarter, rear three-quarter. Second row left: five head shots: front, 45-degree, side profile, slightly from above, slightly from below. Second row right: five head-and-shoulders expressions: neutral, gentle smile, serious, surprised, troubled. Third row: hair details from front, side and back; close-up crops of the eyes, eyebrows, nose, mouth and ear; two skin swatches of the cheek and the back of the hand. Fourth row: body detail crops of the shoulders, torso, back, legs and hands. Bottom row: five everyday scenes of the same character: relaxing in loungewear on a sofa, a casual outfit outdoors, holding a coffee cup in a cafe, working at a laptop in a bright lab, a travel outfit with a backpack in front of mountains; in these scenes she wears simple everyday clothes in charcoal, gray and white while hair, face and eye color stay unchanged. Style: clean flat vector anime illustration, crisp even-width dark outlines, flat fill colors with at most one soft shade tone per color, no gradients, no pixel art. the same single character in every section, identical face, hair and outfit colors as the reference image, no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, dithering, photorealistic, 3D render, painterly texture, headdress, maid headband, glasses, colored hair, blonde hair, brown hair, hair accessories"
+  },
+  {
+   "id": "sia_SH1_ref_3d",
+   "who": "sia",
+   "sheet": "S1",
+   "render": "3d",
+   "render_ko": "3D판",
+   "ratio": "4:5",
+   "size": "1600×2000",
+   "file": "images/sheets/sia/SH1_ref_3d.png",
+   "attach": [
+    "refs/original/sia_vector_base.png",
+    "refs/original/sia_E13_1024.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Vertical 4:5 character reference sheet on a warm off-white background, organized into rounded rectangular sections with thin brown header bars. Character: Sia, a calm adult woman in her twenties with an anime look, maid intern in a research lab, long straight jet-black hair reaching the waist with side-swept bangs and two thin strands framing the face, calm gray eyes with slightly lowered lids, small silver drop earrings, light peach skin, long-sleeved charcoal-black maid dress with puffed shoulders and white lace cuffs, white high collar with a large soft gray bow, long white frilled apron, no headdress, no glasses. Top-left: a basic profile card shown as an empty light panel with blank ruled lines. Top-right: five full-body standing views in a row on one shared ground line, same height and scale: front, side, back, front three-quarter, rear three-quarter. Second row left: five head shots: front, 45-degree, side profile, slightly from above, slightly from below. Second row right: five head-and-shoulders expressions: neutral, gentle smile, serious, surprised, troubled. Third row: hair details from front, side and back; close-up crops of the eyes, eyebrows, nose, mouth and ear; two skin swatches of the cheek and the back of the hand. Fourth row: body detail crops of the shoulders, torso, back, legs and hands. Bottom row: five everyday scenes of the same character: relaxing in loungewear on a sofa, a casual outfit outdoors, holding a coffee cup in a cafe, working at a laptop in a bright lab, a travel outfit with a backpack in front of mountains; in these scenes she wears simple everyday clothes in charcoal, gray and white while hair, face and eye color stay unchanged. Style: stylized 3D animated-film character render, soft studio lighting, smooth shading, rounded friendly forms, the same character design translated faithfully into 3D. the same single character in every section, identical face, hair and outfit colors as the reference image, no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, flat 2D illustration, photorealistic photo, uncanny realistic skin pores, headdress, maid headband, glasses, colored hair, blonde hair, brown hair, hair accessories"
+  },
+  {
+   "id": "sia_SH1_ref_photo",
+   "who": "sia",
+   "sheet": "S1",
+   "render": "photo",
+   "render_ko": "실사 코스프레판",
+   "ratio": "4:5",
+   "size": "1600×2000",
+   "file": "images/sheets/sia/SH1_ref_photo.png",
+   "attach": [
+    "refs/original/sia_vector_base.png",
+    "refs/original/sia_E13_1024.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Vertical 4:5 character reference sheet on a warm off-white background, organized into rounded rectangular sections with thin brown header bars. A fictional adult cosplay model wearing: long straight jet-black hair with side-swept bangs, small silver drop earrings, long-sleeved charcoal-black dress with puffed shoulders and white lace cuffs, white high collar with a large soft gray bow, long white frilled apron, no headdress. Top-left: a basic profile card shown as an empty light panel with blank ruled lines. Top-right: five full-body standing views in a row on one shared ground line, same height and scale: front, side, back, front three-quarter, rear three-quarter. Second row left: five head shots: front, 45-degree, side profile, slightly from above, slightly from below. Second row right: five head-and-shoulders expressions: neutral, gentle smile, serious, surprised, troubled. Third row: hair details from front, side and back; close-up crops of the eyes, eyebrows, nose, mouth and ear; two skin swatches of the cheek and the back of the hand. Fourth row: body detail crops of the shoulders, torso, back, legs and hands. Bottom row: five everyday scenes of the same character: relaxing in loungewear on a sofa, a casual outfit outdoors, holding a coffee cup in a cafe, working at a laptop in a bright lab, a travel outfit with a backpack in front of mountains; in these scenes she wears simple everyday clothes in charcoal, gray and white while hair, face and eye color stay unchanged. Style: photorealistic studio photography of a fictional adult cosplay model dressed as this character, wig and costume matching the design exactly, natural skin texture, soft daylight studio lighting, plain light backdrops; the model is an invented person and does not resemble any real celebrity. the same single character in every section, identical face, hair and outfit colors as the reference image, no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, anime, cartoon, illustration, drawing, 3D render, resemblance to a real celebrity, heavy makeup, revealing costume, headdress, maid headband, glasses, colored hair, blonde hair, brown hair, hair accessories"
+  },
+  {
+   "id": "moa_SH1_ref_vector",
+   "who": "moa",
+   "sheet": "S1",
+   "render": "vector",
+   "render_ko": "벡터판",
+   "ratio": "4:5",
+   "size": "1600×2000",
+   "file": "images/sheets/moa/SH1_ref_vector.png",
+   "attach": [
+    "refs/original/moa_vector_base.png",
+    "refs/original/moa_E13_1024.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Vertical 4:5 character reference sheet on a warm off-white background, organized into rounded rectangular sections with thin brown header bars. Character: Moa, a gentle cheerful adult woman in her twenties with an anime look, maid intern in a research lab, long ash-beige hair reaching the waist with soft wavy ends and neat bangs, white frilled maid headband with a thin white ribbon over the left ear, big round amber-brown eyes, light peach skin with soft blush, white shirt with a red and navy plaid bow tie, camel knit cardigan with ribbed cuffs, white frilled apron with ruffled shoulder straps, black skirt, no glasses. Top-left: a basic profile card shown as an empty light panel with blank ruled lines. Top-right: five full-body standing views in a row on one shared ground line, same height and scale: front, side, back, front three-quarter, rear three-quarter. Second row left: five head shots: front, 45-degree, side profile, slightly from above, slightly from below. Second row right: five head-and-shoulders expressions: neutral, gentle smile, serious, surprised, troubled. Third row: hair details from front, side and back; close-up crops of the eyes, eyebrows, nose, mouth and ear; two skin swatches of the cheek and the back of the hand. Fourth row: body detail crops of the shoulders, torso, back, legs and hands. Bottom row: five everyday scenes of the same character: relaxing in loungewear on a sofa, a casual outfit outdoors, holding a coffee cup in a cafe, working at a laptop in a bright lab, a travel outfit with a backpack in front of mountains; in these scenes she wears simple everyday clothes in camel, cream and navy while hair, face and eye color stay unchanged. Style: clean flat vector anime illustration, crisp even-width dark outlines, flat fill colors with at most one soft shade tone per color, no gradients, no pixel art. the same single character in every section, identical face, hair and outfit colors as the reference image, no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, dithering, photorealistic, 3D render, painterly texture, missing white frill headband, ribbon on the right side, glasses, short hair, blonde hair"
+  },
+  {
+   "id": "moa_SH1_ref_3d",
+   "who": "moa",
+   "sheet": "S1",
+   "render": "3d",
+   "render_ko": "3D판",
+   "ratio": "4:5",
+   "size": "1600×2000",
+   "file": "images/sheets/moa/SH1_ref_3d.png",
+   "attach": [
+    "refs/original/moa_vector_base.png",
+    "refs/original/moa_E13_1024.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Vertical 4:5 character reference sheet on a warm off-white background, organized into rounded rectangular sections with thin brown header bars. Character: Moa, a gentle cheerful adult woman in her twenties with an anime look, maid intern in a research lab, long ash-beige hair reaching the waist with soft wavy ends and neat bangs, white frilled maid headband with a thin white ribbon over the left ear, big round amber-brown eyes, light peach skin with soft blush, white shirt with a red and navy plaid bow tie, camel knit cardigan with ribbed cuffs, white frilled apron with ruffled shoulder straps, black skirt, no glasses. Top-left: a basic profile card shown as an empty light panel with blank ruled lines. Top-right: five full-body standing views in a row on one shared ground line, same height and scale: front, side, back, front three-quarter, rear three-quarter. Second row left: five head shots: front, 45-degree, side profile, slightly from above, slightly from below. Second row right: five head-and-shoulders expressions: neutral, gentle smile, serious, surprised, troubled. Third row: hair details from front, side and back; close-up crops of the eyes, eyebrows, nose, mouth and ear; two skin swatches of the cheek and the back of the hand. Fourth row: body detail crops of the shoulders, torso, back, legs and hands. Bottom row: five everyday scenes of the same character: relaxing in loungewear on a sofa, a casual outfit outdoors, holding a coffee cup in a cafe, working at a laptop in a bright lab, a travel outfit with a backpack in front of mountains; in these scenes she wears simple everyday clothes in camel, cream and navy while hair, face and eye color stay unchanged. Style: stylized 3D animated-film character render, soft studio lighting, smooth shading, rounded friendly forms, the same character design translated faithfully into 3D. the same single character in every section, identical face, hair and outfit colors as the reference image, no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, flat 2D illustration, photorealistic photo, uncanny realistic skin pores, missing white frill headband, ribbon on the right side, glasses, short hair, blonde hair"
+  },
+  {
+   "id": "moa_SH1_ref_photo",
+   "who": "moa",
+   "sheet": "S1",
+   "render": "photo",
+   "render_ko": "실사 코스프레판",
+   "ratio": "4:5",
+   "size": "1600×2000",
+   "file": "images/sheets/moa/SH1_ref_photo.png",
+   "attach": [
+    "refs/original/moa_vector_base.png",
+    "refs/original/moa_E13_1024.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Vertical 4:5 character reference sheet on a warm off-white background, organized into rounded rectangular sections with thin brown header bars. A fictional adult cosplay model wearing: long ash-beige wavy wig with neat bangs, white frilled headband with a thin white ribbon over the left ear, amber-brown colored contact lenses, white shirt with a red and navy plaid bow tie, camel knit cardigan, white frilled apron with ruffled shoulder straps, black skirt. Top-left: a basic profile card shown as an empty light panel with blank ruled lines. Top-right: five full-body standing views in a row on one shared ground line, same height and scale: front, side, back, front three-quarter, rear three-quarter. Second row left: five head shots: front, 45-degree, side profile, slightly from above, slightly from below. Second row right: five head-and-shoulders expressions: neutral, gentle smile, serious, surprised, troubled. Third row: hair details from front, side and back; close-up crops of the eyes, eyebrows, nose, mouth and ear; two skin swatches of the cheek and the back of the hand. Fourth row: body detail crops of the shoulders, torso, back, legs and hands. Bottom row: five everyday scenes of the same character: relaxing in loungewear on a sofa, a casual outfit outdoors, holding a coffee cup in a cafe, working at a laptop in a bright lab, a travel outfit with a backpack in front of mountains; in these scenes she wears simple everyday clothes in camel, cream and navy while hair, face and eye color stay unchanged. Style: photorealistic studio photography of a fictional adult cosplay model dressed as this character, wig and costume matching the design exactly, natural skin texture, soft daylight studio lighting, plain light backdrops; the model is an invented person and does not resemble any real celebrity. the same single character in every section, identical face, hair and outfit colors as the reference image, no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, anime, cartoon, illustration, drawing, 3D render, resemblance to a real celebrity, heavy makeup, revealing costume, missing white frill headband, ribbon on the right side, glasses, short hair, blonde hair"
+  },
+  {
+   "id": "doctor_SH1_ref_vector",
+   "who": "doctor",
+   "sheet": "S1",
+   "render": "vector",
+   "render_ko": "벡터판",
+   "ratio": "4:5",
+   "size": "1600×2000",
+   "file": "images/sheets/doctor/SH1_ref_vector.png",
+   "attach": [
+    "refs/original/doctor_sheet.png",
+    "images/doctor/E13_neutral.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Vertical 4:5 character reference sheet on a warm off-white background, organized into rounded rectangular sections with thin brown header bars. Character: the Professor, an adult man in his late twenties with normal adult proportions about seven heads tall, dark charcoal spiky hair with a single white streak at the front and a small low ponytail at the back, very thick bold black eyebrows, teal-framed rectangular glasses, small dark eyes, light peach skin, white lab coat over a black vest, white shirt, black tie, black slacks and black shoes. Top-left: a basic profile card shown as an empty light panel with blank ruled lines. Top-right: five full-body standing views in a row on one shared ground line, same height and scale: front, side, back, front three-quarter, rear three-quarter. Second row left: five head shots: front, 45-degree, side profile, slightly from above, slightly from below. Second row right: five head-and-shoulders expressions: neutral, gentle smile, serious, surprised, troubled. Third row: hair details from front, side and back; close-up crops of the eyes, eyebrows, nose, mouth and ear; two skin swatches of the cheek and the back of the hand. Fourth row: body detail crops of the shoulders, torso, back, legs and hands. Bottom row: five everyday scenes of the same character: relaxing in loungewear on a sofa, a casual outfit outdoors, holding a coffee cup in a cafe, working at a laptop in a bright lab, a travel outfit with a backpack in front of mountains; in these scenes he wears simple everyday clothes in charcoal, white and teal while hair, face and eye color stay unchanged. Style: clean flat vector anime illustration, crisp even-width dark outlines, flat fill colors with at most one soft shade tone per color, no gradients, no pixel art. the same single character in every section, identical face, hair and outfit colors as the reference image, no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, dithering, photorealistic, 3D render, painterly texture, missing glasses, round glasses, missing white streak, beard, mustache, elderly man, chibi proportions, big head"
+  },
+  {
+   "id": "doctor_SH1_ref_3d",
+   "who": "doctor",
+   "sheet": "S1",
+   "render": "3d",
+   "render_ko": "3D판",
+   "ratio": "4:5",
+   "size": "1600×2000",
+   "file": "images/sheets/doctor/SH1_ref_3d.png",
+   "attach": [
+    "refs/original/doctor_sheet.png",
+    "images/doctor/E13_neutral.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Vertical 4:5 character reference sheet on a warm off-white background, organized into rounded rectangular sections with thin brown header bars. Character: the Professor, an adult man in his late twenties with normal adult proportions about seven heads tall, dark charcoal spiky hair with a single white streak at the front and a small low ponytail at the back, very thick bold black eyebrows, teal-framed rectangular glasses, small dark eyes, light peach skin, white lab coat over a black vest, white shirt, black tie, black slacks and black shoes. Top-left: a basic profile card shown as an empty light panel with blank ruled lines. Top-right: five full-body standing views in a row on one shared ground line, same height and scale: front, side, back, front three-quarter, rear three-quarter. Second row left: five head shots: front, 45-degree, side profile, slightly from above, slightly from below. Second row right: five head-and-shoulders expressions: neutral, gentle smile, serious, surprised, troubled. Third row: hair details from front, side and back; close-up crops of the eyes, eyebrows, nose, mouth and ear; two skin swatches of the cheek and the back of the hand. Fourth row: body detail crops of the shoulders, torso, back, legs and hands. Bottom row: five everyday scenes of the same character: relaxing in loungewear on a sofa, a casual outfit outdoors, holding a coffee cup in a cafe, working at a laptop in a bright lab, a travel outfit with a backpack in front of mountains; in these scenes he wears simple everyday clothes in charcoal, white and teal while hair, face and eye color stay unchanged. Style: stylized 3D animated-film character render, soft studio lighting, smooth shading, rounded friendly forms, the same character design translated faithfully into 3D. the same single character in every section, identical face, hair and outfit colors as the reference image, no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, flat 2D illustration, photorealistic photo, uncanny realistic skin pores, missing glasses, round glasses, missing white streak, beard, mustache, elderly man, chibi proportions, big head"
+  },
+  {
+   "id": "doctor_SH1_ref_photo",
+   "who": "doctor",
+   "sheet": "S1",
+   "render": "photo",
+   "render_ko": "실사 코스프레판",
+   "ratio": "4:5",
+   "size": "1600×2000",
+   "file": "images/sheets/doctor/SH1_ref_photo.png",
+   "attach": [
+    "refs/original/doctor_sheet.png",
+    "images/doctor/E13_neutral.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Vertical 4:5 character reference sheet on a warm off-white background, organized into rounded rectangular sections with thin brown header bars. A fictional adult cosplay model wearing: dark charcoal spiky hair with a single white streak at the front and a small low ponytail, thick black eyebrows, teal-framed rectangular glasses, white lab coat over a black vest, white shirt, black tie, black slacks, black shoes. Top-left: a basic profile card shown as an empty light panel with blank ruled lines. Top-right: five full-body standing views in a row on one shared ground line, same height and scale: front, side, back, front three-quarter, rear three-quarter. Second row left: five head shots: front, 45-degree, side profile, slightly from above, slightly from below. Second row right: five head-and-shoulders expressions: neutral, gentle smile, serious, surprised, troubled. Third row: hair details from front, side and back; close-up crops of the eyes, eyebrows, nose, mouth and ear; two skin swatches of the cheek and the back of the hand. Fourth row: body detail crops of the shoulders, torso, back, legs and hands. Bottom row: five everyday scenes of the same character: relaxing in loungewear on a sofa, a casual outfit outdoors, holding a coffee cup in a cafe, working at a laptop in a bright lab, a travel outfit with a backpack in front of mountains; in these scenes he wears simple everyday clothes in charcoal, white and teal while hair, face and eye color stay unchanged. Style: photorealistic studio photography of a fictional adult cosplay model dressed as this character, wig and costume matching the design exactly, natural skin texture, soft daylight studio lighting, plain light backdrops; the model is an invented person and does not resemble any real celebrity. the same single character in every section, identical face, hair and outfit colors as the reference image, no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, anime, cartoon, illustration, drawing, 3D render, resemblance to a real celebrity, heavy makeup, revealing costume, missing glasses, round glasses, missing white streak, beard, mustache, elderly man, chibi proportions, big head"
+  },
+  {
+   "id": "haru_SH2_turnaround",
+   "who": "haru",
+   "sheet": "S2",
+   "render": "line",
+   "render_ko": "펜 선화 + 평면 채색",
+   "ratio": "1:1",
+   "size": "1600×1600",
+   "file": "images/sheets/haru/SH2_turnaround.png",
+   "attach": [
+    "refs/original/haru_sheet.png",
+    "images/haru/E13_neutral.png",
+    "images/haru/E01_joy.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Square character reference page on a cream paper background, clean hand-drawn ink line art with flat soft colors, thin section underlines. Character: Haru, an adult woman in her twenties with a cute anime look, lab assistant, long straight pink hair with navy blue streaks including a thick navy streak down the center of the bangs, two round messy hair buns on top of the head, a small ahoge, big bright blue eyes, light peach skin, wearing a lavender hoodie with white drawstrings over a white t-shirt, under an open white knee-length lab coat, rolled-up jeans and lavender sneakers. Top-left section, body shots: full body standing; half body holding a clipboard against her chest; sitting on a stool, three-quarter view; a large face close-up. Top-right section: multi-angle turnaround of the full body, front view, side view and back view at the same scale, with thin dashed horizontal guide lines across all three at the head top, chin, waist, knees and feet. A small color palette of five round dots in pink, navy, lavender, white, peach near the top center. Bottom-left section: expression sheet of four head-and-shoulders: happy laughing, sad, angry, blank dazed with dot eyes. Bottom-right section: pose sheet of two full-body action poses: running forward with arms swinging; jumping with one fist raised high. the same single character in every section, identical face, hair and outfit colors as the reference image, no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, heavy shading, short hair, missing hair buns, missing navy streak, different eye color, glasses, twin tails"
+  },
+  {
+   "id": "sia_SH2_turnaround",
+   "who": "sia",
+   "sheet": "S2",
+   "render": "line",
+   "render_ko": "펜 선화 + 평면 채색",
+   "ratio": "1:1",
+   "size": "1600×1600",
+   "file": "images/sheets/sia/SH2_turnaround.png",
+   "attach": [
+    "refs/original/sia_vector_base.png",
+    "refs/original/sia_E13_1024.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Square character reference page on a cream paper background, clean hand-drawn ink line art with flat soft colors, thin section underlines. Character: Sia, a calm adult woman in her twenties with an anime look, maid intern in a research lab, long straight jet-black hair reaching the waist with side-swept bangs and two thin strands framing the face, calm gray eyes with slightly lowered lids, small silver drop earrings, light peach skin, long-sleeved charcoal-black maid dress with puffed shoulders and white lace cuffs, white high collar with a large soft gray bow, long white frilled apron, no headdress, no glasses. Top-left section, body shots: full body standing; half body hands folded neatly in front of her apron; sitting on a stool, three-quarter view; a large face close-up. Top-right section: multi-angle turnaround of the full body, front view, side view and back view at the same scale, with thin dashed horizontal guide lines across all three at the head top, chin, waist, knees and feet. A small color palette of five round dots in black, charcoal, gray, white, silver near the top center. Bottom-left section: expression sheet of four head-and-shoulders: happy laughing, sad, angry, blank dazed with dot eyes. Bottom-right section: pose sheet of two full-body action poses: running forward with arms swinging; jumping with one fist raised high. the same single character in every section, identical face, hair and outfit colors as the reference image, no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, heavy shading, headdress, maid headband, glasses, colored hair, blonde hair, brown hair, hair accessories"
+  },
+  {
+   "id": "moa_SH2_turnaround",
+   "who": "moa",
+   "sheet": "S2",
+   "render": "line",
+   "render_ko": "펜 선화 + 평면 채색",
+   "ratio": "1:1",
+   "size": "1600×1600",
+   "file": "images/sheets/moa/SH2_turnaround.png",
+   "attach": [
+    "refs/original/moa_vector_base.png",
+    "refs/original/moa_E13_1024.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Square character reference page on a cream paper background, clean hand-drawn ink line art with flat soft colors, thin section underlines. Character: Moa, a gentle cheerful adult woman in her twenties with an anime look, maid intern in a research lab, long ash-beige hair reaching the waist with soft wavy ends and neat bangs, white frilled maid headband with a thin white ribbon over the left ear, big round amber-brown eyes, light peach skin with soft blush, white shirt with a red and navy plaid bow tie, camel knit cardigan with ribbed cuffs, white frilled apron with ruffled shoulder straps, black skirt, no glasses. Top-left section, body shots: full body standing; half body holding a small brown notebook; sitting on a stool, three-quarter view; a large face close-up. Top-right section: multi-angle turnaround of the full body, front view, side view and back view at the same scale, with thin dashed horizontal guide lines across all three at the head top, chin, waist, knees and feet. A small color palette of five round dots in ash beige, camel, cream, red, navy near the top center. Bottom-left section: expression sheet of four head-and-shoulders: happy laughing, sad, angry, blank dazed with dot eyes. Bottom-right section: pose sheet of two full-body action poses: running forward with arms swinging; jumping with one fist raised high. the same single character in every section, identical face, hair and outfit colors as the reference image, no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, heavy shading, missing white frill headband, ribbon on the right side, glasses, short hair, blonde hair"
+  },
+  {
+   "id": "doctor_SH2_turnaround",
+   "who": "doctor",
+   "sheet": "S2",
+   "render": "line",
+   "render_ko": "펜 선화 + 평면 채색 (꼬마 체형 유지)",
+   "ratio": "1:1",
+   "size": "1600×1600",
+   "file": "images/sheets/doctor/SH2_turnaround.png",
+   "attach": [
+    "refs/original/doctor_sheet.png",
+    "images/doctor/E13_neutral.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Square character reference page on a cream paper background, clean hand-drawn ink line art with flat soft colors, thin section underlines. Character: the Professor, a chibi male scientist with a big head, dark charcoal spiky hair with a white streak at the front, a small low ponytail at the back, very thick bold black eyebrows, teal-framed rectangular glasses, light peach skin, white lab coat over a black vest, black tie and black slacks. Top-left section, body shots: full body standing; half body pushing up his teal glasses with one finger; sitting on a stool, three-quarter view; a large face close-up. Top-right section: multi-angle turnaround of the full body, front view, side view and back view at the same scale, with thin dashed horizontal guide lines across all three at the head top, chin, waist, knees and feet. A small color palette of five round dots in charcoal, white, black, teal, peach near the top center. Bottom-left section: expression sheet of four head-and-shoulders: happy laughing, sad, angry, blank dazed with dot eyes. Bottom-right section: pose sheet of two full-body action poses: running forward with arms swinging; jumping with one fist raised high. the same single character in every section, identical face, hair and outfit colors as the reference image, no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, heavy shading, missing glasses, round glasses, missing white streak, beard, mustache, elderly man"
+  },
+  {
+   "id": "jupanbot_SH2_turnaround",
+   "who": "jupanbot",
+   "sheet": "S2",
+   "render": "line",
+   "render_ko": "펜 선화 + 평면 채색",
+   "ratio": "1:1",
+   "size": "1600×1600",
+   "file": "images/sheets/jupanbot/SH2_turnaround.png",
+   "attach": [
+    "refs/original/jupanbot_ref_genspark_v0.png",
+    "images/jupanbot/E13_neutral.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Square character reference page on a cream paper background, clean hand-drawn ink line art with flat soft colors, thin section underlines. Character: AbaBot, a friendly retro computer robot shaped like a rounded beige box CRT monitor with thick clean dark brown outlines, a large dark green screen face showing eyes and mouth made only of mint-green pixel blocks, a short square antenna base with a thin rod topped by one small reddish-brown abacus bead, gray segmented arms with round gray mitten hands, no legs, two dark gray caterpillar tracks underneath. Top-left section, body shots: full body standing; half body holding a small wooden abacus with reddish-brown beads; resting three-quarter view with its tracks still; a large face close-up. Top-right section: multi-angle turnaround of the full body, front view, side view and back view at the same scale, with thin dashed horizontal guide lines across all three at the head top, chin, waist, knees and feet. A small color palette of five round dots in beige, dark green, mint, gray, reddish brown near the top center. Bottom-left section: expression sheet of four head-and-shoulders: happy laughing, sad, angry, blank dazed with dot eyes. Bottom-right section: pose sheet of two full-body action poses: rolling fast on its tracks with speed lines; hopping up with both tracks off the ground and one mitten hand raised. the same single character in every section, identical face, hair and outfit colors as the reference image, no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, heavy shading, legs, feet, human face, round ball on the antenna, gold coins, dollar sign"
+  },
+  {
+   "id": "fruitfly_SH2_turnaround",
+   "who": "fruitfly",
+   "sheet": "S2",
+   "render": "line",
+   "render_ko": "펜 선화 + 평면 채색",
+   "ratio": "1:1",
+   "size": "1600×1600",
+   "file": "images/sheets/fruitfly/SH2_turnaround.png",
+   "attach": [
+    "refs/original/fruitfly_sprites_6.png",
+    "images/fruitfly/E13_neutral.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Square character reference page on a cream paper background, clean hand-drawn ink line art with flat soft colors, thin section underlines. Character: the Fruit Fly, a tiny expressive cartoon fruit fly researcher with a dark charcoal-black segmented insect body, large glossy red compound eyes, a retro dark blue helmet with a yellow-white center stripe and small round side bolts, colorful dangling cables in magenta, purple and blue curving from the back of the helmet, a tiny white lab coat over a black vest, translucent veined wings, six thin black legs with the front pair used like hands. Top-left section, body shots: full body standing; half body holding a tiny pipette with its front legs; perched three-quarter view on a test tube rack; a large face close-up. Top-right section: multi-angle turnaround of the full body, front view, side view and back view at the same scale, with thin dashed horizontal guide lines across all three at the head top, chin, waist, knees and feet. A small color palette of five round dots in charcoal black, red, dark blue, magenta, white near the top center. Bottom-left section: expression sheet of four head-and-shoulders: happy laughing, sad, angry, blank dazed with dot eyes. Bottom-right section: pose sheet of two full-body action poses: flying fast with motion lines behind the wings; leaping up with wings spread wide and front legs raised. the same single character in every section, identical face, hair and outfit colors as the reference image, no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, heavy shading, human body, human face, missing helmet, blue eyes, mosquito, bee"
+  },
+  {
+   "id": "haru_SH3_eras",
+   "who": "haru",
+   "sheet": "S3",
+   "render": "eras",
+   "render_ko": "80·90·2000·2010년대 애니",
+   "ratio": "2:3",
+   "size": "1200×1800",
+   "file": "images/sheets/haru/SH3_eras.png",
+   "attach": [
+    "refs/original/haru_sheet.png",
+    "images/haru/E13_neutral.png",
+    "images/haru/E01_joy.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Vertical 2:3 comparison image divided into a 2 by 2 grid with thick black borders; above each panel a blank white label strip. All four panels show the exact same bust-up of the same character in the same pose, three-quarter view facing left, a slightly worried soft smile, plain white background. Character: Haru, an adult woman in her twenties with a cute anime look, lab assistant, long straight pink hair with navy blue streaks including a thick navy streak down the center of the bangs, two round messy hair buns on top of the head, a small ahoge, big bright blue eyes, light peach skin, wearing a lavender hoodie with white drawstrings over a white t-shirt, under an open white knee-length lab coat, rolled-up jeans and lavender sneakers. Upper left, 1980s anime cel style: smaller eyes with detailed irises, sharp angular jaw and nose, heavy two-tone cel shadows with hard edges, hatching lines on the cheeks, slightly muted film colors. Upper right, 1990s anime cel style: larger glossy eyes, big shiny hair highlights, bold clean outlines, saturated two-tone cel shading. Lower left, 2000s digital anime style: big round eyes, crisp thin lines, bright flat colors with simple shadow shapes. Lower right, 2010s modern anime style: soft lighting, thin delicate lines, pastel palette, gentle blush and subtle gradients in the eyes and hair. Keep the same outfit, hair design and colors in all four eras. no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, different pose between panels, different outfit between panels, short hair, missing hair buns, missing navy streak, different eye color, glasses, twin tails"
+  },
+  {
+   "id": "sia_SH3_eras",
+   "who": "sia",
+   "sheet": "S3",
+   "render": "eras",
+   "render_ko": "80·90·2000·2010년대 애니",
+   "ratio": "2:3",
+   "size": "1200×1800",
+   "file": "images/sheets/sia/SH3_eras.png",
+   "attach": [
+    "refs/original/sia_vector_base.png",
+    "refs/original/sia_E13_1024.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Vertical 2:3 comparison image divided into a 2 by 2 grid with thick black borders; above each panel a blank white label strip. All four panels show the exact same bust-up of the same character in the same pose, three-quarter view facing left, a slightly worried soft smile, plain white background. Character: Sia, a calm adult woman in her twenties with an anime look, maid intern in a research lab, long straight jet-black hair reaching the waist with side-swept bangs and two thin strands framing the face, calm gray eyes with slightly lowered lids, small silver drop earrings, light peach skin, long-sleeved charcoal-black maid dress with puffed shoulders and white lace cuffs, white high collar with a large soft gray bow, long white frilled apron, no headdress, no glasses. Upper left, 1980s anime cel style: smaller eyes with detailed irises, sharp angular jaw and nose, heavy two-tone cel shadows with hard edges, hatching lines on the cheeks, slightly muted film colors. Upper right, 1990s anime cel style: larger glossy eyes, big shiny hair highlights, bold clean outlines, saturated two-tone cel shading. Lower left, 2000s digital anime style: big round eyes, crisp thin lines, bright flat colors with simple shadow shapes. Lower right, 2010s modern anime style: soft lighting, thin delicate lines, pastel palette, gentle blush and subtle gradients in the eyes and hair. Keep the same outfit, hair design and colors in all four eras. no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, different pose between panels, different outfit between panels, headdress, maid headband, glasses, colored hair, blonde hair, brown hair, hair accessories"
+  },
+  {
+   "id": "moa_SH3_eras",
+   "who": "moa",
+   "sheet": "S3",
+   "render": "eras",
+   "render_ko": "80·90·2000·2010년대 애니",
+   "ratio": "2:3",
+   "size": "1200×1800",
+   "file": "images/sheets/moa/SH3_eras.png",
+   "attach": [
+    "refs/original/moa_vector_base.png",
+    "refs/original/moa_E13_1024.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Vertical 2:3 comparison image divided into a 2 by 2 grid with thick black borders; above each panel a blank white label strip. All four panels show the exact same bust-up of the same character in the same pose, three-quarter view facing left, a slightly worried soft smile, plain white background. Character: Moa, a gentle cheerful adult woman in her twenties with an anime look, maid intern in a research lab, long ash-beige hair reaching the waist with soft wavy ends and neat bangs, white frilled maid headband with a thin white ribbon over the left ear, big round amber-brown eyes, light peach skin with soft blush, white shirt with a red and navy plaid bow tie, camel knit cardigan with ribbed cuffs, white frilled apron with ruffled shoulder straps, black skirt, no glasses. Upper left, 1980s anime cel style: smaller eyes with detailed irises, sharp angular jaw and nose, heavy two-tone cel shadows with hard edges, hatching lines on the cheeks, slightly muted film colors. Upper right, 1990s anime cel style: larger glossy eyes, big shiny hair highlights, bold clean outlines, saturated two-tone cel shading. Lower left, 2000s digital anime style: big round eyes, crisp thin lines, bright flat colors with simple shadow shapes. Lower right, 2010s modern anime style: soft lighting, thin delicate lines, pastel palette, gentle blush and subtle gradients in the eyes and hair. Keep the same outfit, hair design and colors in all four eras. no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, different pose between panels, different outfit between panels, missing white frill headband, ribbon on the right side, glasses, short hair, blonde hair"
+  },
+  {
+   "id": "doctor_SH3_eras",
+   "who": "doctor",
+   "sheet": "S3",
+   "render": "eras",
+   "render_ko": "80·90·2000·2010년대 애니",
+   "ratio": "2:3",
+   "size": "1200×1800",
+   "file": "images/sheets/doctor/SH3_eras.png",
+   "attach": [
+    "refs/original/doctor_sheet.png",
+    "images/doctor/E13_neutral.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Vertical 2:3 comparison image divided into a 2 by 2 grid with thick black borders; above each panel a blank white label strip. All four panels show the exact same bust-up of the same character in the same pose, three-quarter view facing left, a slightly worried soft smile, plain white background. Character: the Professor, an adult man in his late twenties with normal adult proportions about seven heads tall, dark charcoal spiky hair with a single white streak at the front and a small low ponytail at the back, very thick bold black eyebrows, teal-framed rectangular glasses, small dark eyes, light peach skin, white lab coat over a black vest, white shirt, black tie, black slacks and black shoes. Upper left, 1980s anime cel style: smaller eyes with detailed irises, sharp angular jaw and nose, heavy two-tone cel shadows with hard edges, hatching lines on the cheeks, slightly muted film colors. Upper right, 1990s anime cel style: larger glossy eyes, big shiny hair highlights, bold clean outlines, saturated two-tone cel shading. Lower left, 2000s digital anime style: big round eyes, crisp thin lines, bright flat colors with simple shadow shapes. Lower right, 2010s modern anime style: soft lighting, thin delicate lines, pastel palette, gentle blush and subtle gradients in the eyes and hair. Keep the same outfit, hair design and colors in all four eras. no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, different pose between panels, different outfit between panels, missing glasses, round glasses, missing white streak, beard, mustache, elderly man"
+  },
+  {
+   "id": "jupanbot_SH3_eras",
+   "who": "jupanbot",
+   "sheet": "S3",
+   "render": "eras",
+   "render_ko": "80·90·2000·2010년대 애니",
+   "ratio": "2:3",
+   "size": "1200×1800",
+   "file": "images/sheets/jupanbot/SH3_eras.png",
+   "attach": [
+    "refs/original/jupanbot_ref_genspark_v0.png",
+    "images/jupanbot/E13_neutral.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Vertical 2:3 comparison image divided into a 2 by 2 grid with thick black borders; above each panel a blank white label strip. All four panels show the exact same bust-up of the same character in the same pose, three-quarter view facing left, a slightly worried soft smile, plain white background. Character: AbaBot, a friendly retro computer robot shaped like a rounded beige box CRT monitor with thick clean dark brown outlines, a large dark green screen face showing eyes and mouth made only of mint-green pixel blocks, a short square antenna base with a thin rod topped by one small reddish-brown abacus bead, gray segmented arms with round gray mitten hands, no legs, two dark gray caterpillar tracks underneath. Upper left, 1980s anime cel style: smaller eyes with detailed irises, sharp angular jaw and nose, heavy two-tone cel shadows with hard edges, hatching lines on the cheeks, slightly muted film colors. Upper right, 1990s anime cel style: larger glossy eyes, big shiny hair highlights, bold clean outlines, saturated two-tone cel shading. Lower left, 2000s digital anime style: big round eyes, crisp thin lines, bright flat colors with simple shadow shapes. Lower right, 2010s modern anime style: soft lighting, thin delicate lines, pastel palette, gentle blush and subtle gradients in the eyes and hair. Keep the same outfit, hair design and colors in all four eras. no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, different pose between panels, different outfit between panels, legs, feet, human face, round ball on the antenna, gold coins, dollar sign"
+  },
+  {
+   "id": "fruitfly_SH3_eras",
+   "who": "fruitfly",
+   "sheet": "S3",
+   "render": "eras",
+   "render_ko": "80·90·2000·2010년대 애니",
+   "ratio": "2:3",
+   "size": "1200×1800",
+   "file": "images/sheets/fruitfly/SH3_eras.png",
+   "attach": [
+    "refs/original/fruitfly_sprites_6.png",
+    "images/fruitfly/E13_neutral.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Vertical 2:3 comparison image divided into a 2 by 2 grid with thick black borders; above each panel a blank white label strip. All four panels show the exact same bust-up of the same character in the same pose, three-quarter view facing left, a slightly worried soft smile, plain white background. Character: the Fruit Fly, a tiny expressive cartoon fruit fly researcher with a dark charcoal-black segmented insect body, large glossy red compound eyes, a retro dark blue helmet with a yellow-white center stripe and small round side bolts, colorful dangling cables in magenta, purple and blue curving from the back of the helmet, a tiny white lab coat over a black vest, translucent veined wings, six thin black legs with the front pair used like hands. Upper left, 1980s anime cel style: smaller eyes with detailed irises, sharp angular jaw and nose, heavy two-tone cel shadows with hard edges, hatching lines on the cheeks, slightly muted film colors. Upper right, 1990s anime cel style: larger glossy eyes, big shiny hair highlights, bold clean outlines, saturated two-tone cel shading. Lower left, 2000s digital anime style: big round eyes, crisp thin lines, bright flat colors with simple shadow shapes. Lower right, 2010s modern anime style: soft lighting, thin delicate lines, pastel palette, gentle blush and subtle gradients in the eyes and hair. Keep the same outfit, hair design and colors in all four eras. no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, different pose between panels, different outfit between panels, human body, human face, missing helmet, blue eyes, mosquito, bee"
+  },
+  {
+   "id": "haru_SH4_card",
+   "who": "haru",
+   "sheet": "S4",
+   "render": "card",
+   "render_ko": "현대 애니풍",
+   "ratio": "3:4",
+   "size": "1200×1600",
+   "file": "images/sheets/haru/SH4_card.png",
+   "attach": [
+    "refs/original/haru_sheet.png",
+    "images/haru/E13_neutral.png",
+    "images/haru/E01_joy.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Vertical 3:4 character profile card on a soft cream background. The upper half holds a rounded rectangle scene of a bright living room: sheer white curtains, a tall window with green trees outside, a beige floor lamp on the left and a vase of pink sweet peas tied with a navy ribbon on the right. In front of it, overlapping the scene, a full-body standing figure of the character in an elegant relaxed pose: Haru, an adult woman in her twenties with a cute anime look, lab assistant, long straight pink hair with navy blue streaks including a thick navy streak down the center of the bangs, two round messy hair buns on top of the head, a small ahoge, big bright blue eyes, light peach skin, wearing a knee-length lavender A-line tea dress with short puffed sleeves and a navy-trimmed round collar, a white belt, white short gloves, navy Mary Jane low heels, a small white pearl hair pin beside one bun. At the lower right, a rounded rectangle inset of the same character's face and shoulders, smiling gently toward the viewer, on a soft sage green backdrop. Along the left edge, an empty vertical strip reserved for a name, left completely blank. Modest outfit, adult in her twenties. Style: clean modern anime illustration with soft cel shading and fine lines. The figure and the inset are the same character with the same face, hair and eye color as the reference image; only the outfit changes. no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, short skirt, bare shoulders, short hair, missing hair buns, missing navy streak, different eye color, glasses, twin tails",
+   "outfit_ko": "라벤더 A라인 티 드레스 + 남색 테두리 칼라 + 흰 벨트 + 남색 메리제인 구두, 분홍 스위트피 꽃병"
+  },
+  {
+   "id": "sia_SH4_card",
+   "who": "sia",
+   "sheet": "S4",
+   "render": "card",
+   "render_ko": "현대 애니풍",
+   "ratio": "3:4",
+   "size": "1200×1600",
+   "file": "images/sheets/sia/SH4_card.png",
+   "attach": [
+    "refs/original/sia_vector_base.png",
+    "refs/original/sia_E13_1024.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Vertical 3:4 character profile card on a soft cream background. The upper half holds a rounded rectangle scene of a bright living room: sheer white curtains, a tall window with green trees outside, a beige floor lamp on the left and a vase of white lilies tied with a gray ribbon on the right. In front of it, overlapping the scene, a full-body standing figure of the character in an elegant relaxed pose: Sia, a calm adult woman in her twenties with an anime look, maid intern in a research lab, long straight jet-black hair reaching the waist with side-swept bangs and two thin strands framing the face, calm gray eyes with slightly lowered lids, small silver drop earrings, light peach skin, wearing a long-sleeved charcoal wool coat dress reaching below the knee with a fitted waist, flared skirt and covered buttons, a soft gray bow at the collar, black short gloves, small silver drop earrings, black low-heeled pumps, no hat, no headdress. At the lower right, a rounded rectangle inset of the same character's face and shoulders, smiling gently toward the viewer, on a soft sage green backdrop. Along the left edge, an empty vertical strip reserved for a name, left completely blank. Modest outfit, adult in her twenties. Style: clean modern anime illustration with soft cel shading and fine lines. The figure and the inset are the same character with the same face, hair and eye color as the reference image; only the outfit changes. no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, short skirt, bare shoulders, headdress, maid headband, glasses, colored hair, blonde hair, brown hair, hair accessories",
+   "outfit_ko": "숯색 울 코트 드레스 + 목의 회색 리본 + 검은 장갑 + 은 귀걸이, 흰 백합 꽃병"
+  },
+  {
+   "id": "moa_SH4_card",
+   "who": "moa",
+   "sheet": "S4",
+   "render": "card",
+   "render_ko": "현대 애니풍",
+   "ratio": "3:4",
+   "size": "1200×1600",
+   "file": "images/sheets/moa/SH4_card.png",
+   "attach": [
+    "refs/original/moa_vector_base.png",
+    "refs/original/moa_E13_1024.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Vertical 3:4 character profile card on a soft cream background. The upper half holds a rounded rectangle scene of a bright living room: sheer white curtains, a tall window with green trees outside, a beige floor lamp on the left and a vase of yellow tulips tied with a red ribbon on the right. In front of it, overlapping the scene, a full-body standing figure of the character in an elegant relaxed pose: Moa, a gentle cheerful adult woman in her twenties with an anime look, maid intern in a research lab, long ash-beige hair reaching the waist with soft wavy ends and neat bangs, white frilled maid headband with a thin white ribbon over the left ear, big round amber-brown eyes, light peach skin with soft blush, wearing a cream blouse with a red and navy plaid ribbon tie, a cropped camel knit cardigan, a red and navy plaid flared midi skirt below the knee, a camel leather handbag held in front with both hands, brown low-heeled Mary Jane shoes, keeping the white frilled headband with the thin white ribbon over the left ear. At the lower right, a rounded rectangle inset of the same character's face and shoulders, smiling gently toward the viewer, on a soft sage green backdrop. Along the left edge, an empty vertical strip reserved for a name, left completely blank. Modest outfit, adult in her twenties. Style: clean modern anime illustration with soft cel shading and fine lines. The figure and the inset are the same character with the same face, hair and eye color as the reference image; only the outfit changes. no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, short skirt, bare shoulders, missing white frill headband, ribbon on the right side, glasses, short hair, blonde hair",
+   "outfit_ko": "크림 블라우스 + 빨강·남색 체크 리본 + 카멜 카디건 + 체크 플레어 미디 치마, 노란 튤립 꽃병"
+  },
+  {
+   "id": "doctor_SH4_card",
+   "who": "doctor",
+   "sheet": "S4",
+   "render": "card",
+   "render_ko": "현대 애니풍",
+   "ratio": "3:4",
+   "size": "1200×1600",
+   "file": "images/sheets/doctor/SH4_card.png",
+   "attach": [
+    "refs/original/doctor_sheet.png",
+    "images/doctor/E13_neutral.png"
+   ],
+   "status": "planned",
+   "prompt_en": "Vertical 3:4 character profile card on a soft cream background. The upper half holds a rounded rectangle scene of a bright living room: sheer white curtains, a tall window with green trees outside, a beige floor lamp on the left and a vase of blue hydrangeas tied with a teal ribbon on the right. In front of it, overlapping the scene, a full-body standing figure of the character in an elegant relaxed pose: the Professor, an adult man in his late twenties with normal adult proportions about seven heads tall, dark charcoal spiky hair with a single white streak at the front and a small low ponytail at the back, very thick bold black eyebrows, teal-framed rectangular glasses, small dark eyes, light peach skin, wearing a 1950s-inspired charcoal three-piece suit with a white shirt and a black tie, a teal pocket square, black oxford shoes, holding a gray felt hat at his side, teal-framed rectangular glasses kept on. At the lower right, a rounded rectangle inset of the same character's face and shoulders, smiling gently toward the viewer, on a soft sage green backdrop. Along the left edge, an empty vertical strip reserved for a name, left completely blank. Modest outfit, adult in his twenties. Style: clean modern anime illustration with soft cel shading and fine lines. The figure and the inset are the same character with the same face, hair and eye color as the reference image; only the outfit changes. no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
+   "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, photorealistic, 3D render, short skirt, bare shoulders, missing glasses, round glasses, missing white streak, beard, mustache, elderly man, chibi proportions, big head",
+   "outfit_ko": "숯색 1950년대풍 스리피스 정장 + 검은 넥타이 + 회색 중절모를 손에, 파란 수국 꽃병"
+  }
+ ]
+}
