@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><!-- i18n:switcher --><style data-i18n-sw>.i18n-pick{display:inline-flex;align-items:center;gap:4px;margin:0 8px;font:inherit;font-size:13px;white-space:nowrap}.i18n-pick select{font:inherit;font-size:13px;padding:3px 6px;border-radius:8px;border:1px solid var(--rule,rgba(128,128,128,.5));background:var(--panel,Canvas);color:var(--text,CanvasText)}.i18n-pick.float{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));z-index:9998}#i18nBanner{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9999;font:14px/1.3 var(--font,system-ui,sans-serif)}#i18nBanner>button{border-radius:999px;padding:9px 14px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);color:var(--text,#eceaf3);box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer;font:inherit}#i18nBanner ul{position:absolute;right:0;bottom:calc(100% + 8px);margin:0;padding:6px;list-style:none;min-width:150px;border-radius:12px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);box-shadow:0 8px 24px rgba(0,0,0,.4)}#i18nBanner ul[hidden]{display:none}#i18nBanner a{display:block;padding:7px 10px;border-radius:8px;color:var(--text,#eceaf3);text-decoration:none}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--panel2,#25283a)}#i18nBanner a[aria-current]{color:var(--amber,#f1b646);font-weight:700}@media print{#i18nBanner,.i18n-pick{display:none!important}}</style><script data-i18n-skip>(function(){var C={"langs": [["ko", "한국어"], ["en", "English"], ["zh", "中文"], ["ja", "日本語"], ["uz", "Oʻzbekcha"], ["ru", "Русский"], ["vi", "Tiếng Việt"]], "urls": {"ko": "sheets.html", "en": "sheets.en.html", "zh": "sheets.zh.html", "ja": "sheets.ja.html", "uz": "sheets.uz.html", "ru": "sheets.ru.html", "vi": "sheets.vi.html"}, "cur": "en", "auto": true, "key": "fruitfly_lab_expressions_lang", "hosts": [["#langSw", "append"], ["nav.top .brand", "after"], ["nav .in", "append"], ["nav", "append"]], "banner": true, "select": true},cur=C.cur,ok={},de=document.documentElement;C.langs.forEach(function(l){ok[l[0]]=1});
+function U(l){return C.urls[l]}
+function save(l){try{localStorage.setItem(C.key,l)}catch(e){}}
+function saved(){try{return localStorage.getItem(C.key)}catch(e){return null}}
+function go(l){location.replace(U(l)+'?lang='+l+location.hash)}
+var shown=function(){de.style.visibility=''};
+function tryGo(l){if(location.protocol==='file:'){go(l);return}
+ de.style.visibility='hidden';var t=setTimeout(shown,2500);
+ try{fetch(U(l),{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)go(l);else{clearTimeout(t);shown()}},function(){clearTimeout(t);shown()})}catch(e){clearTimeout(t);shown()}}
+var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+if(q&&ok[q]){save(q);if(q!==cur){tryGo(q);}}
+else if(cur==='ko'&&C.auto){var s=saved(),to=null;
+ if(s&&ok[s]){if(s!=='ko')to=s;}
+ else if(location.protocol!=='file:'){var same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
+  if(!same){var nav=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()});
+   for(var i=0;i<nav.length;i++){if(nav[i]==='ko')break;if(ok[nav[i]]){to=nav[i];break;}}}}
+ if(to)tryGo(to);}
+function pick(l){save(l);location.href=U(l)+'?lang='+l+location.hash;}
+function name(l){for(var i=0;i<C.langs.length;i++)if(C.langs[i][0]===l)return C.langs[i][1];return l}
+function mount(){if(document.getElementById('i18nSel'))return;
+ if(C.select){var w=document.createElement('span');w.className='i18n-pick';w.innerHTML='<span aria-hidden="true">🌐</span>';
+  var s=document.createElement('select');s.id='i18nSel';s.setAttribute('aria-label','Language');
+  C.langs.forEach(function(l){var o=document.createElement('option');o.value=l[0];o.textContent=l[1];if(l[0]===cur)o.selected=true;s.appendChild(o);});
+  s.addEventListener('change',function(){pick(s.value)});w.appendChild(s);var put=false;
+  for(var i=0;i<C.hosts.length&&!put;i++){var h=document.querySelector(C.hosts[i][0]);if(!h)continue;var m=C.hosts[i][1];
+   if(m==='after')h.insertAdjacentElement('afterend',w);else if(m==='before')h.insertAdjacentElement('beforebegin',w);else h.appendChild(w);put=true;}
+  if(!put){w.classList.add('float');document.body.appendChild(w);}}
+ if(C.banner&&!document.getElementById('i18nBanner')){var b=document.createElement('div');b.id='i18nBanner';
+  var bt=document.createElement('button');bt.type='button';bt.setAttribute('aria-haspopup','true');bt.setAttribute('aria-expanded','false');bt.textContent='🌐 '+name(cur);
+  var ul=document.createElement('ul');ul.hidden=true;ul.setAttribute('role','menu');
+  C.langs.forEach(function(l){var li=document.createElement('li'),a=document.createElement('a');a.href=U(l[0])+'?lang='+l[0];a.textContent=l[1];a.lang=l[0];a.setAttribute('role','menuitem');
+   if(l[0]===cur)a.setAttribute('aria-current','true');a.addEventListener('click',function(e){e.preventDefault();pick(l[0])});li.appendChild(a);ul.appendChild(li);});
+  function close(){ul.hidden=true;bt.setAttribute('aria-expanded','false')}
+  bt.addEventListener('click',function(e){e.stopPropagation();ul.hidden=!ul.hidden;bt.setAttribute('aria-expanded',String(!ul.hidden))});
+  document.addEventListener('click',function(e){if(!b.contains(e.target))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();bt.focus&&!ul.hidden&&bt.focus()}});
+  b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher --><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fruit Fly Lab · Character sheets</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f2ee;--panel:#fff;--fg:#1d1b20;--mute:#77727b;--line:#e2ded8;--mono:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box}html,body{margin:0}body{background:var(--bg);color:var(--fg);font-family:"IBM Plex Sans KR",system-ui,sans-serif;font-size:15px;line-height:1.5}
+a{color:inherit}header,main,footer{max-width:1360px;margin:0 auto;padding:0 32px}header{padding-top:40px;padding-bottom:16px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--mute);text-transform:uppercase}h1{font-size:32px;margin:8px 0}
+.lede{color:var(--mute);max-width:860px;margin:0}.links{font-size:14px;margin-top:10px}
+nav{position:sticky;top:0;z-index:4;background:color-mix(in oklab,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:10px 32px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+nav button{border:1px solid var(--line);background:var(--panel);font:inherit;padding:6px 14px;border-radius:999px;cursor:pointer}nav button[aria-pressed=true]{background:var(--fg);color:#fff;border-color:var(--fg)}
+.sep{width:1px;height:22px;background:var(--line);margin:0 4px}
+.rules{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:16px 0 0;font-size:14px}.rules ol,.rules ul{margin:6px 0 8px;padding-left:20px}
+.rules table{border-collapse:collapse;font-size:13px;margin:6px 0 8px;width:100%}.rules td,.rules th{border:1px solid var(--line);padding:4px 8px;text-align:left;vertical-align:top}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px;padding:20px 0 40px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.frame{background:#efece6;position:relative;display:flex}
+.frame img{width:100%;height:100%;object-fit:contain;display:block}
+.todo{flex:1;display:grid;gap:4px;padding:8px;background:#2a2b3a}
+.todo div{border:1px dashed #6d6a80;border-radius:4px;color:#c9c6d6;font-family:var(--mono);font-size:11px;display:flex;align-items:center;justify-content:center;text-align:center;padding:3px;min-width:0}
+.todo .wait{grid-column:1/-1;border-style:dotted;color:#8c89a0}
+.body{padding:12px 14px;display:flex;flex-direction:column;gap:6px;min-width:0}.id{font-family:var(--mono);font-size:12px;color:var(--mute)}h3{margin:0;font-size:16px}
+.badge{display:inline-block;font-size:11px;padding:1px 7px;border-radius:5px;border:1px solid var(--line);color:var(--mute);margin:0 4px 0 0}.badge.ok{border-color:#2f9e66;color:#1f7a50}
+details{font-size:13px}details pre{white-space:pre-wrap;word-break:break-word;background:#f6f4f0;border:1px solid var(--line);padding:8px;border-radius:6px;font-family:var(--mono);font-size:11px}
+.copy{border:1px solid var(--line);background:#fff;border-radius:6px;font:inherit;font-size:12px;padding:3px 9px;cursor:pointer;align-self:flex-start}
+footer{color:var(--mute);font-size:13px;padding-bottom:40px}
+@media (max-width:760px){header,main,footer,nav{padding-left:16px;padding-right:16px}h1{font-size:26px}.grid{grid-template-columns:1fr}}
+</style><!-- lab-kg:head -->
+<meta name="citation_title" content="Fruit Fly Lab · Character sheets">
+<meta name="dc.title" content="Fruit Fly Lab · Character sheets">
+<meta name="dc.date" content="2026-11-30">
+<meta name="dc.language" content="ko">
+<meta name="dc.type" content="InteractiveResource">
+<meta name="citation_author" content="Ahn Sangsun">
+<meta name="dcterms.isPartOf" content="Fruit Fly Lab · Character expression library">
+<!-- /lab-kg:head -->
+<link rel="alternate" hreflang="ko" href="sheets.html"><link rel="alternate" hreflang="en" href="sheets.en.html"><link rel="alternate" hreflang="zh-CN" href="sheets.zh.html"><link rel="alternate" hreflang="ja" href="sheets.ja.html"><link rel="alternate" hreflang="uz" href="sheets.uz.html"><link rel="alternate" hreflang="ru" href="sheets.ru.html"><link rel="alternate" hreflang="vi" href="sheets.vi.html"><link rel="alternate" hreflang="x-default" href="sheets.html">
+<link rel="alternate" hreflang="ko" href="sheets.html"><link rel="alternate" hreflang="en" href="sheets.en.html"><link rel="alternate" hreflang="zh-CN" href="sheets.zh.html"><link rel="alternate" hreflang="ja" href="sheets.ja.html"><link rel="alternate" hreflang="uz" href="sheets.uz.html"><link rel="alternate" hreflang="ru" href="sheets.ru.html"><link rel="alternate" hreflang="vi" href="sheets.vi.html"><link rel="alternate" hreflang="x-default" href="sheets.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"IBM Plex Sans","IBM Plex Sans KR",system-ui,sans-serif}</style>
+</head><body>
+<header><div class="eyebrow">Fruit Fly Lab · Character Sheet Vector v1.3</div>
+<h1>Character sheets</h1>
+<p class="lede">These are reference images that gather one lab character from many angles, expressions, body parts, art styles, and outfits on a single page. There are six types, 36 images in all: <b>S1 basic character sheet</b> (three styles: vector, 3D, and live-action cosplay), <b>S2 reference and turnaround</b>, <b>S3 4-panel art styles by decade</b>, <b>S4 outing-outfit profile card</b>, <b>S5 9-panel expressions in black-and-white manga and color anime</b>, and <b>S6 9-panel pretty faces and gag faces in color anime</b>. No text goes inside the images; this page adds the section names on top.</p>
+<p class="links"><a href="index.html">← Expression library</a> · <a href="phone.html">Phone wallpaper selfies</a> · <a href="hair.html">Hair</a> · <a href="characters3d.html">3D character view</a> · <a href="gallery_import.html">Gallery import</a> · <a href="specs/sheets/README.md">Spec README</a> · <a href="specs/sheets/PROMPTS.md">Generation prompts</a> · <a href="specs/sheets/sheets.json">sheets.json</a></p>
+</header>
+<nav id="tabs" aria-label="Choose a character and sheet"></nav>
+<main><div class="rules" id="rules"></div><div class="grid" id="grid"></div></main>
+<!-- lab-kg:body -->
+<section class="kgx kgx-sec" id="kg"><div class="kgx-wrap">
+<h2>Knowledge index — look things up on this page</h2>
+<p class="kgx-sub">This gathers the concepts, methods, biological counterparts, claims, and open questions from this page in one place. Search, click an item to see its neighbors, and use "Go to explanation" to return to the main text.</p>
+<div id="kg-mount"></div>
+</div></section>
+<section class="kgx kgx-sec" id="export"><div class="kgx-wrap">
+<h2>Ontology & bibliography package — take this page's knowledge with you</h2>
+<p class="kgx-sub">Download the knowledge index as files, with sources. Use them in Zotero (BibTeX, RIS), Protégé (Turtle), Neo4j and Gephi (CSV), or to merge several pages (kg.json).</p>
+<div id="export-mount"></div>
+</div></section>
+<script type="application/json" id="kg-raw">{"version": "1.0", "page": "sheets", "nodes": [{"id": "lab:concept/character-sheet-vector", "type": "Concept", "label": {"ko": "캐릭터 설정 시트 벡터", "en": "character-sheet-vector"}, "page": "sheets", "anchor": "#rules", "level": 2, "status": "known", "confidence": "low", "coverage": "explained", "domain": ["ml"], "match": [], "auto": "llmkg-2026-11-30", "definition": {"ko": "한 식구를 여러 각도·표정·부위·화풍·옷으로 한 장에 모은 기준 그림의 묶음이며, 다른 해설에서 캐릭터를 같은 모습으로 다시 그릴 때 첨부한다.", "en": "A set of reference images that gather one family member from many angles, expressions, body parts, art styles, and outfits on a single page. Attach them when redrawing a character the same way in other explainers."}}, {"id": "lab:concept/reference-sheet", "type": "Concept", "label": {"ko": "기본 설정 시트", "en": "reference-sheet"}, "page": "sheets", "anchor": "#grid", "level": 2, "status": "known", "confidence": "low", "coverage": "explained", "domain": ["ml"], "match": [], "auto": "llmkg-2026-11-30", "definition": {"ko": "전신 5각도·얼굴 5각도·표정·머리·이목구비·피부·신체 부위·일상 장면을 한 장에 배치한 시트로, 벡터·3D·실사 코스프레 세 화풍으로 만든다.", "en": "A sheet that lays out 5 full-body angles, 5 face angles, expressions, hair, facial features, skin, body parts, and everyday scenes on one page, made in three styles: vector, 3D, and live-action cosplay."}}, {"id": "lab:concept/turnaround", "type": "Concept", "label": {"ko": "턴어라운드", "en": "turnaround"}, "page": "sheets", "anchor": "#grid", "level": 2, "status": "known", "confidence": "low", "coverage": "explained", "domain": ["ml"], "match": [], "auto": "llmkg-2026-11-30", "definition": {"ko": "같은 캐릭터를 앞·옆·뒤에서 같은 크기로 그리고 키 가이드 점선을 맞춰 비율을 확인하는 배치다.", "en": "A layout that draws the same character from the front, side, and back at the same size, lining up dotted height guides to check proportions."}}, {"id": "lab:concept/era-style-comparison", "type": "Concept", "label": {"ko": "연대별 화풍 비교", "en": "era-style-comparison"}, "page": "sheets", "anchor": "#grid", "level": 2, "status": "known", "confidence": "low", "coverage": "explained", "domain": ["ml"], "match": [], "auto": "llmkg-2026-11-30", "definition": {"ko": "같은 바스트업을 1980년대·1990년대·2000년대·2010년대 애니 작화로 그려 선·눈·그림자·색이 어떻게 달라지는지 비교한다.", "en": "Draws the same bust-up in 1980s, 1990s, 2000s, and 2010s anime styles to compare how lines, eyes, shadows, and colors change."}}, {"id": "lab:concept/profile-card", "type": "Concept", "label": {"ko": "외출복 프로필 카드", "en": "profile-card"}, "page": "sheets", "anchor": "#grid", "level": 2, "status": "known", "confidence": "low", "coverage": "explained", "domain": ["ml"], "match": [], "auto": "llmkg-2026-11-30", "definition": {"ko": "창가 거실 장면, 외출복 전신, 얼굴 인셋, 빈 이름 자리를 한 장에 배치한 카드다.", "en": "A card that lays out a living-room-by-the-window scene, a full-body shot in an outing outfit, a face inset, and an empty name area on one page."}}, {"id": "lab:concept/manga-anime-mix-grid", "type": "Concept", "label": {"ko": "흑백 만화·컬러 애니 표정 9분할", "en": "manga-anime-mix-grid"}, "page": "sheets", "anchor": "#grid", "level": 2, "status": "known", "confidence": "low", "coverage": "explained", "domain": ["ml"], "match": [], "auto": "llmkg-2026-11-30", "definition": {"ko": "3×3 얼굴 클로즈업에서 흑백 만화 펜화와 컬러 애니 컷을 번갈아 배치해 같은 캐릭터가 두 매체에서 어떻게 보이는지 비교한다.", "en": "Alternates black-and-white manga pen drawings and color anime shots in a 3×3 grid of face close-ups to compare how the same character looks in the two media."}}, {"id": "lab:concept/gag-face-grid", "type": "Concept", "label": {"ko": "고운 얼굴·개그 얼굴 9분할", "en": "gag-face-grid"}, "page": "sheets", "anchor": "#grid", "level": 2, "status": "known", "confidence": "low", "coverage": "explained", "domain": ["ml"], "match": [], "auto": "llmkg-2026-11-30", "definition": {"ko": "한 가지 컬러 애니 작화 안에서 고운 표정과 무너진 개그 표정을 오가는 3×3 장면 모음이다.", "en": "A 3×3 set of scenes that switches between pretty expressions and collapsed gag expressions within one color anime style."}}, {"id": "lab:concept/identity-preservation", "type": "Concept", "label": {"ko": "외형 고정값", "en": "identity-preservation"}, "page": "sheets", "anchor": "#rules", "level": 2, "status": "known", "confidence": "low", "coverage": "explained", "domain": ["ml"], "match": [], "auto": "llmkg-2026-11-30", "definition": {"ko": "구획과 화풍이 바뀌어도 식구마다 정한 머리·눈·장식은 그대로 둔다.", "en": "Even when the section or art style changes, each family member's set hair, eyes, and accessories stay the same."}}, {"id": "lab:concept/no-text-in-image", "type": "Concept", "label": {"ko": "그림 안 글자 없음", "en": "no-text-in-image"}, "page": "sheets", "anchor": "#rules", "level": 2, "status": "known", "confidence": "low", "coverage": "explained", "domain": ["ml"], "match": [], "auto": "llmkg-2026-11-30", "definition": {"ko": "구획 제목과 이름은 그림에 넣지 않고 페이지에서 HTML 글자로 얹는다.", "en": "Section titles and names are not put in the images; the page adds them on top as HTML text."}}, {"id": "lab:concept/prompt", "type": "Concept", "label": {"ko": "프롬프트", "en": "prompt"}, "page": "sheets", "anchor": "#grid", "level": 2, "status": "known", "confidence": "low", "coverage": "explained", "domain": ["ml"], "match": [], "auto": "llmkg-2026-11-30", "definition": {"ko": "그림 생성 도구에 넣는 영어 지시문으로, 카드마다 첨부 그림·본문·네거티브를 함께 둔다.", "en": "The English instructions you give the image generation tool. Each card includes the attached images, the main prompt, and the negative prompt."}}, {"id": "lab:method/regeneration-check", "type": "Method", "label": {"ko": "재생성 점검", "en": "regeneration-check"}, "page": "sheets", "anchor": "#grid", "level": 2, "status": "known", "confidence": "low", "coverage": "explained", "domain": ["ml"], "match": [], "auto": "llmkg-2026-11-30", "definition": {"ko": "받은 그림을 글자·외형·비율·화풍 차이로 점검하고, 어긋난 그림에 재생성 권장 표시를 단다.", "en": "Check the images you get for differences in text, appearance, proportions, and art style, and mark the off ones as recommended for regeneration."}}], "edges": [{"s": "lab:concept/reference-sheet", "p": "lab:partOf", "o": "lab:concept/character-sheet-vector", "anchor": "#grid", "confidence": "low"}, {"s": "lab:concept/turnaround", "p": "lab:partOf", "o": "lab:concept/character-sheet-vector", "anchor": "#grid", "confidence": "low"}, {"s": "lab:concept/era-style-comparison", "p": "lab:partOf", "o": "lab:concept/character-sheet-vector", "anchor": "#grid", "confidence": "low"}, {"s": "lab:concept/profile-card", "p": "lab:partOf", "o": "lab:concept/character-sheet-vector", "anchor": "#grid", "confidence": "low"}, {"s": "lab:concept/manga-anime-mix-grid", "p": "lab:partOf", "o": "lab:concept/character-sheet-vector", "anchor": "#grid", "confidence": "low"}, {"s": "lab:concept/gag-face-grid", "p": "lab:partOf", "o": "lab:concept/character-sheet-vector", "anchor": "#grid", "confidence": "low"}, {"s": "lab:concept/reference-sheet", "p": "lab:assumes", "o": "lab:concept/identity-preservation", "anchor": "#rules", "confidence": "low"}, {"s": "lab:concept/character-sheet-vector", "p": "lab:assumes", "o": "lab:concept/no-text-in-image", "anchor": "#rules", "confidence": "low"}, {"s": "lab:concept/prompt", "p": "lab:relatedTo", "o": "lab:concept/character-sheet-vector", "anchor": "#rules", "confidence": "low"}, {"s": "lab:method/regeneration-check", "p": "lab:relatedTo", "o": "lab:concept/identity-preservation", "anchor": "#rules", "confidence": "low"}, {"s": "lab:concept/character-sheet-vector", "p": "lab:broader", "o": "lab:concept/feature-vector", "anchor": "#rules", "confidence": "low"}, {"s": "lab:concept/turnaround", "p": "lab:relatedTo", "o": "lab:concept/front-back-image-pair", "anchor": "#grid", "confidence": "low"}]}</script>
+<script type="application/ld+json" id="kg-ld">{"@context":{"@vocab":"urn:lab:","lab":"urn:lab:","skos":"http://www.w3.org/2004/02/skos/core#","schema":"https://schema.org/","dct":"http://purl.org/dc/terms/","prov":"http://www.w3.org/ns/prov#","rdfs":"http://www.w3.org/2000/01/rdf-schema#"},"@graph":[{"@id":"urn:lab:page/01","@type":["schema:LearningResource","schema:WebPage"],"schema:name":"초파리 연구실 · 캐릭터 설정 시트","schema:dateCreated":"2026-11-30","schema:version":"1.3","dct:isPartOf":"초파리 연구실 · 캐릭터 표정 라이브러리","schema:about":[{"@id":"lab:concept/character-sheet-vector"},{"@id":"lab:concept/reference-sheet"},{"@id":"lab:concept/turnaround"},{"@id":"lab:concept/era-style-comparison"},{"@id":"lab:concept/profile-card"},{"@id":"lab:concept/manga-anime-mix-grid"},{"@id":"lab:concept/gag-face-grid"}],"schema:educationalLevel":"입문~중급","dct:source":[]},{"@id":"lab:concept/character-sheet-vector","@type":["lab:Concept","skos:Concept"],"skos:prefLabel":[{"@value":"캐릭터 설정 시트 벡터","@language":"ko"},{"@value":"character-sheet-vector","@language":"en"}],"skos:definition":[{"@value":"한 식구를 여러 각도·표정·부위·화풍·옷으로 한 장에 모은 기준 그림의 묶음이며, 다른 해설에서 캐릭터를 같은 모습으로 다시 그릴 때 첨부한다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"sheets","lab:anchor":"#rules","lab:assumes":[{"@id":"lab:concept/no-text-in-image"}],"lab:broader":[{"@id":"lab:concept/feature-vector"}],"skos:broader":[{"@id":"lab:concept/feature-vector"}]},{"@id":"lab:concept/reference-sheet","@type":["lab:Concept","skos:Concept"],"skos:prefLabel":[{"@value":"기본 설정 시트","@language":"ko"},{"@value":"reference-sheet","@language":"en"}],"skos:definition":[{"@value":"전신 5각도·얼굴 5각도·표정·머리·이목구비·피부·신체 부위·일상 장면을 한 장에 배치한 시트로, 벡터·3D·실사 코스프레 세 화풍으로 만든다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"sheets","lab:anchor":"#grid","lab:partOf":[{"@id":"lab:concept/character-sheet-vector"}],"lab:assumes":[{"@id":"lab:concept/identity-preservation"}]},{"@id":"lab:concept/turnaround","@type":["lab:Concept","skos:Concept"],"skos:prefLabel":[{"@value":"턴어라운드","@language":"ko"},{"@value":"turnaround","@language":"en"}],"skos:definition":[{"@value":"같은 캐릭터를 앞·옆·뒤에서 같은 크기로 그리고 키 가이드 점선을 맞춰 비율을 확인하는 배치다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"sheets","lab:anchor":"#grid","lab:partOf":[{"@id":"lab:concept/character-sheet-vector"}],"lab:relatedTo":[{"@id":"lab:concept/front-back-image-pair"}],"skos:related":[{"@id":"lab:concept/front-back-image-pair"}]},{"@id":"lab:concept/era-style-comparison","@type":["lab:Concept","skos:Concept"],"skos:prefLabel":[{"@value":"연대별 화풍 비교","@language":"ko"},{"@value":"era-style-comparison","@language":"en"}],"skos:definition":[{"@value":"같은 바스트업을 1980년대·1990년대·2000년대·2010년대 애니 작화로 그려 선·눈·그림자·색이 어떻게 달라지는지 비교한다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"sheets","lab:anchor":"#grid","lab:partOf":[{"@id":"lab:concept/character-sheet-vector"}]},{"@id":"lab:concept/profile-card","@type":["lab:Concept","skos:Concept"],"skos:prefLabel":[{"@value":"외출복 프로필 카드","@language":"ko"},{"@value":"profile-card","@language":"en"}],"skos:definition":[{"@value":"창가 거실 장면, 외출복 전신, 얼굴 인셋, 빈 이름 자리를 한 장에 배치한 카드다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"sheets","lab:anchor":"#grid","lab:partOf":[{"@id":"lab:concept/character-sheet-vector"}]},{"@id":"lab:concept/manga-anime-mix-grid","@type":["lab:Concept","skos:Concept"],"skos:prefLabel":[{"@value":"흑백 만화·컬러 애니 표정 9분할","@language":"ko"},{"@value":"manga-anime-mix-grid","@language":"en"}],"skos:definition":[{"@value":"3×3 얼굴 클로즈업에서 흑백 만화 펜화와 컬러 애니 컷을 번갈아 배치해 같은 캐릭터가 두 매체에서 어떻게 보이는지 비교한다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"sheets","lab:anchor":"#grid","lab:partOf":[{"@id":"lab:concept/character-sheet-vector"}]},{"@id":"lab:concept/gag-face-grid","@type":["lab:Concept","skos:Concept"],"skos:prefLabel":[{"@value":"고운 얼굴·개그 얼굴 9분할","@language":"ko"},{"@value":"gag-face-grid","@language":"en"}],"skos:definition":[{"@value":"한 가지 컬러 애니 작화 안에서 고운 표정과 무너진 개그 표정을 오가는 3×3 장면 모음이다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"sheets","lab:anchor":"#grid","lab:partOf":[{"@id":"lab:concept/character-sheet-vector"}]},{"@id":"lab:concept/identity-preservation","@type":["lab:Concept","skos:Concept"],"skos:prefLabel":[{"@value":"외형 고정값","@language":"ko"},{"@value":"identity-preservation","@language":"en"}],"skos:definition":[{"@value":"구획과 화풍이 바뀌어도 식구마다 정한 머리·눈·장식은 그대로 둔다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"sheets","lab:anchor":"#rules"},{"@id":"lab:concept/no-text-in-image","@type":["lab:Concept","skos:Concept"],"skos:prefLabel":[{"@value":"그림 안 글자 없음","@language":"ko"},{"@value":"no-text-in-image","@language":"en"}],"skos:definition":[{"@value":"구획 제목과 이름은 그림에 넣지 않고 페이지에서 HTML 글자로 얹는다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"sheets","lab:anchor":"#rules"},{"@id":"lab:concept/prompt","@type":["lab:Concept","skos:Concept"],"skos:prefLabel":[{"@value":"프롬프트","@language":"ko"},{"@value":"prompt","@language":"en"}],"skos:definition":[{"@value":"그림 생성 도구에 넣는 영어 지시문으로, 카드마다 첨부 그림·본문·네거티브를 함께 둔다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"sheets","lab:anchor":"#grid","lab:relatedTo":[{"@id":"lab:concept/character-sheet-vector"}],"skos:related":[{"@id":"lab:concept/character-sheet-vector"}]},{"@id":"lab:method/regeneration-check","@type":["lab:Method","skos:Concept"],"skos:prefLabel":[{"@value":"재생성 점검","@language":"ko"},{"@value":"regeneration-check","@language":"en"}],"skos:definition":[{"@value":"받은 그림을 글자·외형·비율·화풍 차이로 점검하고, 어긋난 그림에 재생성 권장 표시를 단다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"sheets","lab:anchor":"#grid","lab:relatedTo":[{"@id":"lab:concept/identity-preservation"}],"skos:related":[{"@id":"lab:concept/identity-preservation"}]}]}</script>
+<script type="application/json" id="refs-csl">[]</script>
+<script type="application/json" id="page-meta">{"title": "Fruit Fly Lab · Character sheets", "number": "01", "series": "Fruit Fly Lab · Character expression library", "date": "2026-11-30", "version": "1.3", "creator": [{"name": "Ahn Sangsun", "role": "author"}], "contributor": [{"name": "AI 보조 제작", "role": "assistant"}], "about": ["lab:concept/character-sheet-vector", "lab:concept/reference-sheet", "lab:concept/turnaround", "lab:concept/era-style-comparison", "lab:concept/profile-card", "lab:concept/manga-anime-mix-grid", "lab:concept/gag-face-grid"], "basedOn": [], "educationalLevel": "입문~중급", "license": "", "url": "https://adminmrobo.github.io/fruitfly-lab-expressions/sheets.html", "registry": "KG_00_registry 0.3", "seeAlso": "", "suggestedCitation": "Ahn Sangsun (2026). Fruit Fly Lab · Character expression library.", "title_ko": "초파리 연구실 · 캐릭터 설정 시트", "series_ko": "초파리 연구실 · 캐릭터 표정 라이브러리", "suggestedCitation_ko": "안상선 (2026). 초파리 연구실 · 캐릭터 표정 라이브러리.", "language": ["en"], "translationOf": "sheets.html"}</script>
+<!-- /lab-kg:body -->
+<footer>The images are WebP files for the page, and each card links to the original PNG. If an image is missing, a section layout diagram appears instead. The character DB (Excel) is stored by version in the <code>db/</code> folder (this vector is the v1.18 <code>sheet_vector</code> tab).</footer>
+<script>
+/*T:start*/const T={
+"ch": {
+"haru": "Haru",
+"sia": "Sia",
+"moa": "Moa",
+"doctor": "Doctor",
+"jupanbot": "AbaBot",
+"fruitfly": "Fruit Fly"
+},
+"keep": {
+"haru": "Long two-tone pink and navy-streaked hair, 2 buns on top, a navy streak in the middle of the bangs, an ahoge, blue eyes",
+"sia": "Straight black hair down to the waist, gray eyes, silver earrings, no hair accessories",
+"moa": "Long wavy ash-beige hair, white frilled headband + white ribbon above the left ear, amber eyes",
+"doctor": "Spiky charcoal hair + white streak in the bangs + small ponytail, thick eyebrows, teal square glasses",
+"jupanbot": "Beige CRT box body, green screen face (mint pixel eyes and mouth), abacus-bead antenna, crawler tracks",
+"fruitfly": "Black body, red compound eyes, navy retro helmet + colored cables, small white lab coat"
+},
+"sheet": {
+"S1": {
+"name": "Basic character sheet",
+"what": "Basic profile (blank card) · 5 full-body angles · 5 face angles · 5 expressions · hair from 3 directions · 5 facial features · 2 skin · 5 body parts · 5 everyday scenes"
+},
+"S2": {
+"name": "Character reference and turnaround",
+"what": "4 body shots (full body, half body, seated 3/4, close-up) · 3-view turnaround (front, side, back, with dotted height guides) · palette dots · 4 expressions · 2 poses (running, jumping)"
+},
+"S3": {
+"name": "4-panel art styles by decade",
+"what": "The same bust-up compared 2×2 in '80s, '90s, 2000s, and 2010s styles"
+},
+"S4": {
+"name": "Outing-outfit profile card",
+"what": "Living-room-by-the-window scene strip + full body (outing outfit) + face inset at lower right + vertical name area at left (left empty)"
+},
+"S5": {
+"name": "9-panel expressions in black-and-white manga and color anime",
+"what": "3×3 face close-ups — 5 black-and-white manga pen drawings and 4 color anime shots alternating like a checkerboard: glaring with shadowed eyes, shushing, surprise, tears, embarrassment, and more"
+},
+"S6": {
+"name": "9-panel pretty faces and gag faces in color anime",
+"what": "3×3 color anime screenshot style — switching between pretty expressions and collapsed gag expressions within the same style, with real settings like a rooftop, a forest, and stairs"
+}
+},
+"render": {
+"haru_SH1_ref_vector": "Vector version",
+"haru_SH1_ref_3d": "3D version",
+"haru_SH1_ref_photo": "Live-action cosplay version",
+"sia_SH1_ref_vector": "Vector version",
+"sia_SH1_ref_3d": "3D version",
+"sia_SH1_ref_photo": "Live-action cosplay version",
+"moa_SH1_ref_vector": "Vector version",
+"moa_SH1_ref_3d": "3D version",
+"moa_SH1_ref_photo": "Live-action cosplay version",
+"doctor_SH1_ref_vector": "Vector version",
+"doctor_SH1_ref_3d": "3D version",
+"doctor_SH1_ref_photo": "Live-action cosplay version",
+"haru_SH2_turnaround": "Pen line art + flat color",
+"sia_SH2_turnaround": "Pen line art + flat color",
+"moa_SH2_turnaround": "Pen line art + flat color",
+"doctor_SH2_turnaround": "Pen line art + flat color (keeps the chibi body)",
+"jupanbot_SH2_turnaround": "Pen line art + flat color",
+"fruitfly_SH2_turnaround": "Pen line art + flat color",
+"haru_SH3_eras": "'80s, '90s, 2000s, and 2010s anime",
+"sia_SH3_eras": "'80s, '90s, 2000s, and 2010s anime",
+"moa_SH3_eras": "'80s, '90s, 2000s, and 2010s anime",
+"doctor_SH3_eras": "'80s, '90s, 2000s, and 2010s anime",
+"jupanbot_SH3_eras": "'80s, '90s, 2000s, and 2010s anime",
+"fruitfly_SH3_eras": "'80s, '90s, 2000s, and 2010s anime",
+"haru_SH4_card": "Modern anime style",
+"sia_SH4_card": "Modern anime style",
+"moa_SH4_card": "Modern anime style",
+"doctor_SH4_card": "Modern anime style",
+"haru_SH5_mix9": "5 black-and-white manga + 4 color anime",
+"sia_SH5_mix9": "5 black-and-white manga + 4 color anime",
+"moa_SH5_mix9": "5 black-and-white manga + 4 color anime",
+"doctor_SH5_mix9": "5 black-and-white manga + 4 color anime",
+"haru_SH6_gag9": "Color anime, pretty and gag",
+"sia_SH6_gag9": "Color anime, pretty and gag",
+"moa_SH6_gag9": "Color anime, pretty and gag",
+"doctor_SH6_gag9": "Color anime, pretty and gag"
+},
+"note": {
+"doctor_SH1_ref_3d": "The 3D version's body is closer to a child than adult proportions — regeneration with adult proportions recommended",
+"jupanbot_SH3_eras": "The four decades look almost the same — weak difference between decades, regeneration optional",
+"fruitfly_SH3_eras": "The four decades look almost the same — weak difference between decades, regeneration optional"
+},
+"outfit": {
+"haru_SH4_card": "Lavender A-line tea dress + navy-trimmed collar + white belt + navy Mary Jane shoes, vase of pink sweet peas",
+"sia_SH4_card": "Charcoal wool coat dress + gray ribbon at the neck + black gloves + silver earrings, vase of white lilies",
+"moa_SH4_card": "Cream blouse + red and navy plaid ribbon + camel cardigan + plaid flared midi skirt, vase of yellow tulips",
+"doctor_SH4_card": "Charcoal 1950s-style three-piece suit + black tie + gray fedora in hand, vase of blue hydrangeas"
+},
+"expr": {
+"S1": "Neutral E13 · Faint smile E01 · Serious E09 · Surprised E04 · Troubled E14",
+"S2": "Happy E01 · Sad E02 · Angry E03 · Blank E23",
+"S6": "Pretty: closed-eye smile E01 · toothy grin E16 · sleepy eyes E17 · tongue-out grin E25 / Gag: tiny-pupil sweat smile E20 · pursed-lips close-up E14 · blank dot eyes E23 · half-lidded indifference E18 · blank wide eyes E15",
+"S5": "Black and white: sly smile E16 · shush E25 · startled E04 · tears E21 · flustered, covering mouth E15 / Color: shadowed glare E03 · pouting glare E18 · open-mouthed glare E22 · expressionless pressure E23"
+},
+"rules": [
+"Draw every family member as an adult in their 20s. The Doctor has adult male proportions in S1, S3, and S4, and keeps the same chibi body as in the expression library in S2.",
+"No text, numbers, or names go inside the images. Section titles and names are added on top as HTML text on this repository's pages.",
+"No school-uniform look, no revealing outfits, no exaggerated bodies. The school uniforms in the reference layouts ('80s–2010s comparison) are replaced with each family member's canonical outfit.",
+"The live-action cosplay version shows fictional adult models cosplaying the characters. If one resembles a real person, regenerate it.",
+"Each family member's fixed traits (\"keep these\") stay the same in every section."
+],
+"source": "Only the sheet layouts and sections were borrowed from 8 reference layout images (2026-11-29): a basic profile + 5 full-body angles + face angles + expressions + hair, facial features, skin, and body parts + 5 everyday scenes layout (two images, live-action and 3D), one body shot, turnaround, expression, and pose layout, one 4-panel comparison of '80s, '90s, 2000s, and 2010s styles, 4 profile cards with a living room by the window + full body + face inset + vertical name, one 9-panel face expression sheet mixing black-and-white manga shots and color anime shots (added in v1.1), and one 9-panel expression sheet switching between pretty faces and gag faces in the same color anime style (added in v1.2). The faces, hair, outfits, and names of the people and characters in those images are not used, and the reference images are neither attached to the generation tool nor stored in the repository."
+};/*T:end*/
+const U={regen:"Regeneration advised",orig:"Original PNG",outfit:"Outing outfit",expr:"Expression panels"};
+const G={};let cur="all",sheet="all";
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const LAYOUT={
+ S1:{ar:"4/5",cols:5,cells:[["Basic profile",2],["Full body front, side, back, front 3/4, back 3/4",3],["Face front, 45°, side, from above, from below",3],["Expressions neutral, smile, serious, surprised, troubled",2],["Hair front, side, back",2],["Eyes, eyebrows, nose, mouth, ears",2],["Skin",1],["Shoulders, torso, back, legs, hands",5],["Loungewear, outing, café, lab, travel",5]]},
+ S2:{ar:"1/1",cols:2,cells:[["Body shots full, half, seated, close-up",1],["Turnaround front, side, back + height guide",1],["Expressions happy, sad, angry, blank",1],["Poses running, jumping",1]]},
+ S3:{ar:"2/3",cols:2,cells:[["1980s",1],["1990s",1],["2000s",1],["2010s",1]]},
+ S4:{ar:"3/4",cols:3,cells:[["Name area",1],["Living room by the window + full body",2],["",1],["",1],["Face inset",1]]},
+ S5:{ar:"1/1",cols:3,cells:[["B&W sly smile",1],["Color shadowed glare",1],["B&W shush",1],["Color pouting glare",1],["B&W surprise in a scarf",1],["Color open-mouthed glare",1],["B&W tears",1],["Color expressionless pressure",1],["B&W flustered, covering mouth",1]]},
+ S6:{ar:"1/1",cols:3,cells:[["Closed-eye smile",1],["Gag sweat smile",1],["Toothy grin",1],["Sleepy smile",1],["Gag pursed lips",1],["Tongue-out grin",1],["Lying down, blank",1],["Indifferent",1],["Blank dot eyes",1]]}
+};
+function todo(it){const L=LAYOUT[it.sheet];return `<div class="todo" style="grid-template-columns:repeat(${L.cols},1fr)">${L.cells.map(([t,s])=>`<div style="grid-column:span ${s}">${esc(t)}</div>`).join("")}<div class="wait">· Image pending ·</div></div>`;}
+window.todoHTML=i=>todo(G.d.items[i]);
+function render(){
+  const D=G.d, keys=Object.keys(D.characters);
+  document.getElementById("tabs").innerHTML=[["all","All"],...keys.map(k=>[k,T.ch[k]])].map(([k,n])=>`<button data-k="${k}" aria-pressed="${k===cur}">${esc(n)}</button>`).join("")+
+    `<span class="sep"></span>`+[["all","All sheets"],...D.sheets.map(s=>[s.id,s.id+" "+T.sheet[s.id].name])].map(([k,n])=>`<button data-s="${k}" aria-pressed="${k===sheet}">${esc(n)}</button>`).join("");
+  document.getElementById("rules").innerHTML=`<b>${D.sheets.length} sheet types</b><table><tr><th>ID</th><th>Sheet</th><th>Ratio</th><th>Contents</th></tr>${D.sheets.map(s=>`<tr><td>${esc(s.id)}</td><td>${esc(T.sheet[s.id].name)}</td><td>${esc(s.ratio)}</td><td>${esc(T.sheet[s.id].what)}</td></tr>`).join("")}</table><b>Keep these</b><ul>${keys.map(k=>`<li>${esc(T.ch[k])} — ${esc(T.keep[k])}</li>`).join("")}</ul><b>Rules</b><ol>${T.rules.map(r=>`<li>${esc(r)}</li>`).join("")}</ol><div style="color:var(--mute)">${esc(T.source)}</div>`;
+  const list=D.items.filter(it=>(cur==="all"||it.who===cur)&&(sheet==="all"||it.sheet===sheet));
+  document.getElementById("grid").innerHTML=list.map(it=>{
+    const cn=T.ch[it.who], sn=T.sheet[it.sheet].name, idx=D.items.indexOf(it), L=LAYOUT[it.sheet];
+    return `<article class="card"><div class="frame" style="aspect-ratio:${L.ar}"><img src="${it.file}" alt="${esc(cn)} ${esc(sn)} ${esc(T.render[it.id])}" loading="lazy" onerror="this.parentNode.innerHTML=window.todoHTML(${idx})"></div><div class="body"><div class="id">${esc(it.id)}</div><h3>${esc(cn)} · ${esc(sn)}</h3><div><span class="badge">${esc(T.render[it.id])}</span><span class="badge">${esc(it.ratio)}</span><span class="badge ${it.status==="approved"?"ok":""}">${esc(it.status)}</span>${it.note?`<span class="badge" style="border-color:#d9822b;color:#b0611a">${esc(U.regen)}</span>`:""}</div>${it.note?`<div style="font-size:12.5px;color:#b0611a">${esc(T.note[it.id])}</div>`:""}${it.original?`<div style="font-size:12px;color:var(--mute)"><a href="${it.original}">${esc(U.orig)}</a></div>`:""}${T.outfit[it.id]?`<div style="font-size:13px">${esc(U.outfit)}: ${esc(T.outfit[it.id])}</div>`:""}${T.expr[it.sheet]?`<div style="font-size:12.5px;color:var(--mute)">${esc(U.expr)}: ${esc(T.expr[it.sheet])}</div>`:""}<details><summary>Prompt · ${it.attach.length} attachments</summary><pre>Attachments: ${esc(it.attach.join(", "))}</pre><pre>${esc(it.prompt_en)}</pre><pre>Negative: ${esc(it.negative_en)}</pre></details><button class="copy" data-c="${idx}">Copy prompt</button></div></article>`;}).join("");
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("button"); if(!b) return;
+  if(b.dataset.k){cur=b.dataset.k;render();}
+  else if(b.dataset.s){sheet=b.dataset.s;render();}
+  else if(b.dataset.c){const it=G.d.items[+b.dataset.c];navigator.clipboard&&navigator.clipboard.writeText(it.prompt_en+"\n\nNegative: "+it.negative_en).then(()=>{b.textContent="Copied";setTimeout(()=>b.textContent="Copy prompt",1400);});}
+});
+fetch("specs/sheets/sheets.json").then(r=>r.json()).then(d=>{G.d=d;const q=new URLSearchParams(location.search);if(q.get("c")&&d.characters[q.get("c")])cur=q.get("c");if(q.get("s"))sheet=q.get("s");render();});
+</script>
+<!-- lab-kg:script -->
+<script src="kg/kgx.en.js"></script>
+<!-- /lab-kg:script -->
+</body></html>

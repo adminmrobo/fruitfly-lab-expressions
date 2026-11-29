@@ -287,6 +287,19 @@ def write_all():
     with open(os.path.join(OUT, "sheets.json"), "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
 
+    # sheets.html 화면 글자(번역 대상)를 페이지 안에 넣는다
+    T = dict(ch={k: CH[k]["ko"] for k in ALL}, keep={k: CH[k]["keep"] for k in ALL},
+             sheet={s["id"]: dict(name=s["ko"], what=s["what"]) for s in SHEETS},
+             render={i["id"]: i["render_ko"] for i in items}, note={i["id"]: i["note"] for i in items if i.get("note")},
+             outfit={i["id"]: i["outfit_ko"] for i in items if i.get("outfit_ko")}, expr=EXPR_MAP,
+             rules=data["rules_ko"], source=data["source"])
+    hp = os.path.join(ROOT, "sheets.html")
+    if os.path.exists(hp):
+        import re
+        h = open(hp, encoding="utf-8").read()
+        h = re.sub(r"/\*T:start\*/.*?/\*T:end\*/", lambda m: "/*T:start*/const T=" + json.dumps(T, ensure_ascii=False, indent=0) + ";/*T:end*/", h, flags=re.S)
+        open(hp, "w", encoding="utf-8").write(h)
+
     # PROMPTS.md
     L = ["# 캐릭터 설정 시트 · 생성 프롬프트 (Genspark)", "",
          f"작성 {DATE} · 정의: [`README.md`](README.md) · 설정값: [`sheets.json`](sheets.json)", "",

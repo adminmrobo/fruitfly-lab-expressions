@@ -1,5 +1,42 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="ko"><head><meta charset="utf-8"><!-- i18n:switcher --><style data-i18n-sw>.i18n-pick{display:inline-flex;align-items:center;gap:4px;margin:0 8px;font:inherit;font-size:13px;white-space:nowrap}.i18n-pick select{font:inherit;font-size:13px;padding:3px 6px;border-radius:8px;border:1px solid var(--rule,rgba(128,128,128,.5));background:var(--panel,Canvas);color:var(--text,CanvasText)}.i18n-pick.float{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));z-index:9998}#i18nBanner{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9999;font:14px/1.3 var(--font,system-ui,sans-serif)}#i18nBanner>button{border-radius:999px;padding:9px 14px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);color:var(--text,#eceaf3);box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer;font:inherit}#i18nBanner ul{position:absolute;right:0;bottom:calc(100% + 8px);margin:0;padding:6px;list-style:none;min-width:150px;border-radius:12px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);box-shadow:0 8px 24px rgba(0,0,0,.4)}#i18nBanner ul[hidden]{display:none}#i18nBanner a{display:block;padding:7px 10px;border-radius:8px;color:var(--text,#eceaf3);text-decoration:none}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--panel2,#25283a)}#i18nBanner a[aria-current]{color:var(--amber,#f1b646);font-weight:700}@media print{#i18nBanner,.i18n-pick{display:none!important}}</style><script data-i18n-skip>(function(){var C={"langs": [["ko", "한국어"], ["en", "English"], ["zh", "中文"], ["ja", "日本語"], ["uz", "Oʻzbekcha"], ["ru", "Русский"], ["vi", "Tiếng Việt"]], "urls": {"ko": "sheets.html", "en": "sheets.en.html", "zh": "sheets.zh.html", "ja": "sheets.ja.html", "uz": "sheets.uz.html", "ru": "sheets.ru.html", "vi": "sheets.vi.html"}, "cur": "ko", "auto": true, "key": "fruitfly_lab_expressions_lang", "hosts": [["#langSw", "append"], ["nav.top .brand", "after"], ["nav .in", "append"], ["nav", "append"]], "banner": true, "select": true},cur=C.cur,ok={},de=document.documentElement;C.langs.forEach(function(l){ok[l[0]]=1});
+function U(l){return C.urls[l]}
+function save(l){try{localStorage.setItem(C.key,l)}catch(e){}}
+function saved(){try{return localStorage.getItem(C.key)}catch(e){return null}}
+function go(l){location.replace(U(l)+'?lang='+l+location.hash)}
+var shown=function(){de.style.visibility=''};
+function tryGo(l){if(location.protocol==='file:'){go(l);return}
+ de.style.visibility='hidden';var t=setTimeout(shown,2500);
+ try{fetch(U(l),{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)go(l);else{clearTimeout(t);shown()}},function(){clearTimeout(t);shown()})}catch(e){clearTimeout(t);shown()}}
+var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+if(q&&ok[q]){save(q);if(q!==cur){tryGo(q);}}
+else if(cur==='ko'&&C.auto){var s=saved(),to=null;
+ if(s&&ok[s]){if(s!=='ko')to=s;}
+ else if(location.protocol!=='file:'){var same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
+  if(!same){var nav=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()});
+   for(var i=0;i<nav.length;i++){if(nav[i]==='ko')break;if(ok[nav[i]]){to=nav[i];break;}}}}
+ if(to)tryGo(to);}
+function pick(l){save(l);location.href=U(l)+'?lang='+l+location.hash;}
+function name(l){for(var i=0;i<C.langs.length;i++)if(C.langs[i][0]===l)return C.langs[i][1];return l}
+function mount(){if(document.getElementById('i18nSel'))return;
+ if(C.select){var w=document.createElement('span');w.className='i18n-pick';w.innerHTML='<span aria-hidden="true">🌐</span>';
+  var s=document.createElement('select');s.id='i18nSel';s.setAttribute('aria-label','Language');
+  C.langs.forEach(function(l){var o=document.createElement('option');o.value=l[0];o.textContent=l[1];if(l[0]===cur)o.selected=true;s.appendChild(o);});
+  s.addEventListener('change',function(){pick(s.value)});w.appendChild(s);var put=false;
+  for(var i=0;i<C.hosts.length&&!put;i++){var h=document.querySelector(C.hosts[i][0]);if(!h)continue;var m=C.hosts[i][1];
+   if(m==='after')h.insertAdjacentElement('afterend',w);else if(m==='before')h.insertAdjacentElement('beforebegin',w);else h.appendChild(w);put=true;}
+  if(!put){w.classList.add('float');document.body.appendChild(w);}}
+ if(C.banner&&!document.getElementById('i18nBanner')){var b=document.createElement('div');b.id='i18nBanner';
+  var bt=document.createElement('button');bt.type='button';bt.setAttribute('aria-haspopup','true');bt.setAttribute('aria-expanded','false');bt.textContent='🌐 '+name(cur);
+  var ul=document.createElement('ul');ul.hidden=true;ul.setAttribute('role','menu');
+  C.langs.forEach(function(l){var li=document.createElement('li'),a=document.createElement('a');a.href=U(l[0])+'?lang='+l[0];a.textContent=l[1];a.lang=l[0];a.setAttribute('role','menuitem');
+   if(l[0]===cur)a.setAttribute('aria-current','true');a.addEventListener('click',function(e){e.preventDefault();pick(l[0])});li.appendChild(a);ul.appendChild(li);});
+  function close(){ul.hidden=true;bt.setAttribute('aria-expanded','false')}
+  bt.addEventListener('click',function(e){e.stopPropagation();ul.hidden=!ul.hidden;bt.setAttribute('aria-expanded',String(!ul.hidden))});
+  document.addEventListener('click',function(e){if(!b.contains(e.target))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();bt.focus&&!ul.hidden&&bt.focus()}});
+  b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher --><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>초파리 연구실 · 캐릭터 설정 시트</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -12,7 +49,7 @@ a{color:inherit}header,main,footer{max-width:1360px;margin:0 auto;padding:0 32px
 nav{position:sticky;top:0;z-index:4;background:color-mix(in oklab,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:10px 32px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 nav button{border:1px solid var(--line);background:var(--panel);font:inherit;padding:6px 14px;border-radius:999px;cursor:pointer}nav button[aria-pressed=true]{background:var(--fg);color:#fff;border-color:var(--fg)}
 .sep{width:1px;height:22px;background:var(--line);margin:0 4px}
-.rules{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:16px 0 0;font-size:14px}.rules ol,.rules ul{margin:6px 0 8px;padding-left:20px}
+.rules{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:16px 0 0;font-size:14px}.rules ol,.rules ul{margin:6px 0 8px;padding-left:20px}
 .rules table{border-collapse:collapse;font-size:13px;margin:6px 0 8px;width:100%}.rules td,.rules th{border:1px solid var(--line);padding:4px 8px;text-align:left;vertical-align:top}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px;padding:20px 0 40px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
@@ -27,7 +64,17 @@ details{font-size:13px}details pre{white-space:pre-wrap;word-break:break-word;ba
 .copy{border:1px solid var(--line);background:#fff;border-radius:6px;font:inherit;font-size:12px;padding:3px 9px;cursor:pointer;align-self:flex-start}
 footer{color:var(--mute);font-size:13px;padding-bottom:40px}
 @media (max-width:760px){header,main,footer,nav{padding-left:16px;padding-right:16px}h1{font-size:26px}.grid{grid-template-columns:1fr}}
-</style></head><body>
+</style><!-- lab-kg:head -->
+<meta name="citation_title" content="초파리 연구실 · 캐릭터 설정 시트">
+<meta name="dc.title" content="초파리 연구실 · 캐릭터 설정 시트">
+<meta name="dc.date" content="2026-11-30">
+<meta name="dc.language" content="ko">
+<meta name="dc.type" content="InteractiveResource">
+<meta name="citation_author" content="안상선">
+<meta name="dcterms.isPartOf" content="초파리 연구실 · 캐릭터 표정 라이브러리">
+<!-- /lab-kg:head -->
+<link rel="alternate" hreflang="ko" href="sheets.html"><link rel="alternate" hreflang="en" href="sheets.en.html"><link rel="alternate" hreflang="zh-CN" href="sheets.zh.html"><link rel="alternate" hreflang="ja" href="sheets.ja.html"><link rel="alternate" hreflang="uz" href="sheets.uz.html"><link rel="alternate" hreflang="ru" href="sheets.ru.html"><link rel="alternate" hreflang="vi" href="sheets.vi.html"><link rel="alternate" hreflang="x-default" href="sheets.html">
+</head><body>
 <header><div class="eyebrow">Fruit Fly Lab · Character Sheet Vector v1.3</div>
 <h1>캐릭터 설정 시트</h1>
 <p class="lede">한 식구를 여러 각도·표정·부위·화풍·옷으로 한 장에 모은 기준 그림입니다. <b>S1 기본 설정 시트</b>(벡터·3D·실사 코스프레 세 화풍), <b>S2 레퍼런스·턴어라운드</b>, <b>S3 연대별 화풍 4분할</b>, <b>S4 외출복 프로필 카드</b>, <b>S5 흑백 만화·컬러 애니 표정 9분할</b>, <b>S6 컬러 애니 고운 얼굴·개그 얼굴 9분할</b> 여섯 가지로 모두 36장입니다. 그림 안에는 글자를 넣지 않고, 구획 이름은 이 페이지에서 얹습니다.</p>
@@ -35,8 +82,132 @@ footer{color:var(--mute);font-size:13px;padding-bottom:40px}
 </header>
 <nav id="tabs" aria-label="캐릭터·시트 고르기"></nav>
 <main><div class="rules" id="rules"></div><div class="grid" id="grid"></div></main>
+<!-- lab-kg:body -->
+<section class="kgx kgx-sec" id="kg"><div class="kgx-wrap">
+<h2>지식 색인 — 이 페이지에서 찾아보기</h2>
+<p class="kgx-sub">이 페이지에 나온 개념, 방법, 생물 대응, 주장, 열린 질문을 한곳에 모았다. 검색하고, 항목을 눌러 이웃 관계를 보고, "설명 보러 가기"로 본문에 돌아간다.</p>
+<div id="kg-mount"></div>
+</div></section>
+<section class="kgx kgx-sec" id="export"><div class="kgx-wrap">
+<h2>온톨로지·서지 꾸러미 — 이 페이지의 지식을 가져가기</h2>
+<p class="kgx-sub">지식 색인을 출처와 함께 파일로 내려받는다. Zotero(BibTeX·RIS), Protégé(Turtle), Neo4j·Gephi(CSV), 여러 페이지 합치기(kg.json)에 쓴다.</p>
+<div id="export-mount"></div>
+</div></section>
+<script type="application/json" id="kg-raw">{"version":"1.0","page":"sheets","nodes":[{"id":"lab:concept/character-sheet-vector","type":"Concept","label":{"ko":"캐릭터 설정 시트 벡터","en":"character-sheet-vector"},"page":"sheets","anchor":"#rules","level":2,"status":"known","confidence":"low","coverage":"explained","domain":["ml"],"match":[],"auto":"llmkg-2026-11-30","definition":{"ko":"한 식구를 여러 각도·표정·부위·화풍·옷으로 한 장에 모은 기준 그림의 묶음이며, 다른 해설에서 캐릭터를 같은 모습으로 다시 그릴 때 첨부한다."}},{"id":"lab:concept/reference-sheet","type":"Concept","label":{"ko":"기본 설정 시트","en":"reference-sheet"},"page":"sheets","anchor":"#grid","level":2,"status":"known","confidence":"low","coverage":"explained","domain":["ml"],"match":[],"auto":"llmkg-2026-11-30","definition":{"ko":"전신 5각도·얼굴 5각도·표정·머리·이목구비·피부·신체 부위·일상 장면을 한 장에 배치한 시트로, 벡터·3D·실사 코스프레 세 화풍으로 만든다."}},{"id":"lab:concept/turnaround","type":"Concept","label":{"ko":"턴어라운드","en":"turnaround"},"page":"sheets","anchor":"#grid","level":2,"status":"known","confidence":"low","coverage":"explained","domain":["ml"],"match":[],"auto":"llmkg-2026-11-30","definition":{"ko":"같은 캐릭터를 앞·옆·뒤에서 같은 크기로 그리고 키 가이드 점선을 맞춰 비율을 확인하는 배치다."}},{"id":"lab:concept/era-style-comparison","type":"Concept","label":{"ko":"연대별 화풍 비교","en":"era-style-comparison"},"page":"sheets","anchor":"#grid","level":2,"status":"known","confidence":"low","coverage":"explained","domain":["ml"],"match":[],"auto":"llmkg-2026-11-30","definition":{"ko":"같은 바스트업을 1980년대·1990년대·2000년대·2010년대 애니 작화로 그려 선·눈·그림자·색이 어떻게 달라지는지 비교한다."}},{"id":"lab:concept/profile-card","type":"Concept","label":{"ko":"외출복 프로필 카드","en":"profile-card"},"page":"sheets","anchor":"#grid","level":2,"status":"known","confidence":"low","coverage":"explained","domain":["ml"],"match":[],"auto":"llmkg-2026-11-30","definition":{"ko":"창가 거실 장면, 외출복 전신, 얼굴 인셋, 빈 이름 자리를 한 장에 배치한 카드다."}},{"id":"lab:concept/manga-anime-mix-grid","type":"Concept","label":{"ko":"흑백 만화·컬러 애니 표정 9분할","en":"manga-anime-mix-grid"},"page":"sheets","anchor":"#grid","level":2,"status":"known","confidence":"low","coverage":"explained","domain":["ml"],"match":[],"auto":"llmkg-2026-11-30","definition":{"ko":"3×3 얼굴 클로즈업에서 흑백 만화 펜화와 컬러 애니 컷을 번갈아 배치해 같은 캐릭터가 두 매체에서 어떻게 보이는지 비교한다."}},{"id":"lab:concept/gag-face-grid","type":"Concept","label":{"ko":"고운 얼굴·개그 얼굴 9분할","en":"gag-face-grid"},"page":"sheets","anchor":"#grid","level":2,"status":"known","confidence":"low","coverage":"explained","domain":["ml"],"match":[],"auto":"llmkg-2026-11-30","definition":{"ko":"한 가지 컬러 애니 작화 안에서 고운 표정과 무너진 개그 표정을 오가는 3×3 장면 모음이다."}},{"id":"lab:concept/identity-preservation","type":"Concept","label":{"ko":"외형 고정값","en":"identity-preservation"},"page":"sheets","anchor":"#rules","level":2,"status":"known","confidence":"low","coverage":"explained","domain":["ml"],"match":[],"auto":"llmkg-2026-11-30","definition":{"ko":"구획과 화풍이 바뀌어도 식구마다 정한 머리·눈·장식은 그대로 둔다."}},{"id":"lab:concept/no-text-in-image","type":"Concept","label":{"ko":"그림 안 글자 없음","en":"no-text-in-image"},"page":"sheets","anchor":"#rules","level":2,"status":"known","confidence":"low","coverage":"explained","domain":["ml"],"match":[],"auto":"llmkg-2026-11-30","definition":{"ko":"구획 제목과 이름은 그림에 넣지 않고 페이지에서 HTML 글자로 얹는다."}},{"id":"lab:concept/prompt","type":"Concept","label":{"ko":"프롬프트","en":"prompt"},"page":"sheets","anchor":"#grid","level":2,"status":"known","confidence":"low","coverage":"explained","domain":["ml"],"match":[],"auto":"llmkg-2026-11-30","definition":{"ko":"그림 생성 도구에 넣는 영어 지시문으로, 카드마다 첨부 그림·본문·네거티브를 함께 둔다."}},{"id":"lab:method/regeneration-check","type":"Method","label":{"ko":"재생성 점검","en":"regeneration-check"},"page":"sheets","anchor":"#grid","level":2,"status":"known","confidence":"low","coverage":"explained","domain":["ml"],"match":[],"auto":"llmkg-2026-11-30","definition":{"ko":"받은 그림을 글자·외형·비율·화풍 차이로 점검하고, 어긋난 그림에 재생성 권장 표시를 단다."}}],"edges":[{"s":"lab:concept/reference-sheet","p":"lab:partOf","o":"lab:concept/character-sheet-vector","anchor":"#grid","confidence":"low"},{"s":"lab:concept/turnaround","p":"lab:partOf","o":"lab:concept/character-sheet-vector","anchor":"#grid","confidence":"low"},{"s":"lab:concept/era-style-comparison","p":"lab:partOf","o":"lab:concept/character-sheet-vector","anchor":"#grid","confidence":"low"},{"s":"lab:concept/profile-card","p":"lab:partOf","o":"lab:concept/character-sheet-vector","anchor":"#grid","confidence":"low"},{"s":"lab:concept/manga-anime-mix-grid","p":"lab:partOf","o":"lab:concept/character-sheet-vector","anchor":"#grid","confidence":"low"},{"s":"lab:concept/gag-face-grid","p":"lab:partOf","o":"lab:concept/character-sheet-vector","anchor":"#grid","confidence":"low"},{"s":"lab:concept/reference-sheet","p":"lab:assumes","o":"lab:concept/identity-preservation","anchor":"#rules","confidence":"low"},{"s":"lab:concept/character-sheet-vector","p":"lab:assumes","o":"lab:concept/no-text-in-image","anchor":"#rules","confidence":"low"},{"s":"lab:concept/prompt","p":"lab:relatedTo","o":"lab:concept/character-sheet-vector","anchor":"#rules","confidence":"low"},{"s":"lab:method/regeneration-check","p":"lab:relatedTo","o":"lab:concept/identity-preservation","anchor":"#rules","confidence":"low"},{"s":"lab:concept/character-sheet-vector","p":"lab:broader","o":"lab:concept/feature-vector","anchor":"#rules","confidence":"low"},{"s":"lab:concept/turnaround","p":"lab:relatedTo","o":"lab:concept/front-back-image-pair","anchor":"#grid","confidence":"low"}]}</script>
+<script type="application/ld+json" id="kg-ld">{"@context":{"@vocab":"urn:lab:","lab":"urn:lab:","skos":"http://www.w3.org/2004/02/skos/core#","schema":"https://schema.org/","dct":"http://purl.org/dc/terms/","prov":"http://www.w3.org/ns/prov#","rdfs":"http://www.w3.org/2000/01/rdf-schema#"},"@graph":[{"@id":"urn:lab:page/01","@type":["schema:LearningResource","schema:WebPage"],"schema:name":"초파리 연구실 · 캐릭터 설정 시트","schema:dateCreated":"2026-11-30","schema:version":"1.3","dct:isPartOf":"초파리 연구실 · 캐릭터 표정 라이브러리","schema:about":[{"@id":"lab:concept/character-sheet-vector"},{"@id":"lab:concept/reference-sheet"},{"@id":"lab:concept/turnaround"},{"@id":"lab:concept/era-style-comparison"},{"@id":"lab:concept/profile-card"},{"@id":"lab:concept/manga-anime-mix-grid"},{"@id":"lab:concept/gag-face-grid"}],"schema:educationalLevel":"입문~중급","dct:source":[]},{"@id":"lab:concept/character-sheet-vector","@type":["lab:Concept","skos:Concept"],"skos:prefLabel":[{"@value":"캐릭터 설정 시트 벡터","@language":"ko"},{"@value":"character-sheet-vector","@language":"en"}],"skos:definition":[{"@value":"한 식구를 여러 각도·표정·부위·화풍·옷으로 한 장에 모은 기준 그림의 묶음이며, 다른 해설에서 캐릭터를 같은 모습으로 다시 그릴 때 첨부한다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"sheets","lab:anchor":"#rules","lab:assumes":[{"@id":"lab:concept/no-text-in-image"}],"lab:broader":[{"@id":"lab:concept/feature-vector"}],"skos:broader":[{"@id":"lab:concept/feature-vector"}]},{"@id":"lab:concept/reference-sheet","@type":["lab:Concept","skos:Concept"],"skos:prefLabel":[{"@value":"기본 설정 시트","@language":"ko"},{"@value":"reference-sheet","@language":"en"}],"skos:definition":[{"@value":"전신 5각도·얼굴 5각도·표정·머리·이목구비·피부·신체 부위·일상 장면을 한 장에 배치한 시트로, 벡터·3D·실사 코스프레 세 화풍으로 만든다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"sheets","lab:anchor":"#grid","lab:partOf":[{"@id":"lab:concept/character-sheet-vector"}],"lab:assumes":[{"@id":"lab:concept/identity-preservation"}]},{"@id":"lab:concept/turnaround","@type":["lab:Concept","skos:Concept"],"skos:prefLabel":[{"@value":"턴어라운드","@language":"ko"},{"@value":"turnaround","@language":"en"}],"skos:definition":[{"@value":"같은 캐릭터를 앞·옆·뒤에서 같은 크기로 그리고 키 가이드 점선을 맞춰 비율을 확인하는 배치다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"sheets","lab:anchor":"#grid","lab:partOf":[{"@id":"lab:concept/character-sheet-vector"}],"lab:relatedTo":[{"@id":"lab:concept/front-back-image-pair"}],"skos:related":[{"@id":"lab:concept/front-back-image-pair"}]},{"@id":"lab:concept/era-style-comparison","@type":["lab:Concept","skos:Concept"],"skos:prefLabel":[{"@value":"연대별 화풍 비교","@language":"ko"},{"@value":"era-style-comparison","@language":"en"}],"skos:definition":[{"@value":"같은 바스트업을 1980년대·1990년대·2000년대·2010년대 애니 작화로 그려 선·눈·그림자·색이 어떻게 달라지는지 비교한다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"sheets","lab:anchor":"#grid","lab:partOf":[{"@id":"lab:concept/character-sheet-vector"}]},{"@id":"lab:concept/profile-card","@type":["lab:Concept","skos:Concept"],"skos:prefLabel":[{"@value":"외출복 프로필 카드","@language":"ko"},{"@value":"profile-card","@language":"en"}],"skos:definition":[{"@value":"창가 거실 장면, 외출복 전신, 얼굴 인셋, 빈 이름 자리를 한 장에 배치한 카드다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"sheets","lab:anchor":"#grid","lab:partOf":[{"@id":"lab:concept/character-sheet-vector"}]},{"@id":"lab:concept/manga-anime-mix-grid","@type":["lab:Concept","skos:Concept"],"skos:prefLabel":[{"@value":"흑백 만화·컬러 애니 표정 9분할","@language":"ko"},{"@value":"manga-anime-mix-grid","@language":"en"}],"skos:definition":[{"@value":"3×3 얼굴 클로즈업에서 흑백 만화 펜화와 컬러 애니 컷을 번갈아 배치해 같은 캐릭터가 두 매체에서 어떻게 보이는지 비교한다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"sheets","lab:anchor":"#grid","lab:partOf":[{"@id":"lab:concept/character-sheet-vector"}]},{"@id":"lab:concept/gag-face-grid","@type":["lab:Concept","skos:Concept"],"skos:prefLabel":[{"@value":"고운 얼굴·개그 얼굴 9분할","@language":"ko"},{"@value":"gag-face-grid","@language":"en"}],"skos:definition":[{"@value":"한 가지 컬러 애니 작화 안에서 고운 표정과 무너진 개그 표정을 오가는 3×3 장면 모음이다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"sheets","lab:anchor":"#grid","lab:partOf":[{"@id":"lab:concept/character-sheet-vector"}]},{"@id":"lab:concept/identity-preservation","@type":["lab:Concept","skos:Concept"],"skos:prefLabel":[{"@value":"외형 고정값","@language":"ko"},{"@value":"identity-preservation","@language":"en"}],"skos:definition":[{"@value":"구획과 화풍이 바뀌어도 식구마다 정한 머리·눈·장식은 그대로 둔다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"sheets","lab:anchor":"#rules"},{"@id":"lab:concept/no-text-in-image","@type":["lab:Concept","skos:Concept"],"skos:prefLabel":[{"@value":"그림 안 글자 없음","@language":"ko"},{"@value":"no-text-in-image","@language":"en"}],"skos:definition":[{"@value":"구획 제목과 이름은 그림에 넣지 않고 페이지에서 HTML 글자로 얹는다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"sheets","lab:anchor":"#rules"},{"@id":"lab:concept/prompt","@type":["lab:Concept","skos:Concept"],"skos:prefLabel":[{"@value":"프롬프트","@language":"ko"},{"@value":"prompt","@language":"en"}],"skos:definition":[{"@value":"그림 생성 도구에 넣는 영어 지시문으로, 카드마다 첨부 그림·본문·네거티브를 함께 둔다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"sheets","lab:anchor":"#grid","lab:relatedTo":[{"@id":"lab:concept/character-sheet-vector"}],"skos:related":[{"@id":"lab:concept/character-sheet-vector"}]},{"@id":"lab:method/regeneration-check","@type":["lab:Method","skos:Concept"],"skos:prefLabel":[{"@value":"재생성 점검","@language":"ko"},{"@value":"regeneration-check","@language":"en"}],"skos:definition":[{"@value":"받은 그림을 글자·외형·비율·화풍 차이로 점검하고, 어긋난 그림에 재생성 권장 표시를 단다.","@language":"ko"}],"lab:level":2,"lab:status":"known","lab:confidence":"low","lab:coverage":"explained","lab:page":"sheets","lab:anchor":"#grid","lab:relatedTo":[{"@id":"lab:concept/identity-preservation"}],"skos:related":[{"@id":"lab:concept/identity-preservation"}]}]}</script>
+<script type="application/json" id="refs-csl">[]</script>
+<script type="application/json" id="page-meta">{"title":"초파리 연구실 · 캐릭터 설정 시트","number":"01","series":"초파리 연구실 · 캐릭터 표정 라이브러리","date":"2026-11-30","version":"1.3","creator":[{"name":"안상선","role":"author"}],"contributor":[{"name":"AI 보조 제작","role":"assistant"}],"about":["lab:concept/character-sheet-vector","lab:concept/reference-sheet","lab:concept/turnaround","lab:concept/era-style-comparison","lab:concept/profile-card","lab:concept/manga-anime-mix-grid","lab:concept/gag-face-grid"],"basedOn":[],"educationalLevel":"입문~중급","license":"","url":"https://adminmrobo.github.io/fruitfly-lab-expressions/sheets.html","registry":"KG_00_registry 0.3","seeAlso":"","suggestedCitation":"안상선 (2026). 초파리 연구실 · 캐릭터 표정 라이브러리."}</script>
+<!-- /lab-kg:body -->
 <footer>그림은 페이지용 WebP이고, 원본 PNG는 카드마다 링크해 두었습니다. 그림이 없으면 구획 배치도가 대신 보입니다. 캐릭터 DB(엑셀)는 <code>db/</code> 폴더에 판마다 쌓입니다(이 벡터는 v1.18 <code>sheet_vector</code> 탭).</footer>
 <script>
+/*T:start*/const T={
+"ch": {
+"haru": "하루",
+"sia": "시아",
+"moa": "모아",
+"doctor": "박사",
+"jupanbot": "주판봇",
+"fruitfly": "초파리"
+},
+"keep": {
+"haru": "분홍+남색 줄 투톤 긴 머리, 정수리 번 2개, 앞머리 가운데 남색 줄, 바보털, 파란 눈",
+"sia": "허리까지 오는 흑발 생머리, 회색 눈, 은 귀걸이, 머리 장식 없음",
+"moa": "애쉬 베이지 긴 웨이브 머리, 흰 프릴 머리띠 + 왼쪽 귀 위 흰 리본, 호박색 눈",
+"doctor": "숯색 뾰족 머리 + 앞머리 흰 줄 + 작은 꽁지머리, 굵은 눈썹, 청록 사각 안경",
+"jupanbot": "베이지 CRT 상자 몸체, 초록 화면 얼굴(민트 픽셀 눈·입), 주판알 안테나, 무한궤도",
+"fruitfly": "검은 몸, 빨간 겹눈, 남색 레트로 헬멧 + 색 케이블, 작은 흰 가운"
+},
+"sheet": {
+"S1": {
+"name": "기본 설정 시트",
+"what": "기본 프로필(빈 카드) · 전신 5각도 · 얼굴 5각도 · 표정 5종 · 머리 3방향 · 이목구비 5 · 피부 2 · 신체 부위 5 · 일상 장면 5"
+},
+"S2": {
+"name": "캐릭터 레퍼런스·턴어라운드",
+"what": "바디샷 4(전신·반신·앉은 3/4·클로즈업) · 턴어라운드 3(앞·옆·뒤, 키 가이드 점선) · 팔레트 점 · 표정 4 · 포즈 2(달리기·점프)"
+},
+"S3": {
+"name": "연대별 화풍 4분할",
+"what": "같은 바스트업을 80년대·90년대·2000년대·2010년대 작화로 2×2 비교"
+},
+"S4": {
+"name": "외출복 프로필 카드",
+"what": "창가 거실 장면 띠 + 전신(외출복) + 오른쪽 아래 얼굴 인셋 + 왼쪽 세로 이름 자리(비움)"
+},
+"S5": {
+"name": "흑백 만화·컬러 애니 표정 9분할",
+"what": "3×3 얼굴 클로즈업 — 흑백 만화 펜화 5장과 컬러 애니 4장을 바둑판처럼 번갈아 배치, 눈가 그림자 노려보기·쉿·놀람·눈물·당황 등"
+},
+"S6": {
+"name": "컬러 애니 고운 얼굴·개그 얼굴 9분할",
+"what": "3×3 컬러 애니 장면 캡처풍 — 같은 작화 안에서 고운 표정과 무너진 개그 표정을 오가며, 옥상·숲·계단 같은 실제 배경"
+}
+},
+"render": {
+"haru_SH1_ref_vector": "벡터판",
+"haru_SH1_ref_3d": "3D판",
+"haru_SH1_ref_photo": "실사 코스프레판",
+"sia_SH1_ref_vector": "벡터판",
+"sia_SH1_ref_3d": "3D판",
+"sia_SH1_ref_photo": "실사 코스프레판",
+"moa_SH1_ref_vector": "벡터판",
+"moa_SH1_ref_3d": "3D판",
+"moa_SH1_ref_photo": "실사 코스프레판",
+"doctor_SH1_ref_vector": "벡터판",
+"doctor_SH1_ref_3d": "3D판",
+"doctor_SH1_ref_photo": "실사 코스프레판",
+"haru_SH2_turnaround": "펜 선화 + 평면 채색",
+"sia_SH2_turnaround": "펜 선화 + 평면 채색",
+"moa_SH2_turnaround": "펜 선화 + 평면 채색",
+"doctor_SH2_turnaround": "펜 선화 + 평면 채색 (꼬마 체형 유지)",
+"jupanbot_SH2_turnaround": "펜 선화 + 평면 채색",
+"fruitfly_SH2_turnaround": "펜 선화 + 평면 채색",
+"haru_SH3_eras": "80·90·2000·2010년대 애니",
+"sia_SH3_eras": "80·90·2000·2010년대 애니",
+"moa_SH3_eras": "80·90·2000·2010년대 애니",
+"doctor_SH3_eras": "80·90·2000·2010년대 애니",
+"jupanbot_SH3_eras": "80·90·2000·2010년대 애니",
+"fruitfly_SH3_eras": "80·90·2000·2010년대 애니",
+"haru_SH4_card": "현대 애니풍",
+"sia_SH4_card": "현대 애니풍",
+"moa_SH4_card": "현대 애니풍",
+"doctor_SH4_card": "현대 애니풍",
+"haru_SH5_mix9": "흑백 만화 5 + 컬러 애니 4",
+"sia_SH5_mix9": "흑백 만화 5 + 컬러 애니 4",
+"moa_SH5_mix9": "흑백 만화 5 + 컬러 애니 4",
+"doctor_SH5_mix9": "흑백 만화 5 + 컬러 애니 4",
+"haru_SH6_gag9": "컬러 애니 고운·개그",
+"sia_SH6_gag9": "컬러 애니 고운·개그",
+"moa_SH6_gag9": "컬러 애니 고운·개그",
+"doctor_SH6_gag9": "컬러 애니 고운·개그"
+},
+"note": {
+"doctor_SH1_ref_3d": "3D판 체형이 성인 비율이 아니라 꼬마에 가까움 — 성인 비율로 재생성 권장",
+"jupanbot_SH3_eras": "네 연대가 거의 같은 화풍 — 연대별 차이가 약함, 재생성 선택",
+"fruitfly_SH3_eras": "네 연대가 거의 같은 화풍 — 연대별 차이가 약함, 재생성 선택"
+},
+"outfit": {
+"haru_SH4_card": "라벤더 A라인 티 드레스 + 남색 테두리 칼라 + 흰 벨트 + 남색 메리제인 구두, 분홍 스위트피 꽃병",
+"sia_SH4_card": "숯색 울 코트 드레스 + 목의 회색 리본 + 검은 장갑 + 은 귀걸이, 흰 백합 꽃병",
+"moa_SH4_card": "크림 블라우스 + 빨강·남색 체크 리본 + 카멜 카디건 + 체크 플레어 미디 치마, 노란 튤립 꽃병",
+"doctor_SH4_card": "숯색 1950년대풍 스리피스 정장 + 검은 넥타이 + 회색 중절모를 손에, 파란 수국 꽃병"
+},
+"expr": {
+"S1": "중립 E13 · 옅은 미소 E01 · 진지 E09 · 놀람 E04 · 곤란 E14",
+"S2": "기쁨 E01 · 슬픔 E02 · 화남 E03 · 멍 E23",
+"S6": "고운: 눈 감은 미소 E01 · 이 드러낸 웃음 E16 · 졸린 눈 E17 · 혀 내민 웃음 E25 / 개그: 작은 동공 땀 미소 E20 · 오므린 입 클로즈업 E14 · 멍한 점 눈 E23 · 반쯤 감은 시큰둥 E18 · 멍한 큰 눈 E15",
+"S5": "흑백: 능청 미소 E16 · 쉿 E25 · 깜짝 E04 · 눈물 E21 · 입 가린 당황 E15 / 컬러: 그림자 노려보기 E03 · 삐죽 노려보기 E18 · 입 벌린 노려보기 E22 · 무표정 압박 E23"
+},
+"rules": [
+"모든 식구는 20대 성인으로 그린다. 박사는 S1·S3·S4에서 성인 남성 비율, S2에서는 표정 라이브러리와 같은 꼬마 체형을 유지한다.",
+"그림 안에는 글자·숫자·이름을 넣지 않는다. 구획 제목과 이름은 이 저장소 페이지에서 HTML 글자로 얹는다.",
+"교복 느낌·노출·과장된 체형은 쓰지 않는다. 참고 양식의 학교 교복(80~2010년대 비교)은 각 식구의 정본 의상으로 바꾼다.",
+"실사 코스프레판은 캐릭터를 코스프레한 가상의 성인 모델이다. 실존 인물과 닮으면 다시 만든다.",
+"식구마다 고정값('지킬 것')은 모든 구획에서 그대로 둔다."
+],
+"source": "참고 양식 그림 8장(2026-11-29)에서 시트의 배치·구획만 빌림: 기본 프로필+전신 5각도+얼굴 각도+표정+머리·이목구비·피부·신체 부위+일상 장면 5종 양식(실사·3D 두 장), 바디샷·턴어라운드·표정·포즈 양식 한 장, 80·90·2000·2010년대 작화 비교 4분할 한 장, 창가 거실+전신+얼굴 인셋+세로 이름의 프로필 카드 4장, 흑백 만화 컷과 컬러 애니 컷을 섞은 얼굴 표정 9분할 한 장(v1.1 추가), 같은 컬러 애니 작화에서 고운 얼굴과 개그 얼굴을 오가는 표정 9분할 한 장(v1.2 추가). 그림 속 인물·캐릭터의 얼굴·머리·의상·이름은 쓰지 않고, 참고 그림은 생성 도구에 첨부하지 않으며 저장소에도 넣지 않음."
+};/*T:end*/
+const U={regen:"재생성 권장",orig:"원본 PNG",outfit:"외출복",expr:"표정 구획"};
 const G={};let cur="all",sheet="all";
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const LAYOUT={
@@ -51,23 +222,13 @@ function todo(it){const L=LAYOUT[it.sheet];return `<div class="todo" style="grid
 window.todoHTML=i=>todo(G.d.items[i]);
 function render(){
   const D=G.d, keys=Object.keys(D.characters);
-  document.getElementById("tabs").innerHTML=[["all","전체"],...keys.map(k=>[k,D.characters[k].ko])].map(([k,n])=>`<button data-k="${k}" aria-pressed="${k===cur}">${esc(n)}</button>`).join("")+
-    `<span class="sep"></span>`+[["all","시트 전체"],...D.sheets.map(s=>[s.id,s.id+" "+s.ko])].map(([k,n])=>`<button data-s="${k}" aria-pressed="${k===sheet}">${esc(n)}</button>`).join("");
-  document.getElementById("rules").innerHTML=`<b>시트 4종</b><table><tr><th>ID</th><th>시트</th><th>비율</th><th>구성</th></tr>${D.sheets.map(s=>`<tr><td>${esc(s.id)}</td><td>${esc(s.ko)}</td><td>${esc(s.ratio)}</td><td>${esc(s.what)}</td></tr>`).join("")}</table>
-  <b>지킬 것</b><ul>${keys.map(k=>`<li>${esc(D.characters[k].ko)} — ${esc(D.characters[k].keep)}</li>`).join("")}</ul>
-  <b>규칙</b><ol>${D.rules_ko.map(r=>`<li>${esc(r)}</li>`).join("")}</ol><div style="color:var(--mute)">${esc(D.source)}</div>`;
+  document.getElementById("tabs").innerHTML=[["all","전체"],...keys.map(k=>[k,T.ch[k]])].map(([k,n])=>`<button data-k="${k}" aria-pressed="${k===cur}">${esc(n)}</button>`).join("")+
+    `<span class="sep"></span>`+[["all","시트 전체"],...D.sheets.map(s=>[s.id,s.id+" "+T.sheet[s.id].name])].map(([k,n])=>`<button data-s="${k}" aria-pressed="${k===sheet}">${esc(n)}</button>`).join("");
+  document.getElementById("rules").innerHTML=`<b>시트 ${D.sheets.length}종</b><table><tr><th>ID</th><th>시트</th><th>비율</th><th>구성</th></tr>${D.sheets.map(s=>`<tr><td>${esc(s.id)}</td><td>${esc(T.sheet[s.id].name)}</td><td>${esc(s.ratio)}</td><td>${esc(T.sheet[s.id].what)}</td></tr>`).join("")}</table><b>지킬 것</b><ul>${keys.map(k=>`<li>${esc(T.ch[k])} — ${esc(T.keep[k])}</li>`).join("")}</ul><b>규칙</b><ol>${T.rules.map(r=>`<li>${esc(r)}</li>`).join("")}</ol><div style="color:var(--mute)">${esc(T.source)}</div>`;
   const list=D.items.filter(it=>(cur==="all"||it.who===cur)&&(sheet==="all"||it.sheet===sheet));
   document.getElementById("grid").innerHTML=list.map(it=>{
-    const c=D.characters[it.who], sh=D.sheets.find(s=>s.id===it.sheet), idx=D.items.indexOf(it), L=LAYOUT[it.sheet];
-    return `<article class="card"><div class="frame" style="aspect-ratio:${L.ar}"><img src="${it.file}" alt="${esc(c.ko)} ${esc(sh.ko)} ${esc(it.render_ko)}" loading="lazy" onerror="this.parentNode.innerHTML=window.todoHTML(${idx})"></div><div class="body">
-      <div class="id">${esc(it.id)}</div><h3>${esc(c.ko)} · ${esc(sh.ko)}</h3>
-      <div><span class="badge">${esc(it.render_ko)}</span><span class="badge">${esc(it.ratio)}</span><span class="badge ${it.status==="approved"?"ok":""}">${esc(it.status)}</span>${it.note?`<span class="badge" style="border-color:#d9822b;color:#b0611a">재생성 권장</span>`:""}</div>${it.note?`<div style="font-size:12.5px;color:#b0611a">${esc(it.note)}</div>`:""}
-      ${it.original?`<div style="font-size:12px;color:var(--mute)"><a href="${it.original}">원본 PNG</a></div>`:""}
-      ${it.outfit_ko?`<div style="font-size:13px">외출복: ${esc(it.outfit_ko)}</div>`:""}
-      ${D.expression_map[it.sheet]?`<div style="font-size:12.5px;color:var(--mute)">표정 구획: ${esc(D.expression_map[it.sheet])}</div>`:""}
-      <details><summary>프롬프트 · 첨부 ${it.attach.length}장</summary><pre>첨부: ${esc(it.attach.join(", "))}</pre><pre>${esc(it.prompt_en)}</pre><pre>Negative: ${esc(it.negative_en)}</pre></details>
-      <button class="copy" data-c="${idx}">프롬프트 복사</button>
-    </div></article>`;}).join("");
+    const cn=T.ch[it.who], sn=T.sheet[it.sheet].name, idx=D.items.indexOf(it), L=LAYOUT[it.sheet];
+    return `<article class="card"><div class="frame" style="aspect-ratio:${L.ar}"><img src="${it.file}" alt="${esc(cn)} ${esc(sn)} ${esc(T.render[it.id])}" loading="lazy" onerror="this.parentNode.innerHTML=window.todoHTML(${idx})"></div><div class="body"><div class="id">${esc(it.id)}</div><h3>${esc(cn)} · ${esc(sn)}</h3><div><span class="badge">${esc(T.render[it.id])}</span><span class="badge">${esc(it.ratio)}</span><span class="badge ${it.status==="approved"?"ok":""}">${esc(it.status)}</span>${it.note?`<span class="badge" style="border-color:#d9822b;color:#b0611a">${esc(U.regen)}</span>`:""}</div>${it.note?`<div style="font-size:12.5px;color:#b0611a">${esc(T.note[it.id])}</div>`:""}${it.original?`<div style="font-size:12px;color:var(--mute)"><a href="${it.original}">${esc(U.orig)}</a></div>`:""}${T.outfit[it.id]?`<div style="font-size:13px">${esc(U.outfit)}: ${esc(T.outfit[it.id])}</div>`:""}${T.expr[it.sheet]?`<div style="font-size:12.5px;color:var(--mute)">${esc(U.expr)}: ${esc(T.expr[it.sheet])}</div>`:""}<details><summary>프롬프트 · 첨부 ${it.attach.length}장</summary><pre>첨부: ${esc(it.attach.join(", "))}</pre><pre>${esc(it.prompt_en)}</pre><pre>Negative: ${esc(it.negative_en)}</pre></details><button class="copy" data-c="${idx}">프롬프트 복사</button></div></article>`;}).join("");
 }
 document.addEventListener("click",e=>{
   const b=e.target.closest("button"); if(!b) return;
@@ -77,4 +238,7 @@ document.addEventListener("click",e=>{
 });
 fetch("specs/sheets/sheets.json").then(r=>r.json()).then(d=>{G.d=d;const q=new URLSearchParams(location.search);if(q.get("c")&&d.characters[q.get("c")])cur=q.get("c");if(q.get("s"))sheet=q.get("s");render();});
 </script>
+<!-- lab-kg:script -->
+<script src="kg/kgx.js"></script>
+<!-- /lab-kg:script -->
 </body></html>

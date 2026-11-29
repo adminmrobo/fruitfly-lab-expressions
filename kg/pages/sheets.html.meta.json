@@ -1,0 +1,35 @@
+{
+ "title": "초파리 연구실 · 캐릭터 설정 시트",
+ "number": "01",
+ "series": "초파리 연구실 · 캐릭터 표정 라이브러리",
+ "date": "2026-11-30",
+ "version": "1.3",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/character-sheet-vector",
+  "lab:concept/reference-sheet",
+  "lab:concept/turnaround",
+  "lab:concept/era-style-comparison",
+  "lab:concept/profile-card",
+  "lab:concept/manga-anime-mix-grid",
+  "lab:concept/gag-face-grid"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/fruitfly-lab-expressions/sheets.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 초파리 연구실 · 캐릭터 표정 라이브러리."
+}

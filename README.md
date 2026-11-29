@@ -234,7 +234,7 @@ git push -u origin main
 - 그림: `images/sheets/{캐릭터}/SH1_ref_{vector|3d|photo}.webp` · `SH2_turnaround` · `SH3_eras` · `SH4_card` · `SH5_mix9` · `SH6_gag9` (원본 PNG `images/_sheets/sheets/`)
 - 명세: `specs/sheets/README.md` · 설정값: `specs/sheets/sheets.json` · 프롬프트: `specs/sheets/PROMPTS.md` · Genspark 요청문: `specs/sheets/requests/R1~R5`
 - 모든 식구는 20대 성인, 그림 안 글자·이름 없음(구획 이름은 페이지에서 얹음), 교복 느낌·노출 없음, 실사판은 가상의 성인 모델. 참고 양식 그림은 배치·구획만 빌리고 저장소에 넣지 않습니다.
-- 현재 상태: 36장 **generated** (2026-11-30). 재생성 권장 1장(박사 S1 3D판, 꼬마 체형) · 선택 2장(주판봇·초파리 S3, 연대 차이 약함). DB `v1.18`의 `sheet_vector` 탭. 외국어판 페이지는 아직 없습니다.
+- 현재 상태: 36장 **generated** (2026-11-30). 재생성 권장 1장(박사 S1 3D판, 꼬마 체형) · 선택 2장(주판봇·초파리 S3, 연대 차이 약함). DB `v1.18`의 `sheet_vector` 탭. 외국어판 6개 언어(`sheets.{en,zh,ja,ru,uz,vi}.html`)와 지식 색인(`kg/pages/sheets.html.*`)이 붙어 있습니다.
 
 ## 캐릭터 DB (엑셀, `db/`)
 캐릭터·표정·동작·헤어·3D 벡터를 한 파일로 모은 DB입니다. 벡터가 바뀔 때마다 `db/fruitfly_character_db_v{판}_{날짜}.xlsx`를 **새 파일로 추가**하고, 이전 판은 지우지 않습니다. 판별 변경 내용은 `db/README.md`.

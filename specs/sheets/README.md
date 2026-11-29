@@ -82,6 +82,11 @@
 
 모아 S6은 각 장면 아래에 빈 막대가 한 줄씩 더 붙어 나왔지만 글자는 없어 그대로 둡니다.
 
-## DB
+## 외국어판과 지식 색인 (2026-11-30)
+
+- 외국어판: `sheets.en.html` · `zh` · `ja` · `ru` · `uz` · `vi` (언어팩 ahnboat_lab_langpack으로 번역, 원어민 검수 전)
+- 페이지에 보이는 글자(시트 이름·구성·지킬 것·규칙·화풍·외출복·표정 구획)는 `sheets.html` 안의 `const T`에 있습니다. `tools/make_sheets.py`를 다시 돌리면 한국어 `T`가 새로 써지므로, **그 뒤에는 외국어판도 다시 번역**해야 합니다.
+- 지식 색인·온톨로지 꾸러미: `kg/pages/sheets.html.{kg,meta,refs}.json` (개념 10 · 방법 1 · 관계 12). 페이지를 다시 만들면 `python3 kg/reapply.py`로 다시 붙입니다.
+
 
 `db/fruitfly_character_db_v1.18_2026-11-30.xlsx`의 `sheet_vector` 탭(36행, generated). 이전 판 v1.16은 S1~S4 28행.

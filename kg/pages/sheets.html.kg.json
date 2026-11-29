@@ -1,0 +1,334 @@
+{
+ "version": "1.0",
+ "page": "sheets",
+ "nodes": [
+  {
+   "id": "lab:concept/character-sheet-vector",
+   "type": "Concept",
+   "label": {
+    "ko": "캐릭터 설정 시트 벡터",
+    "en": "character-sheet-vector"
+   },
+   "page": "sheets",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-30",
+   "definition": {
+    "ko": "한 식구를 여러 각도·표정·부위·화풍·옷으로 한 장에 모은 기준 그림의 묶음이며, 다른 해설에서 캐릭터를 같은 모습으로 다시 그릴 때 첨부한다."
+   }
+  },
+  {
+   "id": "lab:concept/reference-sheet",
+   "type": "Concept",
+   "label": {
+    "ko": "기본 설정 시트",
+    "en": "reference-sheet"
+   },
+   "page": "sheets",
+   "anchor": "#grid",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-30",
+   "definition": {
+    "ko": "전신 5각도·얼굴 5각도·표정·머리·이목구비·피부·신체 부위·일상 장면을 한 장에 배치한 시트로, 벡터·3D·실사 코스프레 세 화풍으로 만든다."
+   }
+  },
+  {
+   "id": "lab:concept/turnaround",
+   "type": "Concept",
+   "label": {
+    "ko": "턴어라운드",
+    "en": "turnaround"
+   },
+   "page": "sheets",
+   "anchor": "#grid",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-30",
+   "definition": {
+    "ko": "같은 캐릭터를 앞·옆·뒤에서 같은 크기로 그리고 키 가이드 점선을 맞춰 비율을 확인하는 배치다."
+   }
+  },
+  {
+   "id": "lab:concept/era-style-comparison",
+   "type": "Concept",
+   "label": {
+    "ko": "연대별 화풍 비교",
+    "en": "era-style-comparison"
+   },
+   "page": "sheets",
+   "anchor": "#grid",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-30",
+   "definition": {
+    "ko": "같은 바스트업을 1980년대·1990년대·2000년대·2010년대 애니 작화로 그려 선·눈·그림자·색이 어떻게 달라지는지 비교한다."
+   }
+  },
+  {
+   "id": "lab:concept/profile-card",
+   "type": "Concept",
+   "label": {
+    "ko": "외출복 프로필 카드",
+    "en": "profile-card"
+   },
+   "page": "sheets",
+   "anchor": "#grid",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-30",
+   "definition": {
+    "ko": "창가 거실 장면, 외출복 전신, 얼굴 인셋, 빈 이름 자리를 한 장에 배치한 카드다."
+   }
+  },
+  {
+   "id": "lab:concept/manga-anime-mix-grid",
+   "type": "Concept",
+   "label": {
+    "ko": "흑백 만화·컬러 애니 표정 9분할",
+    "en": "manga-anime-mix-grid"
+   },
+   "page": "sheets",
+   "anchor": "#grid",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-30",
+   "definition": {
+    "ko": "3×3 얼굴 클로즈업에서 흑백 만화 펜화와 컬러 애니 컷을 번갈아 배치해 같은 캐릭터가 두 매체에서 어떻게 보이는지 비교한다."
+   }
+  },
+  {
+   "id": "lab:concept/gag-face-grid",
+   "type": "Concept",
+   "label": {
+    "ko": "고운 얼굴·개그 얼굴 9분할",
+    "en": "gag-face-grid"
+   },
+   "page": "sheets",
+   "anchor": "#grid",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-30",
+   "definition": {
+    "ko": "한 가지 컬러 애니 작화 안에서 고운 표정과 무너진 개그 표정을 오가는 3×3 장면 모음이다."
+   }
+  },
+  {
+   "id": "lab:concept/identity-preservation",
+   "type": "Concept",
+   "label": {
+    "ko": "외형 고정값",
+    "en": "identity-preservation"
+   },
+   "page": "sheets",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-30",
+   "definition": {
+    "ko": "구획과 화풍이 바뀌어도 식구마다 정한 머리·눈·장식은 그대로 둔다."
+   }
+  },
+  {
+   "id": "lab:concept/no-text-in-image",
+   "type": "Concept",
+   "label": {
+    "ko": "그림 안 글자 없음",
+    "en": "no-text-in-image"
+   },
+   "page": "sheets",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-30",
+   "definition": {
+    "ko": "구획 제목과 이름은 그림에 넣지 않고 페이지에서 HTML 글자로 얹는다."
+   }
+  },
+  {
+   "id": "lab:concept/prompt",
+   "type": "Concept",
+   "label": {
+    "ko": "프롬프트",
+    "en": "prompt"
+   },
+   "page": "sheets",
+   "anchor": "#grid",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-30",
+   "definition": {
+    "ko": "그림 생성 도구에 넣는 영어 지시문으로, 카드마다 첨부 그림·본문·네거티브를 함께 둔다."
+   }
+  },
+  {
+   "id": "lab:method/regeneration-check",
+   "type": "Method",
+   "label": {
+    "ko": "재생성 점검",
+    "en": "regeneration-check"
+   },
+   "page": "sheets",
+   "anchor": "#grid",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-30",
+   "definition": {
+    "ko": "받은 그림을 글자·외형·비율·화풍 차이로 점검하고, 어긋난 그림에 재생성 권장 표시를 단다."
+   }
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/reference-sheet",
+   "p": "lab:partOf",
+   "o": "lab:concept/character-sheet-vector",
+   "anchor": "#grid",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/turnaround",
+   "p": "lab:partOf",
+   "o": "lab:concept/character-sheet-vector",
+   "anchor": "#grid",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/era-style-comparison",
+   "p": "lab:partOf",
+   "o": "lab:concept/character-sheet-vector",
+   "anchor": "#grid",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/profile-card",
+   "p": "lab:partOf",
+   "o": "lab:concept/character-sheet-vector",
+   "anchor": "#grid",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/manga-anime-mix-grid",
+   "p": "lab:partOf",
+   "o": "lab:concept/character-sheet-vector",
+   "anchor": "#grid",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/gag-face-grid",
+   "p": "lab:partOf",
+   "o": "lab:concept/character-sheet-vector",
+   "anchor": "#grid",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/reference-sheet",
+   "p": "lab:assumes",
+   "o": "lab:concept/identity-preservation",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/character-sheet-vector",
+   "p": "lab:assumes",
+   "o": "lab:concept/no-text-in-image",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/prompt",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/character-sheet-vector",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/regeneration-check",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/identity-preservation",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/character-sheet-vector",
+   "p": "lab:broader",
+   "o": "lab:concept/feature-vector",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/turnaround",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/front-back-image-pair",
+   "anchor": "#grid",
+   "confidence": "low"
+  }
+ ]
+}
