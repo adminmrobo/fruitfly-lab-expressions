@@ -1,7 +1,7 @@
 {
  "vector": "hair",
- "version": "1.0",
- "date": "2026-11-12",
+ "version": "1.1",
+ "date": "2026-11-29",
  "applies_to": [
   "haru",
   "sia",
@@ -28,7 +28,7 @@
     "모아와 구별: **흰 프릴·메이드 머리띠는 어떤 H에서도 금지**.",
     "장식이 필요한 H(H05·H12·H13)는 회색·숯색만 — H12는 머리띠 대신 **작은 회색 집게핀**.",
     "업스타일(H14~H19)에서는 은 귀걸이가 보이게.",
-    "앞머리 가르마 방향은 모든 칸에서 같은 쪽."
+    "앞머리 가르마 방향은 모든 그림에서 같은 쪽."
    ],
    "accessories_en": "plain charcoal or soft gray hair ties, a small gray hair clip, or a soft gray ribbon matching her collar bow — never white frills, never a maid headband"
   },
@@ -644,6 +644,316 @@
      "status": "generated"
     }
    }
+  },
+  {
+   "id": "H20",
+   "slug": "wolf_cut",
+   "group": "짧은 머리",
+   "ko": "울프컷",
+   "en": "Wolf Cut",
+   "source": "카탈로그 A3",
+   "use": "모험·활동적인 장면",
+   "desc_en": "shoulder-length layered wolf cut, choppy feathered layers framing the face, shaggy volume at the crown, wispy ends at the nape",
+   "per": {
+    "haru": {
+     "hair_en": "shoulder-length layered wolf cut, choppy feathered layers framing the face, wispy ends at the nape, keeping her two small round buns on top and the ahoge, the navy streak running down the center of the layered bangs",
+     "front": "images/hair/haru/H20_wolf_cut_front.png",
+     "back": "images/hair/haru/H20_wolf_cut_back.png",
+     "status": "todo"
+    },
+    "sia": {
+     "hair_en": "shoulder-length layered wolf cut in jet-black hair, choppy feathered layers, side-swept bangs parted on the same side as her canon hair, the two thin face-framing strands kept, silver earrings visible",
+     "front": "images/hair/sia/H20_wolf_cut_front.png",
+     "back": "images/hair/sia/H20_wolf_cut_back.png",
+     "status": "todo"
+    },
+    "moa": {
+     "hair_en": "shoulder-length layered wolf cut in ash-beige hair, choppy feathered layers, neat bangs kept, white frilled maid headband and the white ribbon over the left ear kept",
+     "front": "images/hair/moa/H20_wolf_cut_front.png",
+     "back": "images/hair/moa/H20_wolf_cut_back.png",
+     "status": "todo"
+    }
+   },
+   "added": "v1.1"
+  },
+  {
+   "id": "H21",
+   "slug": "short_bob",
+   "group": "짧은 머리",
+   "ko": "비대칭 단발",
+   "en": "Short Bob (Asymmetric)",
+   "source": "카탈로그 A9 · D7",
+   "use": "분위기 바꾸기·새 출발",
+   "desc_en": "chin-length asymmetric bob, one side slightly longer than the other, smooth rounded ends tucked toward the jaw",
+   "per": {
+    "haru": {
+     "hair_en": "chin-length asymmetric bob, one side slightly longer, keeping her two small round buns on top and the ahoge, the navy streak down the center of the bangs and the center of the back",
+     "front": "images/hair/haru/H21_short_bob_front.png",
+     "back": "images/hair/haru/H21_short_bob_back.png",
+     "status": "todo"
+    },
+    "sia": {
+     "hair_en": "chin-length asymmetric bob in jet-black hair, the longer side on the same side her bangs sweep to, silver earrings clearly visible, no headdress",
+     "front": "images/hair/sia/H21_short_bob_front.png",
+     "back": "images/hair/sia/H21_short_bob_back.png",
+     "status": "todo"
+    },
+    "moa": {
+     "hair_en": "chin-length asymmetric bob in ash-beige hair, neat bangs, white frilled maid headband and the white ribbon over the left ear kept",
+     "front": "images/hair/moa/H21_short_bob_front.png",
+     "back": "images/hair/moa/H21_short_bob_back.png",
+     "status": "todo"
+    }
+   },
+   "added": "v1.1"
+  },
+  {
+   "id": "H22",
+   "slug": "low_messy_bun",
+   "group": "업스타일",
+   "ko": "로우 메시 번",
+   "en": "Messy Bun (Low)",
+   "source": "카탈로그 A5 · D6",
+   "use": "퇴근·쉬는 시간",
+   "desc_en": "loose messy bun low at the nape, several soft strands falling out around the face and neck",
+   "per": {
+    "haru": {
+     "hair_en": "loose messy bun low at the nape tied with a lavender scrunchie (her two top buns let down for this style), the navy streak twisting into the low bun, soft strands falling around the face, ahoge kept",
+     "front": "images/hair/haru/H22_low_messy_bun_front.png",
+     "back": "images/hair/haru/H22_low_messy_bun_back.png",
+     "status": "todo"
+    },
+    "sia": {
+     "hair_en": "loose messy bun low at the nape tied with a soft gray scrunchie, soft strands falling around the face, silver earrings visible, never white frills",
+     "front": "images/hair/sia/H22_low_messy_bun_front.png",
+     "back": "images/hair/sia/H22_low_messy_bun_back.png",
+     "status": "todo"
+    },
+    "moa": {
+     "hair_en": "loose messy bun low at the nape tied with a pink scrunchie, soft strands falling around the face, white frilled maid headband kept",
+     "front": "images/hair/moa/H22_low_messy_bun_front.png",
+     "back": "images/hair/moa/H22_low_messy_bun_back.png",
+     "status": "todo"
+    }
+   },
+   "added": "v1.1"
+  },
+  {
+   "id": "H23",
+   "slug": "twisted_updo",
+   "group": "업스타일",
+   "ko": "트위스트 업",
+   "en": "Twisted Updo",
+   "source": "카탈로그 A6",
+   "use": "격식 있는 자리",
+   "desc_en": "hair swept back off the face, thick rope-twisted sections wrapped around the head like a crown and pinned into a neat twist at the back, no braids",
+   "per": {
+    "haru": {
+     "hair_en": "hair swept back off the face, thick rope-twisted sections wrapped around the head like a crown and pinned into a neat twist at the back, no braids, the navy streak running through the twists, ahoge kept",
+     "front": "images/hair/haru/H23_twisted_updo_front.png",
+     "back": "images/hair/haru/H23_twisted_updo_back.png",
+     "status": "todo"
+    },
+    "sia": {
+     "hair_en": "hair swept back off the face, thick rope-twisted sections wrapped around the head like a crown and pinned into a neat twist at the back, no braids, silver earrings visible",
+     "front": "images/hair/sia/H23_twisted_updo_front.png",
+     "back": "images/hair/sia/H23_twisted_updo_back.png",
+     "status": "todo"
+    },
+    "moa": {
+     "hair_en": "hair swept back off the face, thick rope-twisted sections wrapped around the head like a crown and pinned into a neat twist at the back, no braids, white frilled maid headband kept",
+     "front": "images/hair/moa/H23_twisted_updo_front.png",
+     "back": "images/hair/moa/H23_twisted_updo_back.png",
+     "status": "todo"
+    }
+   },
+   "added": "v1.1"
+  },
+  {
+   "id": "H24",
+   "slug": "two_side_up",
+   "group": "하프 업",
+   "ko": "투사이드 업",
+   "en": "Half-Up Twintails",
+   "source": "카탈로그 A4 · D5",
+   "use": "축제·응원",
+   "desc_en": "two small high side tails made from the top section only, the rest of the hair left down long",
+   "per": {
+    "haru": {
+     "hair_en": "her two top buns replaced by two small high side tails made from the top section, the rest left down long, the navy streak visible in the left tail, navy and lavender hair ties, ahoge kept",
+     "front": "images/hair/haru/H24_two_side_up_front.png",
+     "back": "images/hair/haru/H24_two_side_up_back.png",
+     "status": "todo"
+    },
+    "sia": {
+     "hair_en": "two small high side tails made from the top section only with plain charcoal hair ties, the rest left down long, never white frills, never a maid headband",
+     "front": "images/hair/sia/H24_two_side_up_front.png",
+     "back": "images/hair/sia/H24_two_side_up_back.png",
+     "status": "todo"
+    },
+    "moa": {
+     "hair_en": "two small high side tails made from the top section only with pink and white ribbons, the rest left down long, white frilled maid headband kept",
+     "front": "images/hair/moa/H24_two_side_up_front.png",
+     "back": "images/hair/moa/H24_two_side_up_back.png",
+     "status": "todo"
+    }
+   },
+   "added": "v1.1"
+  },
+  {
+   "id": "H25",
+   "slug": "low_twin_tails",
+   "group": "포니테일",
+   "ko": "로우 트윈테일",
+   "en": "Low Twin Tails",
+   "source": "카탈로그 B5 · C6",
+   "use": "소풍·일상",
+   "desc_en": "two low twin tails tied just below the ears, tails resting on the chest",
+   "per": {
+    "haru": {
+     "hair_en": "two low twin tails tied just below the ears, tails resting on the chest, the navy streak continuing into the left tail, ahoge kept, her two top buns kept, using navy and lavender hair ties or ribbons",
+     "front": "images/hair/haru/H25_low_twin_tails_front.png",
+     "back": "images/hair/haru/H25_low_twin_tails_back.png",
+     "status": "todo"
+    },
+    "sia": {
+     "hair_en": "two low twin tails tied just below the ears, tails resting on the chest, using plain charcoal or soft gray hair ties, a small gray hair clip, or a soft gray ribbon matching her collar bow — never white frills, never a maid headband",
+     "front": "images/hair/sia/H25_low_twin_tails_front.png",
+     "back": "images/hair/sia/H25_low_twin_tails_back.png",
+     "status": "todo"
+    },
+    "moa": {
+     "hair_en": "two low twin tails tied just below the ears, tails resting on the chest, white frilled maid headband kept, using pink scrunchies or pink and white ribbons",
+     "front": "images/hair/moa/H25_low_twin_tails_front.png",
+     "back": "images/hair/moa/H25_low_twin_tails_back.png",
+     "status": "todo"
+    }
+   },
+   "added": "v1.1"
+  },
+  {
+   "id": "H26",
+   "slug": "drill_twintails",
+   "group": "포니테일",
+   "ko": "루즈 드릴 트윈테일",
+   "en": "Drill Twintails (Loose)",
+   "source": "카탈로그 A7",
+   "use": "무대·파티",
+   "desc_en": "twin tails tied at mid-height, each tail falling in big loose spiral curls",
+   "per": {
+    "haru": {
+     "hair_en": "twin tails tied at mid-height, each tail falling in big loose spiral curls, the navy streak spiraling through the left curl, ahoge kept, using navy and lavender hair ties or ribbons",
+     "front": "images/hair/haru/H26_drill_twintails_front.png",
+     "back": "images/hair/haru/H26_drill_twintails_back.png",
+     "status": "todo"
+    },
+    "sia": {
+     "hair_en": "twin tails tied at mid-height, each tail falling in big loose spiral curls, using plain charcoal or soft gray hair ties, a small gray hair clip, or a soft gray ribbon matching her collar bow — never white frills, never a maid headband",
+     "front": "images/hair/sia/H26_drill_twintails_front.png",
+     "back": "images/hair/sia/H26_drill_twintails_back.png",
+     "status": "todo"
+    },
+    "moa": {
+     "hair_en": "twin tails tied at mid-height, each tail falling in big loose spiral curls, white frilled maid headband kept, using pink scrunchies or pink and white ribbons",
+     "front": "images/hair/moa/H26_drill_twintails_front.png",
+     "back": "images/hair/moa/H26_drill_twintails_back.png",
+     "status": "todo"
+    }
+   },
+   "added": "v1.1"
+  },
+  {
+   "id": "H27",
+   "slug": "braid_headband",
+   "group": "땋기·트위스트",
+   "ko": "브레이드 헤어밴드",
+   "en": "French Braid Headband",
+   "source": "카탈로그 B7",
+   "use": "사진·외출",
+   "desc_en": "a thin French braid running across the top of the head from ear to ear like a headband, the rest of the hair left down",
+   "per": {
+    "haru": {
+     "hair_en": "a thin French braid running across the head from ear to ear like a headband just behind her bangs, her two small buns and the ahoge kept above it, the rest left down long, the navy streak woven into the braid",
+     "front": "images/hair/haru/H27_braid_headband_front.png",
+     "back": "images/hair/haru/H27_braid_headband_back.png",
+     "status": "todo"
+    },
+    "sia": {
+     "hair_en": "a thin French braid running across the head from ear to ear like a headband, jet-black hair, the rest left down long, the braid itself is the only hair accessory — never white frills, never a maid headband",
+     "front": "images/hair/sia/H27_braid_headband_front.png",
+     "back": "images/hair/sia/H27_braid_headband_back.png",
+     "status": "todo"
+    },
+    "moa": {
+     "hair_en": "a thin French braid running across the head from ear to ear placed just behind her white frilled maid headband, the rest of the ash-beige hair left down long, white ribbon over the left ear kept",
+     "front": "images/hair/moa/H27_braid_headband_front.png",
+     "back": "images/hair/moa/H27_braid_headband_back.png",
+     "status": "todo"
+    }
+   },
+   "added": "v1.1"
+  },
+  {
+   "id": "H28",
+   "slug": "fishtail_braid",
+   "group": "땋기·트위스트",
+   "ko": "피시테일 브레이드",
+   "en": "Fishtail Braid",
+   "source": "카탈로그 C7",
+   "use": "차분한 기록·정리",
+   "desc_en": "one loose fishtail braid with a fine herringbone weave, draped over one shoulder",
+   "per": {
+    "haru": {
+     "hair_en": "one loose fishtail braid with a fine herringbone weave, draped over one shoulder, the navy streak woven through the braid, ahoge kept, using navy and lavender hair ties or ribbons",
+     "front": "images/hair/haru/H28_fishtail_braid_front.png",
+     "back": "images/hair/haru/H28_fishtail_braid_back.png",
+     "status": "todo"
+    },
+    "sia": {
+     "hair_en": "one loose fishtail braid with a fine herringbone weave, draped over one shoulder, bangs parted on the same side as canon, using plain charcoal or soft gray hair ties, a small gray hair clip, or a soft gray ribbon matching her collar bow — never white frills, never a maid headband",
+     "front": "images/hair/sia/H28_fishtail_braid_front.png",
+     "back": "images/hair/sia/H28_fishtail_braid_back.png",
+     "status": "todo"
+    },
+    "moa": {
+     "hair_en": "one loose fishtail braid with a fine herringbone weave, draped over one shoulder, white frilled maid headband kept, using pink scrunchies or pink and white ribbons",
+     "front": "images/hair/moa/H28_fishtail_braid_front.png",
+     "back": "images/hair/moa/H28_fishtail_braid_back.png",
+     "status": "todo"
+    }
+   },
+   "added": "v1.1"
+  },
+  {
+   "id": "H29",
+   "slug": "high_ponytail",
+   "group": "포니테일",
+   "ko": "하이 포니테일",
+   "en": "High Ponytail",
+   "source": "카탈로그 A1 · B1 · C1 · D2",
+   "use": "운동·발표 준비",
+   "desc_en": "one high ponytail tied at the crown, the long tail swinging down the back, bangs kept as usual",
+   "per": {
+    "haru": {
+     "hair_en": "one high ponytail tied at the crown just behind her two small round buns, the navy streak running down the middle of the tail, ahoge kept, using navy and lavender hair ties or ribbons",
+     "front": "images/hair/haru/H29_high_ponytail_front.png",
+     "back": "images/hair/haru/H29_high_ponytail_back.png",
+     "status": "todo"
+    },
+    "sia": {
+     "hair_en": "one high ponytail tied at the crown, the long jet-black tail swinging down the back, side-swept bangs and the two thin face-framing strands kept, silver earrings visible, using plain charcoal or soft gray hair ties",
+     "front": "images/hair/sia/H29_high_ponytail_front.png",
+     "back": "images/hair/sia/H29_high_ponytail_back.png",
+     "status": "todo"
+    },
+    "moa": {
+     "hair_en": "one high ponytail tied at the crown with a pink scrunchie, the long ash-beige tail swinging down the back, white frilled maid headband and the thin white ribbon over the left ear kept",
+     "front": "images/hair/moa/H29_high_ponytail_front.png",
+     "back": "images/hair/moa/H29_high_ponytail_back.png",
+     "status": "todo"
+    }
+   },
+   "added": "v1.1"
   }
  ],
  "sheets": [
@@ -979,6 +1289,399 @@
     "refs/original/moa_sheet.png",
     "images/moa/E13_neutral.png"
    ]
+  },
+  {
+   "sheet": "haru_hair_8",
+   "who": "haru",
+   "ids": [
+    "H20",
+    "H21",
+    "H22"
+   ],
+   "file": "images/_sheets/hair/haru_hair_8.png",
+   "prompt_en": "detailed 16-bit SNES-era pixel art, limited palette, crisp pixels, dithering shading, thick dark outlines, cheerful comedy mood, no readable text, no letters, no words. A 2x3 hairstyle reference sheet of ONE character: Haru, a cute anime girl lab assistant, pink hair with navy blue streaks (a thick navy streak down the center of the bangs and a navy streak down the center of the back hair), a small ahoge, big bright blue eyes, light peach skin, lavender hoodie with white drawstrings over a white t-shirt, under an open white lab coat. Top row: chest-up bust shots in three-quarter front view. Bottom row: the SAME hairstyles seen from behind in three-quarter rear view so the arrangement is clear. Columns from left to right: (1) shoulder-length layered wolf cut, choppy feathered layers framing the face, wispy ends at the nape, keeping her two small round buns on top and the ahoge, the navy streak running down the center of the layered bangs; (2) chin-length asymmetric bob, one side slightly longer, keeping her two small round buns on top and the ahoge, the navy streak down the center of the bangs and the center of the back; (3) loose messy bun low at the nape tied with a lavender scrunchie (her two top buns let down for this style), the navy streak twisting into the low bun, soft strands falling around the face, ahoge kept. Same face, same eye color, same hair color, same outfit and same size in every cell; only the hairstyle changes. Plain light gray background in every cell, even spacing, no borders, no text.",
+   "negative_en": "blurry, smooth vector art, 3D render, photorealistic, anti-aliased painting, inconsistent character, off-model, text, letters, watermark, labels, multiple different characters, different face in each cell, changed eye color, changed hair color",
+   "refs": [
+    "refs/original/haru_sheet.png",
+    "images/haru/E13_neutral.png"
+   ],
+   "added": "v1.1"
+  },
+  {
+   "sheet": "haru_hair_9",
+   "who": "haru",
+   "ids": [
+    "H23",
+    "H24",
+    "H25"
+   ],
+   "file": "images/_sheets/hair/haru_hair_9.png",
+   "prompt_en": "detailed 16-bit SNES-era pixel art, limited palette, crisp pixels, dithering shading, thick dark outlines, cheerful comedy mood, no readable text, no letters, no words. A 2x3 hairstyle reference sheet of ONE character: Haru, a cute anime girl lab assistant, pink hair with navy blue streaks (a thick navy streak down the center of the bangs and a navy streak down the center of the back hair), a small ahoge, big bright blue eyes, light peach skin, lavender hoodie with white drawstrings over a white t-shirt, under an open white lab coat. Top row: chest-up bust shots in three-quarter front view. Bottom row: the SAME hairstyles seen from behind in three-quarter rear view so the arrangement is clear. Columns from left to right: (1) hair swept back off the face, thick rope-twisted sections wrapped around the head like a crown and pinned into a neat twist at the back, no braids, the navy streak running through the twists, ahoge kept; (2) her two top buns replaced by two small high side tails made from the top section, the rest left down long, the navy streak visible in the left tail, navy and lavender hair ties, ahoge kept; (3) two low twin tails tied just below the ears, tails resting on the chest, the navy streak continuing into the left tail, ahoge kept, her two top buns kept, using navy and lavender hair ties or ribbons. Same face, same eye color, same hair color, same outfit and same size in every cell; only the hairstyle changes. Plain light gray background in every cell, even spacing, no borders, no text.",
+   "negative_en": "blurry, smooth vector art, 3D render, photorealistic, anti-aliased painting, inconsistent character, off-model, text, letters, watermark, labels, multiple different characters, different face in each cell, changed eye color, changed hair color",
+   "refs": [
+    "refs/original/haru_sheet.png",
+    "images/haru/E13_neutral.png"
+   ],
+   "added": "v1.1"
+  },
+  {
+   "sheet": "haru_hair_10",
+   "who": "haru",
+   "ids": [
+    "H26",
+    "H27"
+   ],
+   "file": "images/_sheets/hair/haru_hair_10.png",
+   "prompt_en": "detailed 16-bit SNES-era pixel art, limited palette, crisp pixels, dithering shading, thick dark outlines, cheerful comedy mood, no readable text, no letters, no words. A 2x2 hairstyle reference sheet of ONE character: Haru, a cute anime girl lab assistant, pink hair with navy blue streaks (a thick navy streak down the center of the bangs and a navy streak down the center of the back hair), a small ahoge, big bright blue eyes, light peach skin, lavender hoodie with white drawstrings over a white t-shirt, under an open white lab coat. Top row: chest-up bust shots in three-quarter front view. Bottom row: the SAME hairstyles seen from behind in three-quarter rear view so the arrangement is clear. Columns from left to right: (1) twin tails tied at mid-height, each tail falling in big loose spiral curls, the navy streak spiraling through the left curl, ahoge kept, using navy and lavender hair ties or ribbons; (2) a thin French braid running across the head from ear to ear like a headband just behind her bangs, her two small buns and the ahoge kept above it, the rest left down long, the navy streak woven into the braid. Same face, same eye color, same hair color, same outfit and same size in every cell; only the hairstyle changes. Plain light gray background in every cell, even spacing, no borders, no text.",
+   "negative_en": "blurry, smooth vector art, 3D render, photorealistic, anti-aliased painting, inconsistent character, off-model, text, letters, watermark, labels, multiple different characters, different face in each cell, changed eye color, changed hair color",
+   "refs": [
+    "refs/original/haru_sheet.png",
+    "images/haru/E13_neutral.png"
+   ],
+   "added": "v1.1"
+  },
+  {
+   "sheet": "haru_hair_11",
+   "who": "haru",
+   "ids": [
+    "H28",
+    "H29"
+   ],
+   "file": "images/_sheets/hair/haru_hair_11.png",
+   "prompt_en": "detailed 16-bit SNES-era pixel art, limited palette, crisp pixels, dithering shading, thick dark outlines, cheerful comedy mood, no readable text, no letters, no words. A 2x2 hairstyle reference sheet of ONE character: Haru, a cute anime girl lab assistant, pink hair with navy blue streaks (a thick navy streak down the center of the bangs and a navy streak down the center of the back hair), a small ahoge, big bright blue eyes, light peach skin, lavender hoodie with white drawstrings over a white t-shirt, under an open white lab coat. Top row: chest-up bust shots in three-quarter front view. Bottom row: the SAME hairstyles seen from behind in three-quarter rear view so the arrangement is clear. Columns from left to right: (1) one loose fishtail braid with a fine herringbone weave, draped over one shoulder, the navy streak woven through the braid, ahoge kept, using navy and lavender hair ties or ribbons; (2) one high ponytail tied at the crown just behind her two small round buns, the navy streak running down the middle of the tail, ahoge kept, using navy and lavender hair ties or ribbons. Same face, same eye color, same hair color, same outfit and same size in every cell; only the hairstyle changes. Plain light gray background in every cell, even spacing, no borders, no text.",
+   "negative_en": "blurry, smooth vector art, 3D render, photorealistic, anti-aliased painting, inconsistent character, off-model, text, letters, watermark, labels, multiple different characters, different face in each cell, changed eye color, changed hair color",
+   "refs": [
+    "refs/original/haru_sheet.png",
+    "images/haru/E13_neutral.png"
+   ],
+   "added": "v1.1"
+  },
+  {
+   "sheet": "sia_hair_8",
+   "who": "sia",
+   "ids": [
+    "H20",
+    "H21",
+    "H22"
+   ],
+   "file": "images/_sheets/hair/sia_hair_8.png",
+   "prompt_en": "detailed 16-bit SNES-era pixel art, limited palette, crisp pixels, dithering shading, thick dark outlines, cheerful comedy mood, no readable text, no letters, no words. A 2x3 hairstyle reference sheet of ONE character: Sia, a calm anime girl maid intern, jet-black hair with side-swept bangs and two thin strands framing the face, calm gray eyes with slightly lowered lids, small silver drop earrings, light peach skin, long-sleeved charcoal-black maid dress with white lace cuffs, white high collar with a large soft gray bow, no glasses. Top row: chest-up bust shots in three-quarter front view. Bottom row: the SAME hairstyles seen from behind in three-quarter rear view so the arrangement is clear. Columns from left to right: (1) shoulder-length layered wolf cut in jet-black hair, choppy feathered layers, side-swept bangs parted on the same side as her canon hair, the two thin face-framing strands kept, silver earrings visible; (2) chin-length asymmetric bob in jet-black hair, the longer side on the same side her bangs sweep to, silver earrings clearly visible, no headdress; (3) loose messy bun low at the nape tied with a soft gray scrunchie, soft strands falling around the face, silver earrings visible, never white frills. Same face, same eye color, same hair color, same outfit and same size in every cell; only the hairstyle changes. Plain light gray background in every cell, even spacing, no borders, no text.",
+   "negative_en": "blurry, smooth vector art, 3D render, photorealistic, anti-aliased painting, inconsistent character, off-model, text, letters, watermark, labels, multiple different characters, different face in each cell, changed eye color, changed hair color, maid headband, white frills",
+   "refs": [
+    "refs/original/sia_sheet.png",
+    "images/sia/E13_neutral.png"
+   ],
+   "added": "v1.1"
+  },
+  {
+   "sheet": "sia_hair_9",
+   "who": "sia",
+   "ids": [
+    "H23",
+    "H24",
+    "H25"
+   ],
+   "file": "images/_sheets/hair/sia_hair_9.png",
+   "prompt_en": "detailed 16-bit SNES-era pixel art, limited palette, crisp pixels, dithering shading, thick dark outlines, cheerful comedy mood, no readable text, no letters, no words. A 2x3 hairstyle reference sheet of ONE character: Sia, a calm anime girl maid intern, jet-black hair with side-swept bangs and two thin strands framing the face, calm gray eyes with slightly lowered lids, small silver drop earrings, light peach skin, long-sleeved charcoal-black maid dress with white lace cuffs, white high collar with a large soft gray bow, no glasses. Top row: chest-up bust shots in three-quarter front view. Bottom row: the SAME hairstyles seen from behind in three-quarter rear view so the arrangement is clear. Columns from left to right: (1) hair swept back off the face, thick rope-twisted sections wrapped around the head like a crown and pinned into a neat twist at the back, no braids, silver earrings visible; (2) two small high side tails made from the top section only with plain charcoal hair ties, the rest left down long, never white frills, never a maid headband; (3) two low twin tails tied just below the ears, tails resting on the chest, using plain charcoal or soft gray hair ties, a small gray hair clip, or a soft gray ribbon matching her collar bow — never white frills, never a maid headband. Same face, same eye color, same hair color, same outfit and same size in every cell; only the hairstyle changes. Plain light gray background in every cell, even spacing, no borders, no text.",
+   "negative_en": "blurry, smooth vector art, 3D render, photorealistic, anti-aliased painting, inconsistent character, off-model, text, letters, watermark, labels, multiple different characters, different face in each cell, changed eye color, changed hair color, maid headband, white frills",
+   "refs": [
+    "refs/original/sia_sheet.png",
+    "images/sia/E13_neutral.png"
+   ],
+   "added": "v1.1"
+  },
+  {
+   "sheet": "sia_hair_10",
+   "who": "sia",
+   "ids": [
+    "H26",
+    "H27"
+   ],
+   "file": "images/_sheets/hair/sia_hair_10.png",
+   "prompt_en": "detailed 16-bit SNES-era pixel art, limited palette, crisp pixels, dithering shading, thick dark outlines, cheerful comedy mood, no readable text, no letters, no words. A 2x2 hairstyle reference sheet of ONE character: Sia, a calm anime girl maid intern, jet-black hair with side-swept bangs and two thin strands framing the face, calm gray eyes with slightly lowered lids, small silver drop earrings, light peach skin, long-sleeved charcoal-black maid dress with white lace cuffs, white high collar with a large soft gray bow, no glasses. Top row: chest-up bust shots in three-quarter front view. Bottom row: the SAME hairstyles seen from behind in three-quarter rear view so the arrangement is clear. Columns from left to right: (1) twin tails tied at mid-height, each tail falling in big loose spiral curls, using plain charcoal or soft gray hair ties, a small gray hair clip, or a soft gray ribbon matching her collar bow — never white frills, never a maid headband; (2) a thin French braid running across the head from ear to ear like a headband, jet-black hair, the rest left down long, the braid itself is the only hair accessory — never white frills, never a maid headband. Same face, same eye color, same hair color, same outfit and same size in every cell; only the hairstyle changes. Plain light gray background in every cell, even spacing, no borders, no text.",
+   "negative_en": "blurry, smooth vector art, 3D render, photorealistic, anti-aliased painting, inconsistent character, off-model, text, letters, watermark, labels, multiple different characters, different face in each cell, changed eye color, changed hair color, maid headband, white frills",
+   "refs": [
+    "refs/original/sia_sheet.png",
+    "images/sia/E13_neutral.png"
+   ],
+   "added": "v1.1"
+  },
+  {
+   "sheet": "sia_hair_11",
+   "who": "sia",
+   "ids": [
+    "H28",
+    "H29"
+   ],
+   "file": "images/_sheets/hair/sia_hair_11.png",
+   "prompt_en": "detailed 16-bit SNES-era pixel art, limited palette, crisp pixels, dithering shading, thick dark outlines, cheerful comedy mood, no readable text, no letters, no words. A 2x2 hairstyle reference sheet of ONE character: Sia, a calm anime girl maid intern, jet-black hair with side-swept bangs and two thin strands framing the face, calm gray eyes with slightly lowered lids, small silver drop earrings, light peach skin, long-sleeved charcoal-black maid dress with white lace cuffs, white high collar with a large soft gray bow, no glasses. Top row: chest-up bust shots in three-quarter front view. Bottom row: the SAME hairstyles seen from behind in three-quarter rear view so the arrangement is clear. Columns from left to right: (1) one loose fishtail braid with a fine herringbone weave, draped over one shoulder, bangs parted on the same side as canon, using plain charcoal or soft gray hair ties, a small gray hair clip, or a soft gray ribbon matching her collar bow — never white frills, never a maid headband; (2) one high ponytail tied at the crown, the long jet-black tail swinging down the back, side-swept bangs and the two thin face-framing strands kept, silver earrings visible, using plain charcoal or soft gray hair ties. Same face, same eye color, same hair color, same outfit and same size in every cell; only the hairstyle changes. Plain light gray background in every cell, even spacing, no borders, no text.",
+   "negative_en": "blurry, smooth vector art, 3D render, photorealistic, anti-aliased painting, inconsistent character, off-model, text, letters, watermark, labels, multiple different characters, different face in each cell, changed eye color, changed hair color, maid headband, white frills",
+   "refs": [
+    "refs/original/sia_sheet.png",
+    "images/sia/E13_neutral.png"
+   ],
+   "added": "v1.1"
+  },
+  {
+   "sheet": "moa_hair_8",
+   "who": "moa",
+   "ids": [
+    "H20",
+    "H21",
+    "H22"
+   ],
+   "file": "images/_sheets/hair/moa_hair_8.png",
+   "prompt_en": "detailed 16-bit SNES-era pixel art, limited palette, crisp pixels, dithering shading, thick dark outlines, cheerful comedy mood, no readable text, no letters, no words. A 2x3 hairstyle reference sheet of ONE character: Moa, a gentle cheerful anime girl maid intern, ash-beige hair with neat bangs, white frilled maid headband with a thin white ribbon over the left ear, big round amber-brown eyes, light peach skin with soft blush, white shirt with a red and navy plaid bow tie, camel knit cardigan, white frilled apron, no glasses. Top row: chest-up bust shots in three-quarter front view. Bottom row: the SAME hairstyles seen from behind in three-quarter rear view so the arrangement is clear. Columns from left to right: (1) shoulder-length layered wolf cut in ash-beige hair, choppy feathered layers, neat bangs kept, white frilled maid headband and the white ribbon over the left ear kept; (2) chin-length asymmetric bob in ash-beige hair, neat bangs, white frilled maid headband and the white ribbon over the left ear kept; (3) loose messy bun low at the nape tied with a pink scrunchie, soft strands falling around the face, white frilled maid headband kept. Same face, same eye color, same hair color, same outfit and same size in every cell; only the hairstyle changes. Plain light gray background in every cell, even spacing, no borders, no text.",
+   "negative_en": "blurry, smooth vector art, 3D render, photorealistic, anti-aliased painting, inconsistent character, off-model, text, letters, watermark, labels, multiple different characters, different face in each cell, changed eye color, changed hair color, missing headband",
+   "refs": [
+    "refs/original/moa_sheet.png",
+    "images/moa/E13_neutral.png"
+   ],
+   "added": "v1.1"
+  },
+  {
+   "sheet": "moa_hair_9",
+   "who": "moa",
+   "ids": [
+    "H23",
+    "H24",
+    "H25"
+   ],
+   "file": "images/_sheets/hair/moa_hair_9.png",
+   "prompt_en": "detailed 16-bit SNES-era pixel art, limited palette, crisp pixels, dithering shading, thick dark outlines, cheerful comedy mood, no readable text, no letters, no words. A 2x3 hairstyle reference sheet of ONE character: Moa, a gentle cheerful anime girl maid intern, ash-beige hair with neat bangs, white frilled maid headband with a thin white ribbon over the left ear, big round amber-brown eyes, light peach skin with soft blush, white shirt with a red and navy plaid bow tie, camel knit cardigan, white frilled apron, no glasses. Top row: chest-up bust shots in three-quarter front view. Bottom row: the SAME hairstyles seen from behind in three-quarter rear view so the arrangement is clear. Columns from left to right: (1) hair swept back off the face, thick rope-twisted sections wrapped around the head like a crown and pinned into a neat twist at the back, no braids, white frilled maid headband kept; (2) two small high side tails made from the top section only with pink and white ribbons, the rest left down long, white frilled maid headband kept; (3) two low twin tails tied just below the ears, tails resting on the chest, white frilled maid headband kept, using pink scrunchies or pink and white ribbons. Same face, same eye color, same hair color, same outfit and same size in every cell; only the hairstyle changes. Plain light gray background in every cell, even spacing, no borders, no text.",
+   "negative_en": "blurry, smooth vector art, 3D render, photorealistic, anti-aliased painting, inconsistent character, off-model, text, letters, watermark, labels, multiple different characters, different face in each cell, changed eye color, changed hair color, missing headband",
+   "refs": [
+    "refs/original/moa_sheet.png",
+    "images/moa/E13_neutral.png"
+   ],
+   "added": "v1.1"
+  },
+  {
+   "sheet": "moa_hair_10",
+   "who": "moa",
+   "ids": [
+    "H26",
+    "H27"
+   ],
+   "file": "images/_sheets/hair/moa_hair_10.png",
+   "prompt_en": "detailed 16-bit SNES-era pixel art, limited palette, crisp pixels, dithering shading, thick dark outlines, cheerful comedy mood, no readable text, no letters, no words. A 2x2 hairstyle reference sheet of ONE character: Moa, a gentle cheerful anime girl maid intern, ash-beige hair with neat bangs, white frilled maid headband with a thin white ribbon over the left ear, big round amber-brown eyes, light peach skin with soft blush, white shirt with a red and navy plaid bow tie, camel knit cardigan, white frilled apron, no glasses. Top row: chest-up bust shots in three-quarter front view. Bottom row: the SAME hairstyles seen from behind in three-quarter rear view so the arrangement is clear. Columns from left to right: (1) twin tails tied at mid-height, each tail falling in big loose spiral curls, white frilled maid headband kept, using pink scrunchies or pink and white ribbons; (2) a thin French braid running across the head from ear to ear placed just behind her white frilled maid headband, the rest of the ash-beige hair left down long, white ribbon over the left ear kept. Same face, same eye color, same hair color, same outfit and same size in every cell; only the hairstyle changes. Plain light gray background in every cell, even spacing, no borders, no text.",
+   "negative_en": "blurry, smooth vector art, 3D render, photorealistic, anti-aliased painting, inconsistent character, off-model, text, letters, watermark, labels, multiple different characters, different face in each cell, changed eye color, changed hair color, missing headband",
+   "refs": [
+    "refs/original/moa_sheet.png",
+    "images/moa/E13_neutral.png"
+   ],
+   "added": "v1.1"
+  },
+  {
+   "sheet": "moa_hair_11",
+   "who": "moa",
+   "ids": [
+    "H28",
+    "H29"
+   ],
+   "file": "images/_sheets/hair/moa_hair_11.png",
+   "prompt_en": "detailed 16-bit SNES-era pixel art, limited palette, crisp pixels, dithering shading, thick dark outlines, cheerful comedy mood, no readable text, no letters, no words. A 2x2 hairstyle reference sheet of ONE character: Moa, a gentle cheerful anime girl maid intern, ash-beige hair with neat bangs, white frilled maid headband with a thin white ribbon over the left ear, big round amber-brown eyes, light peach skin with soft blush, white shirt with a red and navy plaid bow tie, camel knit cardigan, white frilled apron, no glasses. Top row: chest-up bust shots in three-quarter front view. Bottom row: the SAME hairstyles seen from behind in three-quarter rear view so the arrangement is clear. Columns from left to right: (1) one loose fishtail braid with a fine herringbone weave, draped over one shoulder, white frilled maid headband kept, using pink scrunchies or pink and white ribbons; (2) one high ponytail tied at the crown with a pink scrunchie, the long ash-beige tail swinging down the back, white frilled maid headband and the thin white ribbon over the left ear kept. Same face, same eye color, same hair color, same outfit and same size in every cell; only the hairstyle changes. Plain light gray background in every cell, even spacing, no borders, no text.",
+   "negative_en": "blurry, smooth vector art, 3D render, photorealistic, anti-aliased painting, inconsistent character, off-model, text, letters, watermark, labels, multiple different characters, different face in each cell, changed eye color, changed hair color, missing headband",
+   "refs": [
+    "refs/original/moa_sheet.png",
+    "images/moa/E13_neutral.png"
+   ],
+   "added": "v1.1"
   }
- ]
+ ],
+ "catalogs": [
+  {
+   "sheet": "haru_hair_catalog",
+   "who": "haru",
+   "ids": [
+    "H20",
+    "H21",
+    "H22",
+    "H23",
+    "H24",
+    "H25",
+    "H26",
+    "H27",
+    "H28"
+   ],
+   "file": "images/_sheets/hair/haru_hair_catalog.png",
+   "prompt_en": "detailed 16-bit SNES-era pixel art, limited palette, crisp pixels, dithering shading, thick dark outlines, cheerful comedy mood, no readable text, no letters, no words. A 3x3 hairstyle catalog poster of ONE character: Haru, a cute anime girl lab assistant, pink hair with navy blue streaks (a thick navy streak down the center of the bangs and a navy streak down the center of the back hair), a small ahoge, big bright blue eyes, light peach skin, lavender hoodie with white drawstrings over a white t-shirt, under an open white lab coat. Each of the nine cells is a chest-up bust shot in three-quarter front view with a different hairstyle and a different facial expression, and a small white-bordered circular inset at the lower right of the cell showing the SAME hairstyle from behind (rear view close-up of the back of the head). Leave an empty solid dark brown band along the bottom of every cell with nothing written in it. Cells from top-left to bottom-right: (1) shoulder-length layered wolf cut, choppy feathered layers framing the face, wispy ends at the nape, keeping her two small round buns on top and the ahoge, the navy streak running down the center of the layered bangs, expression: confident grin; (2) chin-length asymmetric bob, one side slightly longer, keeping her two small round buns on top and the ahoge, the navy streak down the center of the bangs and the center of the back, expression: shy smile with a faint blush; (3) loose messy bun low at the nape tied with a lavender scrunchie (her two top buns let down for this style), the navy streak twisting into the low bun, soft strands falling around the face, ahoge kept, expression: playful wink; (4) hair swept back off the face, thick rope-twisted sections wrapped around the head like a crown and pinned into a neat twist at the back, no braids, the navy streak running through the twists, ahoge kept, expression: eyes closed, calm smile; (5) her two top buns replaced by two small high side tails made from the top section, the rest left down long, the navy streak visible in the left tail, navy and lavender hair ties, ahoge kept, expression: surprised with a small open mouth; (6) two low twin tails tied just below the ears, tails resting on the chest, the navy streak continuing into the left tail, ahoge kept, her two top buns kept, using navy and lavender hair ties or ribbons, expression: gentle smile; (7) twin tails tied at mid-height, each tail falling in big loose spiral curls, the navy streak spiraling through the left curl, ahoge kept, using navy and lavender hair ties or ribbons, expression: cheerful open-mouth laugh; (8) a thin French braid running across the head from ear to ear like a headband just behind her bangs, her two small buns and the ahoge kept above it, the rest left down long, the navy streak woven into the braid, expression: slight pout; (9) one loose fishtail braid with a fine herringbone weave, draped over one shoulder, the navy streak woven through the braid, ahoge kept, using navy and lavender hair ties or ribbons, expression: thoughtful look, hand near the cheek. Same face, same eye color, same hair color, same outfit and same size in every cell; only the hairstyle and expression change. Plain warm cream background, thin dark dividing lines between cells, no text, no labels, no letters.",
+   "negative_en": "blurry, smooth vector art, 3D render, photorealistic, anti-aliased painting, inconsistent character, off-model, text, letters, watermark, labels, multiple different characters, different face in each cell, changed eye color, changed hair color, written labels, captions, hairstyle names, numbers",
+   "refs": [
+    "refs/original/haru_sheet.png",
+    "images/haru/E13_neutral.png"
+   ],
+   "optional": true
+  },
+  {
+   "sheet": "sia_hair_catalog",
+   "who": "sia",
+   "ids": [
+    "H20",
+    "H21",
+    "H22",
+    "H23",
+    "H24",
+    "H25",
+    "H26",
+    "H27",
+    "H28"
+   ],
+   "file": "images/_sheets/hair/sia_hair_catalog.png",
+   "prompt_en": "detailed 16-bit SNES-era pixel art, limited palette, crisp pixels, dithering shading, thick dark outlines, cheerful comedy mood, no readable text, no letters, no words. A 3x3 hairstyle catalog poster of ONE character: Sia, a calm anime girl maid intern, jet-black hair with side-swept bangs and two thin strands framing the face, calm gray eyes with slightly lowered lids, small silver drop earrings, light peach skin, long-sleeved charcoal-black maid dress with white lace cuffs, white high collar with a large soft gray bow, no glasses. Each of the nine cells is a chest-up bust shot in three-quarter front view with a different hairstyle and a different facial expression, and a small white-bordered circular inset at the lower right of the cell showing the SAME hairstyle from behind (rear view close-up of the back of the head). Leave an empty solid dark brown band along the bottom of every cell with nothing written in it. Cells from top-left to bottom-right: (1) shoulder-length layered wolf cut in jet-black hair, choppy feathered layers, side-swept bangs parted on the same side as her canon hair, the two thin face-framing strands kept, silver earrings visible, expression: confident grin; (2) chin-length asymmetric bob in jet-black hair, the longer side on the same side her bangs sweep to, silver earrings clearly visible, no headdress, expression: shy smile with a faint blush; (3) loose messy bun low at the nape tied with a soft gray scrunchie, soft strands falling around the face, silver earrings visible, never white frills, expression: playful wink; (4) hair swept back off the face, thick rope-twisted sections wrapped around the head like a crown and pinned into a neat twist at the back, no braids, silver earrings visible, expression: eyes closed, calm smile; (5) two small high side tails made from the top section only with plain charcoal hair ties, the rest left down long, never white frills, never a maid headband, expression: surprised with a small open mouth; (6) two low twin tails tied just below the ears, tails resting on the chest, using plain charcoal or soft gray hair ties, a small gray hair clip, or a soft gray ribbon matching her collar bow — never white frills, never a maid headband, expression: gentle smile; (7) twin tails tied at mid-height, each tail falling in big loose spiral curls, using plain charcoal or soft gray hair ties, a small gray hair clip, or a soft gray ribbon matching her collar bow — never white frills, never a maid headband, expression: cheerful open-mouth laugh; (8) a thin French braid running across the head from ear to ear like a headband, jet-black hair, the rest left down long, the braid itself is the only hair accessory — never white frills, never a maid headband, expression: slight pout; (9) one loose fishtail braid with a fine herringbone weave, draped over one shoulder, bangs parted on the same side as canon, using plain charcoal or soft gray hair ties, a small gray hair clip, or a soft gray ribbon matching her collar bow — never white frills, never a maid headband, expression: thoughtful look, hand near the cheek. Same face, same eye color, same hair color, same outfit and same size in every cell; only the hairstyle and expression change. Plain warm cream background, thin dark dividing lines between cells, no text, no labels, no letters.",
+   "negative_en": "blurry, smooth vector art, 3D render, photorealistic, anti-aliased painting, inconsistent character, off-model, text, letters, watermark, labels, multiple different characters, different face in each cell, changed eye color, changed hair color, maid headband, white frills, written labels, captions, hairstyle names, numbers",
+   "refs": [
+    "refs/original/sia_sheet.png",
+    "images/sia/E13_neutral.png"
+   ],
+   "optional": true
+  },
+  {
+   "sheet": "moa_hair_catalog",
+   "who": "moa",
+   "ids": [
+    "H20",
+    "H21",
+    "H22",
+    "H23",
+    "H24",
+    "H25",
+    "H26",
+    "H27",
+    "H28"
+   ],
+   "file": "images/_sheets/hair/moa_hair_catalog.png",
+   "prompt_en": "detailed 16-bit SNES-era pixel art, limited palette, crisp pixels, dithering shading, thick dark outlines, cheerful comedy mood, no readable text, no letters, no words. A 3x3 hairstyle catalog poster of ONE character: Moa, a gentle cheerful anime girl maid intern, ash-beige hair with neat bangs, white frilled maid headband with a thin white ribbon over the left ear, big round amber-brown eyes, light peach skin with soft blush, white shirt with a red and navy plaid bow tie, camel knit cardigan, white frilled apron, no glasses. Each of the nine cells is a chest-up bust shot in three-quarter front view with a different hairstyle and a different facial expression, and a small white-bordered circular inset at the lower right of the cell showing the SAME hairstyle from behind (rear view close-up of the back of the head). Leave an empty solid dark brown band along the bottom of every cell with nothing written in it. Cells from top-left to bottom-right: (1) shoulder-length layered wolf cut in ash-beige hair, choppy feathered layers, neat bangs kept, white frilled maid headband and the white ribbon over the left ear kept, expression: confident grin; (2) chin-length asymmetric bob in ash-beige hair, neat bangs, white frilled maid headband and the white ribbon over the left ear kept, expression: shy smile with a faint blush; (3) loose messy bun low at the nape tied with a pink scrunchie, soft strands falling around the face, white frilled maid headband kept, expression: playful wink; (4) hair swept back off the face, thick rope-twisted sections wrapped around the head like a crown and pinned into a neat twist at the back, no braids, white frilled maid headband kept, expression: eyes closed, calm smile; (5) two small high side tails made from the top section only with pink and white ribbons, the rest left down long, white frilled maid headband kept, expression: surprised with a small open mouth; (6) two low twin tails tied just below the ears, tails resting on the chest, white frilled maid headband kept, using pink scrunchies or pink and white ribbons, expression: gentle smile; (7) twin tails tied at mid-height, each tail falling in big loose spiral curls, white frilled maid headband kept, using pink scrunchies or pink and white ribbons, expression: cheerful open-mouth laugh; (8) a thin French braid running across the head from ear to ear placed just behind her white frilled maid headband, the rest of the ash-beige hair left down long, white ribbon over the left ear kept, expression: slight pout; (9) one loose fishtail braid with a fine herringbone weave, draped over one shoulder, white frilled maid headband kept, using pink scrunchies or pink and white ribbons, expression: thoughtful look, hand near the cheek. Same face, same eye color, same hair color, same outfit and same size in every cell; only the hairstyle and expression change. Plain warm cream background, thin dark dividing lines between cells, no text, no labels, no letters.",
+   "negative_en": "blurry, smooth vector art, 3D render, photorealistic, anti-aliased painting, inconsistent character, off-model, text, letters, watermark, labels, multiple different characters, different face in each cell, changed eye color, changed hair color, missing headband, written labels, captions, hairstyle names, numbers",
+   "refs": [
+    "refs/original/moa_sheet.png",
+    "images/moa/E13_neutral.png"
+   ],
+   "optional": true
+  }
+ ],
+ "guide_types": [
+  {
+   "type": "G1",
+   "ko": "설정 시트형",
+   "en": "Setting sheet",
+   "desc_ko": "전신 뒷모습 1(머리 길이·흐름) + 옆모습 상반신 1 + 얼굴 확대 2(다른 표정). 머리가 어깨·등으로 어떻게 떨어지는지 한 장에서 본다.",
+   "desc_en": "One full-body rear view (hair length and flow), one side-profile bust, two face close-ups with different expressions."
+  },
+  {
+   "type": "G2",
+   "ko": "변신 스케치형",
+   "en": "Change sketch",
+   "desc_ko": "4컷 스케치 — ① H29 하이 포니테일을 묶는 순간(머리끈을 입에 문 옆모습) ② H21 단발 ③ H00 정본을 손으로 넘김 ④ H07 옆 땋은 머리. 같은 사람이 머리만 바꾸는 과정을 보여 준다.",
+   "desc_en": "Four-panel sketch: tying a high ponytail (H29), short bob (H21), canon hair brushed aside (H00), side braid (H07)."
+  }
+ ],
+ "guides": [
+  {
+   "guide": "haru_hair_guide_G1",
+   "who": "haru",
+   "type": "G1",
+   "ids": [
+    "H00"
+   ],
+   "file": "images/_sheets/hair/guide/haru_G1_setting.png",
+   "prompt_en": "detailed 16-bit SNES-era pixel art, limited palette, crisp pixels, dithering shading, thick dark outlines, no readable text, no letters, no numbers, no words, no logos, no speech bubbles. A hairstyle setting sheet of ONE adult character on a plain white background: Haru, a cute anime girl lab assistant, pink hair with navy blue streaks (a thick navy streak down the center of the bangs and a navy streak down the center of the back hair), a small ahoge, big bright blue eyes, light peach skin, lavender hoodie with white drawstrings over a white t-shirt, under an open white lab coat. Hairstyle: long straight pink hair to the waist with two round messy hair buns on top of the head. Layout: (1) large full-body view from directly behind, standing with one hand on the hip, so the full length and flow of the hair down the back is clear; (2) chest-up side profile on the left, calm smile; (3) two head-and-shoulders close-ups on the right, one surprised with a small sparkle effect, one flustered with a sweat drop, hair falling over the shoulders. Same face, same hair color and same outfit in every view. Generous white space, no frames, no title, no big numbers, no name text.",
+   "negative_en": "blurry, smooth vector art, 3D render, photorealistic, anti-aliased painting, inconsistent character, off-model, text, letters, watermark, labels, multiple different characters, different face in each cell, changed eye color, changed hair color, speech bubbles, sound effect text, big numbers, name logo, glasses",
+   "refs": [
+    "refs/original/haru_sheet.png",
+    "images/haru/E13_neutral.png"
+   ],
+   "status": "todo"
+  },
+  {
+   "guide": "haru_hair_guide_G2",
+   "who": "haru",
+   "type": "G2",
+   "ids": [
+    "H29",
+    "H21",
+    "H00",
+    "H07"
+   ],
+   "file": "images/_sheets/hair/guide/haru_G2_sketch.png",
+   "prompt_en": "detailed 16-bit SNES-era pixel art, limited palette, crisp pixels, dithering shading, thick dark outlines, no readable text, no letters, no numbers, no words, no logos, no speech bubbles. A four-panel hairstyle sketch page of ONE adult character on a plain white background, light flat colors, loose clean outlines: Haru, a cute anime girl lab assistant, pink hair with navy blue streaks (a thick navy streak down the center of the bangs and a navy streak down the center of the back hair), a small ahoge, big bright blue eyes, light peach skin, lavender hoodie with white drawstrings over a white t-shirt, under an open white lab coat. Panel 1 (top left): side view, both arms raised, gathering the hair into a high ponytail at the crown, a hair tie held in the mouth — the moment of tying (one high ponytail tied at the crown just behind her two small round buns, the navy streak running down the middle of the tail, ahoge kept, using navy and lavender hair ties or ribbons). Panel 2 (top right): chest-up front view with chin-length asymmetric bob, one side slightly longer, keeping her two small round buns on top and the ahoge, the navy streak down the center of the bangs and the center of the back, calm look. Panel 3 (bottom left): chest-up, the canon hair let down (long straight pink hair to the waist with two round messy hair buns on top of the head), brushing the bangs aside with fingers, surprised look. Panel 4 (bottom right): chest-up three-quarter view, one thick braid starting near the ear and falling over the shoulder to the chest, tucking hair behind the ear, shy look. Same face, same eye color and same hair color in all four panels. No speech bubbles, no sound effects, no text.",
+   "negative_en": "blurry, smooth vector art, 3D render, photorealistic, anti-aliased painting, inconsistent character, off-model, text, letters, watermark, labels, multiple different characters, different face in each cell, changed eye color, changed hair color, speech bubbles, sound effect text, big numbers, name logo, glasses",
+   "refs": [
+    "refs/original/haru_sheet.png",
+    "images/haru/E13_neutral.png"
+   ],
+   "status": "todo"
+  },
+  {
+   "guide": "sia_hair_guide_G1",
+   "who": "sia",
+   "type": "G1",
+   "ids": [
+    "H00"
+   ],
+   "file": "images/_sheets/hair/guide/sia_G1_setting.png",
+   "prompt_en": "detailed 16-bit SNES-era pixel art, limited palette, crisp pixels, dithering shading, thick dark outlines, no readable text, no letters, no numbers, no words, no logos, no speech bubbles. A hairstyle setting sheet of ONE adult character on a plain white background: Sia, a calm anime girl maid intern, jet-black hair with side-swept bangs and two thin strands framing the face, calm gray eyes with slightly lowered lids, small silver drop earrings, light peach skin, long-sleeved charcoal-black maid dress with white lace cuffs, white high collar with a large soft gray bow, no glasses. Hairstyle: long straight jet-black hair reaching the waist, no headdress. Layout: (1) large full-body view from directly behind, standing with one hand on the hip, so the full length and flow of the hair down the back is clear; (2) chest-up side profile on the left, calm smile; (3) two head-and-shoulders close-ups on the right, one surprised with a small sparkle effect, one flustered with a sweat drop, hair falling over the shoulders. Same face, same hair color and same outfit in every view. Generous white space, no frames, no title, no big numbers, no name text.",
+   "negative_en": "blurry, smooth vector art, 3D render, photorealistic, anti-aliased painting, inconsistent character, off-model, text, letters, watermark, labels, multiple different characters, different face in each cell, changed eye color, changed hair color, maid headband, white frills, speech bubbles, sound effect text, big numbers, name logo, glasses",
+   "refs": [
+    "refs/original/sia_sheet.png",
+    "images/sia/E13_neutral.png"
+   ],
+   "status": "todo"
+  },
+  {
+   "guide": "sia_hair_guide_G2",
+   "who": "sia",
+   "type": "G2",
+   "ids": [
+    "H29",
+    "H21",
+    "H00",
+    "H07"
+   ],
+   "file": "images/_sheets/hair/guide/sia_G2_sketch.png",
+   "prompt_en": "detailed 16-bit SNES-era pixel art, limited palette, crisp pixels, dithering shading, thick dark outlines, no readable text, no letters, no numbers, no words, no logos, no speech bubbles. A four-panel hairstyle sketch page of ONE adult character on a plain white background, light flat colors, loose clean outlines: Sia, a calm anime girl maid intern, jet-black hair with side-swept bangs and two thin strands framing the face, calm gray eyes with slightly lowered lids, small silver drop earrings, light peach skin, long-sleeved charcoal-black maid dress with white lace cuffs, white high collar with a large soft gray bow, no glasses. Panel 1 (top left): side view, both arms raised, gathering the hair into a high ponytail at the crown, a hair tie held in the mouth — the moment of tying (one high ponytail tied at the crown, the long jet-black tail swinging down the back, side-swept bangs and the two thin face-framing strands kept, silver earrings visible, using plain charcoal or soft gray hair ties). Panel 2 (top right): chest-up front view with chin-length asymmetric bob in jet-black hair, the longer side on the same side her bangs sweep to, silver earrings clearly visible, no headdress, calm look. Panel 3 (bottom left): chest-up, the canon hair let down (long straight jet-black hair reaching the waist, no headdress), brushing the bangs aside with fingers, surprised look. Panel 4 (bottom right): chest-up three-quarter view, one thick braid starting near the ear and falling over the shoulder to the chest, tucking hair behind the ear, shy look. Same face, same eye color and same hair color in all four panels. No speech bubbles, no sound effects, no text.",
+   "negative_en": "blurry, smooth vector art, 3D render, photorealistic, anti-aliased painting, inconsistent character, off-model, text, letters, watermark, labels, multiple different characters, different face in each cell, changed eye color, changed hair color, maid headband, white frills, speech bubbles, sound effect text, big numbers, name logo, glasses",
+   "refs": [
+    "refs/original/sia_sheet.png",
+    "images/sia/E13_neutral.png"
+   ],
+   "status": "todo"
+  },
+  {
+   "guide": "moa_hair_guide_G1",
+   "who": "moa",
+   "type": "G1",
+   "ids": [
+    "H00"
+   ],
+   "file": "images/_sheets/hair/guide/moa_G1_setting.png",
+   "prompt_en": "detailed 16-bit SNES-era pixel art, limited palette, crisp pixels, dithering shading, thick dark outlines, no readable text, no letters, no numbers, no words, no logos, no speech bubbles. A hairstyle setting sheet of ONE adult character on a plain white background: Moa, a gentle cheerful anime girl maid intern, ash-beige hair with neat bangs, white frilled maid headband with a thin white ribbon over the left ear, big round amber-brown eyes, light peach skin with soft blush, white shirt with a red and navy plaid bow tie, camel knit cardigan, white frilled apron, no glasses. Hairstyle: long ash-beige hair reaching the waist with soft wavy ends. Layout: (1) large full-body view from directly behind, standing with one hand on the hip, so the full length and flow of the hair down the back is clear; (2) chest-up side profile on the left, calm smile; (3) two head-and-shoulders close-ups on the right, one surprised with a small sparkle effect, one flustered with a sweat drop, hair falling over the shoulders. Same face, same hair color and same outfit in every view. Generous white space, no frames, no title, no big numbers, no name text.",
+   "negative_en": "blurry, smooth vector art, 3D render, photorealistic, anti-aliased painting, inconsistent character, off-model, text, letters, watermark, labels, multiple different characters, different face in each cell, changed eye color, changed hair color, missing headband, speech bubbles, sound effect text, big numbers, name logo, glasses",
+   "refs": [
+    "refs/original/moa_sheet.png",
+    "images/moa/E13_neutral.png"
+   ],
+   "status": "todo"
+  },
+  {
+   "guide": "moa_hair_guide_G2",
+   "who": "moa",
+   "type": "G2",
+   "ids": [
+    "H29",
+    "H21",
+    "H00",
+    "H07"
+   ],
+   "file": "images/_sheets/hair/guide/moa_G2_sketch.png",
+   "prompt_en": "detailed 16-bit SNES-era pixel art, limited palette, crisp pixels, dithering shading, thick dark outlines, no readable text, no letters, no numbers, no words, no logos, no speech bubbles. A four-panel hairstyle sketch page of ONE adult character on a plain white background, light flat colors, loose clean outlines: Moa, a gentle cheerful anime girl maid intern, ash-beige hair with neat bangs, white frilled maid headband with a thin white ribbon over the left ear, big round amber-brown eyes, light peach skin with soft blush, white shirt with a red and navy plaid bow tie, camel knit cardigan, white frilled apron, no glasses. Panel 1 (top left): side view, both arms raised, gathering the hair into a high ponytail at the crown, a hair tie held in the mouth — the moment of tying (one high ponytail tied at the crown with a pink scrunchie, the long ash-beige tail swinging down the back, white frilled maid headband and the thin white ribbon over the left ear kept). Panel 2 (top right): chest-up front view with chin-length asymmetric bob in ash-beige hair, neat bangs, white frilled maid headband and the white ribbon over the left ear kept, calm look. Panel 3 (bottom left): chest-up, the canon hair let down (long ash-beige hair reaching the waist with soft wavy ends), brushing the bangs aside with fingers, surprised look. Panel 4 (bottom right): chest-up three-quarter view, one thick braid starting near the ear and falling over the shoulder to the chest, tucking hair behind the ear, shy look. Same face, same eye color and same hair color in all four panels. No speech bubbles, no sound effects, no text.",
+   "negative_en": "blurry, smooth vector art, 3D render, photorealistic, anti-aliased painting, inconsistent character, off-model, text, letters, watermark, labels, multiple different characters, different face in each cell, changed eye color, changed hair color, missing headband, speech bubbles, sound effect text, big numbers, name logo, glasses",
+   "refs": [
+    "refs/original/moa_sheet.png",
+    "images/moa/E13_neutral.png"
+   ],
+   "status": "todo"
+  }
+ ],
+ "guide_note": "2026-11-30 받은 참고 그림 2장(캐릭터 설정 시트·머리 바꾸기 스케치)에서 배치 방식만 가져왔다. 그림 속 인물·의상·글자·숫자·말풍선은 쓰지 않는다. 원본의 안경과 일자 앞머리는 캐릭터 고정값과 부딪혀 옆 땋은 머리·손으로 넘긴 정본으로 바꿨다."
 }
