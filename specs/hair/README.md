@@ -91,14 +91,14 @@ v1.1(2026-11-29)에 H20~H29 열 가지를 더했습니다. 카탈로그에 있�
 ## 4. 파일
 
 ```
-images/_sheets/hair/{캐릭터}_hair_{1..7}.png        생성 원본 시트 (위 줄 앞 · 아래 줄 뒤)
+images/_sheets/hair/{캐릭터}_hair_{1..11}.png        생성 원본 시트 (위 줄 앞 · 아래 줄 뒤)
 images/hair/{캐릭터}/H##_{slug}_front.png             3/4 앞 바스트업 (512×512 투명)
 images/hair/{캐릭터}/H##_{slug}_back.png              3/4 뒤
 ```
 
 H00은 기존 `images/{캐릭터}/E13_neutral.png`를 앞 그림으로 씁니다. 그림이 들어오면 `hair.json`의 `status`를 `approved`로 바꿉니다.
 현재 상태: 2026-11-12 Genspark 시트 21장 → 120장(60종 × 앞·뒤) 잘라 넣음, 모두 generated(검수 후 approved).
-v1.1 H20~H29는 시트 12장(`{캐릭터}_hair_8`~`_11`) 프롬프트만 준비된 상태(`todo`) — 그림이 들어오기 전까지 페이지에는 '그림 대기'로 보입니다.
+2026-11-30: H20~H29 시트 12장(`{캐릭터}_hair_8`~`_11`) → 60장(3명 × 10종 × 앞·뒤) 잘라 넣음, generated (`specs/hair/cut_sheets.py`). 가이드 G1·G2 6장은 `images/_sheets/hair/guide/`. 3×3 카탈로그(선택)는 아직 없음.
 
 `PROMPTS.md`는 `python3 specs/hair/make_prompts.py`로 `hair.json`에서 다시 만듭니다.
 

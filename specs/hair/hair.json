@@ -1,7 +1,7 @@
 {
  "vector": "hair",
- "version": "1.1",
- "date": "2026-11-29",
+ "version": "1.2",
+ "date": "2026-11-30",
  "applies_to": [
   "haru",
   "sia",
@@ -659,19 +659,19 @@
      "hair_en": "shoulder-length layered wolf cut, choppy feathered layers framing the face, wispy ends at the nape, keeping her two small round buns on top and the ahoge, the navy streak running down the center of the layered bangs",
      "front": "images/hair/haru/H20_wolf_cut_front.png",
      "back": "images/hair/haru/H20_wolf_cut_back.png",
-     "status": "todo"
+     "status": "generated"
     },
     "sia": {
      "hair_en": "shoulder-length layered wolf cut in jet-black hair, choppy feathered layers, side-swept bangs parted on the same side as her canon hair, the two thin face-framing strands kept, silver earrings visible",
      "front": "images/hair/sia/H20_wolf_cut_front.png",
      "back": "images/hair/sia/H20_wolf_cut_back.png",
-     "status": "todo"
+     "status": "generated"
     },
     "moa": {
      "hair_en": "shoulder-length layered wolf cut in ash-beige hair, choppy feathered layers, neat bangs kept, white frilled maid headband and the white ribbon over the left ear kept",
      "front": "images/hair/moa/H20_wolf_cut_front.png",
      "back": "images/hair/moa/H20_wolf_cut_back.png",
-     "status": "todo"
+     "status": "generated"
     }
    },
    "added": "v1.1"
@@ -690,19 +690,19 @@
      "hair_en": "chin-length asymmetric bob, one side slightly longer, keeping her two small round buns on top and the ahoge, the navy streak down the center of the bangs and the center of the back",
      "front": "images/hair/haru/H21_short_bob_front.png",
      "back": "images/hair/haru/H21_short_bob_back.png",
-     "status": "todo"
+     "status": "generated"
     },
     "sia": {
      "hair_en": "chin-length asymmetric bob in jet-black hair, the longer side on the same side her bangs sweep to, silver earrings clearly visible, no headdress",
      "front": "images/hair/sia/H21_short_bob_front.png",
      "back": "images/hair/sia/H21_short_bob_back.png",
-     "status": "todo"
+     "status": "generated"
     },
     "moa": {
      "hair_en": "chin-length asymmetric bob in ash-beige hair, neat bangs, white frilled maid headband and the white ribbon over the left ear kept",
      "front": "images/hair/moa/H21_short_bob_front.png",
      "back": "images/hair/moa/H21_short_bob_back.png",
-     "status": "todo"
+     "status": "generated"
     }
    },
    "added": "v1.1"
@@ -721,19 +721,19 @@
      "hair_en": "loose messy bun low at the nape tied with a lavender scrunchie (her two top buns let down for this style), the navy streak twisting into the low bun, soft strands falling around the face, ahoge kept",
      "front": "images/hair/haru/H22_low_messy_bun_front.png",
      "back": "images/hair/haru/H22_low_messy_bun_back.png",
-     "status": "todo"
+     "status": "generated"
     },
     "sia": {
      "hair_en": "loose messy bun low at the nape tied with a soft gray scrunchie, soft strands falling around the face, silver earrings visible, never white frills",
      "front": "images/hair/sia/H22_low_messy_bun_front.png",
      "back": "images/hair/sia/H22_low_messy_bun_back.png",
-     "status": "todo"
+     "status": "generated"
     },
     "moa": {
      "hair_en": "loose messy bun low at the nape tied with a pink scrunchie, soft strands falling around the face, white frilled maid headband kept",
      "front": "images/hair/moa/H22_low_messy_bun_front.png",
      "back": "images/hair/moa/H22_low_messy_bun_back.png",
-     "status": "todo"
+     "status": "generated"
     }
    },
    "added": "v1.1"
@@ -752,19 +752,19 @@
      "hair_en": "hair swept back off the face, thick rope-twisted sections wrapped around the head like a crown and pinned into a neat twist at the back, no braids, the navy streak running through the twists, ahoge kept",
      "front": "images/hair/haru/H23_twisted_updo_front.png",
      "back": "images/hair/haru/H23_twisted_updo_back.png",
-     "status": "todo"
+     "status": "generated"
     },
     "sia": {
      "hair_en": "hair swept back off the face, thick rope-twisted sections wrapped around the head like a crown and pinned into a neat twist at the back, no braids, silver earrings visible",
      "front": "images/hair/sia/H23_twisted_updo_front.png",
      "back": "images/hair/sia/H23_twisted_updo_back.png",
-     "status": "todo"
+     "status": "generated"
     },
     "moa": {
      "hair_en": "hair swept back off the face, thick rope-twisted sections wrapped around the head like a crown and pinned into a neat twist at the back, no braids, white frilled maid headband kept",
      "front": "images/hair/moa/H23_twisted_updo_front.png",
      "back": "images/hair/moa/H23_twisted_updo_back.png",
-     "status": "todo"
+     "status": "generated"
     }
    },
    "added": "v1.1"
@@ -783,19 +783,19 @@
      "hair_en": "her two top buns replaced by two small high side tails made from the top section, the rest left down long, the navy streak visible in the left tail, navy and lavender hair ties, ahoge kept",
      "front": "images/hair/haru/H24_two_side_up_front.png",
      "back": "images/hair/haru/H24_two_side_up_back.png",
-     "status": "todo"
+     "status": "generated"
     },
     "sia": {
      "hair_en": "two small high side tails made from the top section only with plain charcoal hair ties, the rest left down long, never white frills, never a maid headband",
      "front": "images/hair/sia/H24_two_side_up_front.png",
      "back": "images/hair/sia/H24_two_side_up_back.png",
-     "status": "todo"
+     "status": "generated"
     },
     "moa": {
      "hair_en": "two small high side tails made from the top section only with pink and white ribbons, the rest left down long, white frilled maid headband kept",
      "front": "images/hair/moa/H24_two_side_up_front.png",
      "back": "images/hair/moa/H24_two_side_up_back.png",
-     "status": "todo"
+     "status": "generated"
     }
    },
    "added": "v1.1"
@@ -814,19 +814,19 @@
      "hair_en": "two low twin tails tied just below the ears, tails resting on the chest, the navy streak continuing into the left tail, ahoge kept, her two top buns kept, using navy and lavender hair ties or ribbons",
      "front": "images/hair/haru/H25_low_twin_tails_front.png",
      "back": "images/hair/haru/H25_low_twin_tails_back.png",
-     "status": "todo"
+     "status": "generated"
     },
     "sia": {
      "hair_en": "two low twin tails tied just below the ears, tails resting on the chest, using plain charcoal or soft gray hair ties, a small gray hair clip, or a soft gray ribbon matching her collar bow — never white frills, never a maid headband",
      "front": "images/hair/sia/H25_low_twin_tails_front.png",
      "back": "images/hair/sia/H25_low_twin_tails_back.png",
-     "status": "todo"
+     "status": "generated"
     },
     "moa": {
      "hair_en": "two low twin tails tied just below the ears, tails resting on the chest, white frilled maid headband kept, using pink scrunchies or pink and white ribbons",
      "front": "images/hair/moa/H25_low_twin_tails_front.png",
      "back": "images/hair/moa/H25_low_twin_tails_back.png",
-     "status": "todo"
+     "status": "generated"
     }
    },
    "added": "v1.1"
@@ -845,19 +845,19 @@
      "hair_en": "twin tails tied at mid-height, each tail falling in big loose spiral curls, the navy streak spiraling through the left curl, ahoge kept, using navy and lavender hair ties or ribbons",
      "front": "images/hair/haru/H26_drill_twintails_front.png",
      "back": "images/hair/haru/H26_drill_twintails_back.png",
-     "status": "todo"
+     "status": "generated"
     },
     "sia": {
      "hair_en": "twin tails tied at mid-height, each tail falling in big loose spiral curls, using plain charcoal or soft gray hair ties, a small gray hair clip, or a soft gray ribbon matching her collar bow — never white frills, never a maid headband",
      "front": "images/hair/sia/H26_drill_twintails_front.png",
      "back": "images/hair/sia/H26_drill_twintails_back.png",
-     "status": "todo"
+     "status": "generated"
     },
     "moa": {
      "hair_en": "twin tails tied at mid-height, each tail falling in big loose spiral curls, white frilled maid headband kept, using pink scrunchies or pink and white ribbons",
      "front": "images/hair/moa/H26_drill_twintails_front.png",
      "back": "images/hair/moa/H26_drill_twintails_back.png",
-     "status": "todo"
+     "status": "generated"
     }
    },
    "added": "v1.1"
@@ -876,19 +876,19 @@
      "hair_en": "a thin French braid running across the head from ear to ear like a headband just behind her bangs, her two small buns and the ahoge kept above it, the rest left down long, the navy streak woven into the braid",
      "front": "images/hair/haru/H27_braid_headband_front.png",
      "back": "images/hair/haru/H27_braid_headband_back.png",
-     "status": "todo"
+     "status": "generated"
     },
     "sia": {
      "hair_en": "a thin French braid running across the head from ear to ear like a headband, jet-black hair, the rest left down long, the braid itself is the only hair accessory — never white frills, never a maid headband",
      "front": "images/hair/sia/H27_braid_headband_front.png",
      "back": "images/hair/sia/H27_braid_headband_back.png",
-     "status": "todo"
+     "status": "generated"
     },
     "moa": {
      "hair_en": "a thin French braid running across the head from ear to ear placed just behind her white frilled maid headband, the rest of the ash-beige hair left down long, white ribbon over the left ear kept",
      "front": "images/hair/moa/H27_braid_headband_front.png",
      "back": "images/hair/moa/H27_braid_headband_back.png",
-     "status": "todo"
+     "status": "generated"
     }
    },
    "added": "v1.1"
@@ -907,19 +907,19 @@
      "hair_en": "one loose fishtail braid with a fine herringbone weave, draped over one shoulder, the navy streak woven through the braid, ahoge kept, using navy and lavender hair ties or ribbons",
      "front": "images/hair/haru/H28_fishtail_braid_front.png",
      "back": "images/hair/haru/H28_fishtail_braid_back.png",
-     "status": "todo"
+     "status": "generated"
     },
     "sia": {
      "hair_en": "one loose fishtail braid with a fine herringbone weave, draped over one shoulder, bangs parted on the same side as canon, using plain charcoal or soft gray hair ties, a small gray hair clip, or a soft gray ribbon matching her collar bow — never white frills, never a maid headband",
      "front": "images/hair/sia/H28_fishtail_braid_front.png",
      "back": "images/hair/sia/H28_fishtail_braid_back.png",
-     "status": "todo"
+     "status": "generated"
     },
     "moa": {
      "hair_en": "one loose fishtail braid with a fine herringbone weave, draped over one shoulder, white frilled maid headband kept, using pink scrunchies or pink and white ribbons",
      "front": "images/hair/moa/H28_fishtail_braid_front.png",
      "back": "images/hair/moa/H28_fishtail_braid_back.png",
-     "status": "todo"
+     "status": "generated"
     }
    },
    "added": "v1.1"
@@ -938,19 +938,19 @@
      "hair_en": "one high ponytail tied at the crown just behind her two small round buns, the navy streak running down the middle of the tail, ahoge kept, using navy and lavender hair ties or ribbons",
      "front": "images/hair/haru/H29_high_ponytail_front.png",
      "back": "images/hair/haru/H29_high_ponytail_back.png",
-     "status": "todo"
+     "status": "generated"
     },
     "sia": {
      "hair_en": "one high ponytail tied at the crown, the long jet-black tail swinging down the back, side-swept bangs and the two thin face-framing strands kept, silver earrings visible, using plain charcoal or soft gray hair ties",
      "front": "images/hair/sia/H29_high_ponytail_front.png",
      "back": "images/hair/sia/H29_high_ponytail_back.png",
-     "status": "todo"
+     "status": "generated"
     },
     "moa": {
      "hair_en": "one high ponytail tied at the crown with a pink scrunchie, the long ash-beige tail swinging down the back, white frilled maid headband and the thin white ribbon over the left ear kept",
      "front": "images/hair/moa/H29_high_ponytail_front.png",
      "back": "images/hair/moa/H29_high_ponytail_back.png",
-     "status": "todo"
+     "status": "generated"
     }
    },
    "added": "v1.1"
@@ -1591,7 +1591,7 @@
     "refs/original/haru_sheet.png",
     "images/haru/E13_neutral.png"
    ],
-   "status": "todo"
+   "status": "generated"
   },
   {
    "guide": "haru_hair_guide_G2",
@@ -1610,7 +1610,7 @@
     "refs/original/haru_sheet.png",
     "images/haru/E13_neutral.png"
    ],
-   "status": "todo"
+   "status": "generated"
   },
   {
    "guide": "sia_hair_guide_G1",
@@ -1626,7 +1626,7 @@
     "refs/original/sia_sheet.png",
     "images/sia/E13_neutral.png"
    ],
-   "status": "todo"
+   "status": "generated"
   },
   {
    "guide": "sia_hair_guide_G2",
@@ -1645,7 +1645,7 @@
     "refs/original/sia_sheet.png",
     "images/sia/E13_neutral.png"
    ],
-   "status": "todo"
+   "status": "generated"
   },
   {
    "guide": "moa_hair_guide_G1",
@@ -1661,7 +1661,7 @@
     "refs/original/moa_sheet.png",
     "images/moa/E13_neutral.png"
    ],
-   "status": "todo"
+   "status": "generated"
   },
   {
    "guide": "moa_hair_guide_G2",
@@ -1680,7 +1680,7 @@
     "refs/original/moa_sheet.png",
     "images/moa/E13_neutral.png"
    ],
-   "status": "todo"
+   "status": "generated"
   }
  ],
  "guide_note": "2026-11-30 받은 참고 그림 2장(캐릭터 설정 시트·머리 바꾸기 스케치)에서 배치 방식만 가져왔다. 그림 속 인물·의상·글자·숫자·말풍선은 쓰지 않는다. 원본의 안경과 일자 앞머리는 캐릭터 고정값과 부딪혀 옆 땋은 머리·손으로 넘긴 정본으로 바꿨다."
