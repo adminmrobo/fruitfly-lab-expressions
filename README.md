@@ -228,13 +228,13 @@ git push -u origin main
 - 명세: `specs/gallery_import/README.md` · 목록: `specs/gallery_import/gallery_import.json` (원래 저장소·경로·콘텐츠·생성일·프롬프트 포함)
 - 이미 있는 그림(같은 파일·크기나 배경만 다른 사본·같은 표정 ID)과 가져온 그림끼리의 중복은 빼고 가장 큰 원본만 남겼습니다.
 
-## 캐릭터 설정 시트 (sheets v1.3, 2026-11-30)
+## 캐릭터 설정 시트 (sheets v1.4, 2026-11-30)
 한 식구를 여러 각도·표정·부위·화풍·옷으로 한 장에 모은 기준 그림입니다. 다른 해설에서 캐릭터를 같은 모습으로 다시 그릴 때 첨부합니다. **S1 기본 설정 시트**(전신 5각도·얼굴 5각도·표정 5·머리·이목구비·피부·신체 부위·일상 장면 5 — 하루·시아·모아·박사 × 벡터·3D·실사 코스프레판), **S2 레퍼런스·턴어라운드**(바디샷 4·앞옆뒤 3·표정 4·포즈 2, 여섯 식구), **S3 연대별 화풍 4분할**(80·90·2000·2010년대, 여섯 식구), **S4 외출복 프로필 카드**(창가 거실 + 전신 + 얼굴 인셋), **S5 흑백 만화·컬러 애니 표정 9분할**, **S6 컬러 애니 고운 얼굴·개그 얼굴 9분할**(S4~S6은 사람 모습 네 식구) — 모두 36장.
 - 갤러리 페이지: [sheets.html](https://adminmrobo.github.io/fruitfly-lab-expressions/sheets.html)
 - 그림: `images/sheets/{캐릭터}/SH1_ref_{vector|3d|photo}.webp` · `SH2_turnaround` · `SH3_eras` · `SH4_card` · `SH5_mix9` · `SH6_gag9` (원본 PNG `images/_sheets/sheets/`)
 - 명세: `specs/sheets/README.md` · 설정값: `specs/sheets/sheets.json` · 프롬프트: `specs/sheets/PROMPTS.md` · Genspark 요청문: `specs/sheets/requests/R1~R5`
 - 모든 식구는 20대 성인, 그림 안 글자·이름 없음(구획 이름은 페이지에서 얹음), 교복 느낌·노출 없음, 실사판은 가상의 성인 모델. 참고 양식 그림은 배치·구획만 빌리고 저장소에 넣지 않습니다.
-- 현재 상태: 36장 **generated** (2026-11-30). 재생성 권장 1장(박사 S1 3D판, 꼬마 체형) · 선택 2장(주판봇·초파리 S3, 연대 차이 약함). DB `v1.18`의 `sheet_vector` 탭. 외국어판 6개 언어(`sheets.{en,zh,ja,ru,uz,vi}.html`)와 지식 색인(`kg/pages/sheets.html.*`)이 붙어 있습니다.
+- 현재 상태: 36장 **generated** (2026-11-30). 박사 S1 3D판은 성인 비율로 재생성해 교체, 남은 재생성 선택 2장(주판봇·초파리 S3, 연대 차이 약함). DB `v1.20`의 `sheet_vector` 탭. 외국어판 6개 언어(`sheets.{en,zh,ja,ru,uz,vi}.html`)와 지식 색인(`kg/pages/sheets.html.*`)이 붙어 있습니다.
 
 ## 캐릭터 DB (엑셀, `db/`)
 캐릭터·표정·동작·헤어·3D 벡터를 한 파일로 모은 DB입니다. 벡터가 바뀔 때마다 `db/fruitfly_character_db_v{판}_{날짜}.xlsx`를 **새 파일로 추가**하고, 이전 판은 지우지 않습니다. 판별 변경 내용은 `db/README.md`.

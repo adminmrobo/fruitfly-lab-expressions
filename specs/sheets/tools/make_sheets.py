@@ -6,7 +6,7 @@ import json, os, zipfile
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
 OUT = os.path.join(ROOT, "specs", "sheets")
-VERSION, DATE = "1.3", "2026-11-30"
+VERSION, DATE = "1.4", "2026-11-30"
 BASE_URL = "https://adminmrobo.github.io/fruitfly-lab-expressions/"
 
 NO_TEXT = ("no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, "
@@ -231,7 +231,6 @@ def s6(k):
 
 STATUS = {}  # 그림 반영 상태: id -> (status, note)
 NOTES = {
- "doctor_SH1_ref_3d": "3D판 체형이 성인 비율이 아니라 꼬마에 가까움 — 성인 비율로 재생성 권장",
  "jupanbot_SH3_eras": "네 연대가 거의 같은 화풍 — 연대별 차이가 약함, 재생성 선택",
  "fruitfly_SH3_eras": "네 연대가 거의 같은 화풍 — 연대별 차이가 약함, 재생성 선택",
 }

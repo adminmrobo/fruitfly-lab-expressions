@@ -1,6 +1,6 @@
 {
  "vector": "sheets",
- "version": "1.3",
+ "version": "1.4",
  "date": "2026-11-30",
  "applies_to": [
   "haru",
@@ -386,8 +386,7 @@
    "status": "generated",
    "prompt_en": "Vertical 4:5 character reference sheet on a warm off-white background, organized into rounded rectangular sections with thin brown header bars. Character: the Professor, an adult man in his late twenties with normal adult proportions about seven heads tall, dark charcoal spiky hair with a single white streak at the front and a small low ponytail at the back, very thick bold black eyebrows, teal-framed rectangular glasses, small dark eyes, light peach skin, white lab coat over a black vest, white shirt, black tie, black slacks and black shoes. Top-left: a basic profile card shown as an empty light panel with blank ruled lines. Top-right: five full-body standing views in a row on one shared ground line, same height and scale: front, side, back, front three-quarter, rear three-quarter. Second row left: five head shots: front, 45-degree, side profile, slightly from above, slightly from below. Second row right: five head-and-shoulders expressions: neutral, gentle smile, serious, surprised, troubled. Third row: hair details from front, side and back; close-up crops of the eyes, eyebrows, nose, mouth and ear; two skin swatches of the cheek and the back of the hand. Fourth row: body detail crops of the shoulders, torso, back, legs and hands. Bottom row: five everyday scenes of the same character: relaxing in loungewear on a sofa, a casual outfit outdoors, holding a coffee cup in a cafe, working at a laptop in a bright lab, a travel outfit with a backpack in front of mountains; in these scenes he wears simple everyday clothes in charcoal, white and teal while hair, face and eye color stay unchanged. Style: stylized 3D animated-film character render, soft studio lighting, smooth shading, rounded friendly forms, the same character design translated faithfully into 3D. the same single character in every section, identical face, hair and outfit colors as the reference image, no readable text anywhere, every section title bar, caption tag and name strip is left blank as an empty pale bar, no letters, no words, no numbers, no logo, no watermark",
    "negative_en": "text, letters, words, numbers, captions, labels, name, watermark, logo, signature, school uniform, sailor collar, revealing clothes, cleavage, childlike body, copy of an existing anime character, famous character design, extra fingers, deformed hands, extra limbs, three arms, different person in each section, inconsistent character, off-model, pixel art, flat 2D illustration, photorealistic photo, uncanny realistic skin pores, missing glasses, round glasses, missing white streak, beard, mustache, elderly man, chibi proportions, big head",
-   "original": "images/_sheets/sheets/doctor/SH1_ref_3d.png",
-   "note": "3D판 체형이 성인 비율이 아니라 꼬마에 가까움 — 성인 비율로 재생성 권장"
+   "original": "images/_sheets/sheets/doctor/SH1_ref_3d.png"
   },
   {
    "id": "doctor_SH1_ref_photo",

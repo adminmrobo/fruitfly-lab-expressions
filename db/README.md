@@ -28,3 +28,4 @@
 | v1.17 | 2026-11-30 | [fruitfly_character_db_v1.17_2026-11-30.xlsx](fruitfly_character_db_v1.17_2026-11-30.xlsx) | sheet_vector에 S5 흑백 만화·컬러 애니 표정 9분할 4행 · S6 컬러 애니 고운·개그 표정 9분할 4행 추가(총 36행, planned) |
 | v1.18 | 2026-11-30 | [fruitfly_character_db_v1.18_2026-11-30.xlsx](fruitfly_character_db_v1.18_2026-11-30.xlsx) | 설정 시트 그림 36장 반영(generated) — sheet_vector 메모 열에 재생성 권장 1(박사 S1 3D판) · 선택 2(주판봇·초파리 S3) |
 | v1.19 | 2026-11-30 | [fruitfly_character_db_v1.19_2026-11-30.xlsx](fruitfly_character_db_v1.19_2026-11-30.xlsx) | 헤어스타일 설정 스타일 가이드 — H20~H29 10종 추가: hair_styles 30행, hair_vector 90행(새 30행 generated, 그림 60장), hair_sheets 42행(8~11장·3×3 카탈로그·가이드 G1·G2) |
+| v1.20 | 2026-11-30 | [fruitfly_character_db_v1.20_2026-11-30.xlsx](fruitfly_character_db_v1.20_2026-11-30.xlsx) | 설정 시트 박사 S1 3D판을 성인 비율로 재생성해 교체 (sheet_vector 메모), 남은 재생성 선택 2(주판봇·초파리 S3) |
