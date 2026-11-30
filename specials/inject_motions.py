@@ -38,6 +38,14 @@ for lang, fn in FILES.items():
             q["title"] = PRE[lang] + NAMES[q["id"]][lang]
         planned.append(q)
     d["planned"] = planned
+    have = {x["id"] for x in d["sheets"]}
+    for q in MJ["sheets"]:
+        if q["id"] not in have and q["id"] in NAMES:
+            q = dict(q); q["title"] = PRE[lang] + NAMES[q["id"]][lang]
+            d["sheets"].append(q)
+    # 갤러리 첫 문단의 시트·프레임 수
+    ns, nf = len(d["sheets"]), sum(len(x.get("frames", [])) for x in d["sheets"])
+    h = re.sub(r'(<p class="lede">.*?)</p>', lambda mm: mm.group(1).replace("59", str(ns)).replace("464", str(nf)) + "</p>", h, count=1, flags=re.S)
     h = h[:m.start(2)] + json.dumps(d, ensure_ascii=False) + h[m.end(2):]
     open(p, "w", encoding="utf-8").write(h)
     print(fn, "ok")

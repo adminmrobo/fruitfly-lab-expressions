@@ -882,30 +882,16 @@
     "images/motions/fruitfly/F4_f07.webp",
     "images/motions/fruitfly/F4_f08.webp"
    ],
-   "stand_in": {
-    "sheet": "F1",
-    "frames": [
-     "images/motions/fruitfly/F1_f01.webp",
-     "images/motions/fruitfly/F1_f02.webp",
-     "images/motions/fruitfly/F1_f03.webp",
-     "images/motions/fruitfly/F1_f04.webp",
-     "images/motions/fruitfly/F1_f05.webp",
-     "images/motions/fruitfly/F1_f06.webp",
-     "images/motions/fruitfly/F1_f07.webp",
-     "images/motions/fruitfly/F1_f08.webp"
-    ],
-    "frame_size": [
-     269,
-     273
-    ],
-    "ground_y": 264
-   },
-   "frame_size": null,
+   "frame_size": [
+    274,
+    264
+   ],
+   "ground_y": 256,
    "prompt_sheet": "Pixel art sprite sheet of one original character: anthropomorphic fruit fly researcher, small (about 40% of the doctor's height), black body, big red compound eyes, blue helmet with a gold stripe and pink and blue cables at the back, white lab coat over a black vest, black gloves, transparent wings, side view (3/4 toward the viewer). IMPORTANT: the character faces RIGHT in every frame (looking toward the right edge of the image, the attack reaches to the RIGHT). Do not mirror. Grid 4 columns x 2 rows, aspect ratio 16:9. special: dropout clones, 8 frames, read left to right then top to bottom: buzz the wings, lean forward, dash forward toward the RIGHT low to the ground, keep dashing, a quick flying kick toward the RIGHT with one leg, land, wings flutter, stand. Same face, same proportions, same colors in every frame; only the pose changes. Six limbs total (two arms, four legs) stay visible and consistent. Never mirror the character. 16-bit RPG pixel art sprite sheet, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, full body, same character scale and same ground line in every frame, every frame inside its own equal grid cell with empty margin, nothing crossing cell borders, flat solid plain medium gray background (#9e9e9e) with no gradient, no floor, no shadow, no scenery, no text, no letters, no numbers, no labels, no logo, no watermark, no extra visual effects beyond what is described, no motion lines, no speed lines.",
    "sheet_seq": "buzz the wings, lean forward, dash forward toward the RIGHT low to the ground, keep dashing, a quick flying kick toward the RIGHT with one leg, land, wings flutter, stand",
    "refs": [
     "images/fruitfly/E13_neutral.png",
-    "images/_sheets/motion/F1_fly.png"
+    "images/_sheets/motion/F4_fly.png"
    ]
   },
   {
@@ -957,30 +943,16 @@
     "images/motions/fruitfly/F5_f07.webp",
     "images/motions/fruitfly/F5_f08.webp"
    ],
-   "stand_in": {
-    "sheet": "F2",
-    "frames": [
-     "images/motions/fruitfly/F2_f01.webp",
-     "images/motions/fruitfly/F2_f02.webp",
-     "images/motions/fruitfly/F2_f03.webp",
-     "images/motions/fruitfly/F2_f04.webp",
-     "images/motions/fruitfly/F2_f05.webp",
-     "images/motions/fruitfly/F2_f06.webp",
-     "images/motions/fruitfly/F2_f07.webp",
-     "images/motions/fruitfly/F2_f08.webp"
-    ],
-    "frame_size": [
-     293,
-     261
-    ],
-    "ground_y": 250
-   },
-   "frame_size": null,
+   "frame_size": [
+    303,
+    253
+   ],
+   "ground_y": 248,
    "prompt_sheet": "Pixel art sprite sheet of one original character: anthropomorphic fruit fly researcher, small (about 40% of the doctor's height), black body, big red compound eyes, blue helmet with a gold stripe and pink and blue cables at the back, white lab coat over a black vest, black gloves, transparent wings, side view (3/4 toward the viewer). IMPORTANT: the character faces RIGHT in every frame (looking toward the right edge of the image, the attack reaches to the RIGHT). Do not mirror. Grid 4 columns x 2 rows, aspect ratio 16:9. special: compound-eye cross-validation beam, 8 frames, read left to right then top to bottom: adjust the helmet with one hand, the big red compound eyes start glowing, lean forward toward the RIGHT, eyes glow brightest, hold the pose, glow fades, step back, stand. Same face, same proportions, same colors in every frame; only the pose changes. Six limbs total (two arms, four legs) stay visible and consistent. Never mirror the character. 16-bit RPG pixel art sprite sheet, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, full body, same character scale and same ground line in every frame, every frame inside its own equal grid cell with empty margin, nothing crossing cell borders, flat solid plain medium gray background (#9e9e9e) with no gradient, no floor, no shadow, no scenery, no text, no letters, no numbers, no labels, no logo, no watermark, no extra visual effects beyond what is described, no motion lines, no speed lines.",
    "sheet_seq": "adjust the helmet with one hand, the big red compound eyes start glowing, lean forward toward the RIGHT, eyes glow brightest, hold the pose, glow fades, step back, stand",
    "refs": [
     "images/fruitfly/E13_neutral.png",
-    "images/_sheets/motion/F2_fly.png"
+    "images/_sheets/motion/F5_fly.png"
    ]
   },
   {
@@ -1031,30 +1003,16 @@
     "images/motions/fruitfly/F6_f07.webp",
     "images/motions/fruitfly/F6_f08.webp"
    ],
-   "stand_in": {
-    "sheet": "F3",
-    "frames": [
-     "images/motions/fruitfly/F3_f01.webp",
-     "images/motions/fruitfly/F3_f02.webp",
-     "images/motions/fruitfly/F3_f03.webp",
-     "images/motions/fruitfly/F3_f04.webp",
-     "images/motions/fruitfly/F3_f05.webp",
-     "images/motions/fruitfly/F3_f06.webp",
-     "images/motions/fruitfly/F3_f07.webp",
-     "images/motions/fruitfly/F3_f08.webp"
-    ],
-    "frame_size": [
-     255,
-     238
-    ],
-    "ground_y": 231
-   },
-   "frame_size": null,
+   "frame_size": [
+    281,
+    299
+   ],
+   "ground_y": 288,
    "prompt_sheet": "Pixel art sprite sheet of one original character: anthropomorphic fruit fly researcher, small (about 40% of the doctor's height), black body, big red compound eyes, blue helmet with a gold stripe and pink and blue cables at the back, white lab coat over a black vest, black gloves, transparent wings, side view (3/4 toward the viewer). IMPORTANT: the character faces RIGHT in every frame (looking toward the right edge of the image, the attack reaches to the RIGHT). Do not mirror. Grid 4 columns x 2 rows, aspect ratio 16:9. special: hypothesis-test dive, 8 frames, read left to right then top to bottom: crouch, fly straight up with fast wings, hover high looking down, start a diagonal dive toward the RIGHT feet first, dive kick toward the RIGHT, land, wings fold, stand. Same face, same proportions, same colors in every frame; only the pose changes. Six limbs total (two arms, four legs) stay visible and consistent. Never mirror the character. 16-bit RPG pixel art sprite sheet, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, full body, same character scale and same ground line in every frame, every frame inside its own equal grid cell with empty margin, nothing crossing cell borders, flat solid plain medium gray background (#9e9e9e) with no gradient, no floor, no shadow, no scenery, no text, no letters, no numbers, no labels, no logo, no watermark, no extra visual effects beyond what is described, no motion lines, no speed lines.",
    "sheet_seq": "crouch, fly straight up with fast wings, hover high looking down, start a diagonal dive toward the RIGHT feet first, dive kick toward the RIGHT, land, wings fold, stand",
    "refs": [
     "images/fruitfly/E13_neutral.png",
-    "images/_sheets/motion/F3_fly.png"
+    "images/_sheets/motion/F6_fly.png"
    ]
   },
   {
@@ -1104,30 +1062,16 @@
     "images/motions/jupanbot/R3_f07.webp",
     "images/motions/jupanbot/R3_f08.webp"
    ],
-   "stand_in": {
-    "sheet": "R1",
-    "frames": [
-     "images/motions/jupanbot/R1_f01.webp",
-     "images/motions/jupanbot/R1_f02.webp",
-     "images/motions/jupanbot/R1_f03.webp",
-     "images/motions/jupanbot/R1_f04.webp",
-     "images/motions/jupanbot/R1_f05.webp",
-     "images/motions/jupanbot/R1_f06.webp",
-     "images/motions/jupanbot/R1_f07.webp",
-     "images/motions/jupanbot/R1_f08.webp"
-    ],
-    "frame_size": [
-     291,
-     351
-    ],
-    "ground_y": 327
-   },
-   "frame_size": null,
+   "frame_size": [
+    273,
+    305
+   ],
+   "ground_y": 300,
    "prompt_sheet": "Pixel art sprite sheet of one original character: boxy beige retro CRT-monitor robot (about 70% of the doctor's height), dark green screen face with mint pixel eyes and mouth, short antenna topped with a red-brown abacus bead, gray segmented arms, two small tank treads, holding a wooden abacus, side view (3/4 toward the viewer). IMPORTANT: the character faces LEFT in every frame (looking toward the left edge of the image, the attack reaches to the LEFT). Do not mirror. Grid 4 columns x 2 rows, aspect ratio 16:9. special: abacus mini-batch volley, 8 frames, read left to right then top to bottom: raise the wooden abacus, aim it toward the LEFT, flick beads toward the LEFT with one hand, flick again, flick again, the screen face grinning, lower the abacus, idle. Same face, same proportions, same colors in every frame; only the pose changes. No round white head, no yellow eyes, no ball antenna, no chest lights, no floating, no gold coins. Never mirror the character. 16-bit RPG pixel art sprite sheet, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, full body, same character scale and same ground line in every frame, every frame inside its own equal grid cell with empty margin, nothing crossing cell borders, flat solid plain medium gray background (#9e9e9e) with no gradient, no floor, no shadow, no scenery, no text, no letters, no numbers, no labels, no logo, no watermark, no extra visual effects beyond what is described, no motion lines, no speed lines.",
    "sheet_seq": "raise the wooden abacus, aim it toward the LEFT, flick beads toward the LEFT with one hand, flick again, flick again, the screen face grinning, lower the abacus, idle",
    "refs": [
     "images/jupanbot/E13_neutral.png",
-    "images/_sheets/motion/R1_robo.png"
+    "images/_sheets/motion/R3_robo.png"
    ]
   },
   {
@@ -1177,30 +1121,16 @@
     "images/motions/jupanbot/R4_f07.webp",
     "images/motions/jupanbot/R4_f08.webp"
    ],
-   "stand_in": {
-    "sheet": "R1",
-    "frames": [
-     "images/motions/jupanbot/R1_f01.webp",
-     "images/motions/jupanbot/R1_f02.webp",
-     "images/motions/jupanbot/R1_f03.webp",
-     "images/motions/jupanbot/R1_f04.webp",
-     "images/motions/jupanbot/R1_f05.webp",
-     "images/motions/jupanbot/R1_f06.webp",
-     "images/motions/jupanbot/R1_f07.webp",
-     "images/motions/jupanbot/R1_f08.webp"
-    ],
-    "frame_size": [
-     291,
-     351
-    ],
-    "ground_y": 327
-   },
-   "frame_size": null,
+   "frame_size": [
+    296,
+    308
+   ],
+   "ground_y": 300,
    "prompt_sheet": "Pixel art sprite sheet of one original character: boxy beige retro CRT-monitor robot (about 70% of the doctor's height), dark green screen face with mint pixel eyes and mouth, short antenna topped with a red-brown abacus bead, gray segmented arms, two small tank treads, holding a wooden abacus, side view (3/4 toward the viewer). IMPORTANT: the character faces LEFT in every frame (looking toward the left edge of the image, the attack reaches to the LEFT). Do not mirror. Grid 4 columns x 2 rows, aspect ratio 16:9. special: overfit tread rush, 8 frames, read left to right then top to bottom: rev the tank treads in place, lean forward toward the LEFT, charge toward the LEFT, keep charging, ram forward toward the LEFT, skid, wobble, recover. Same face, same proportions, same colors in every frame; only the pose changes. No round white head, no yellow eyes, no ball antenna, no chest lights, no floating, no gold coins. Never mirror the character. 16-bit RPG pixel art sprite sheet, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, full body, same character scale and same ground line in every frame, every frame inside its own equal grid cell with empty margin, nothing crossing cell borders, flat solid plain medium gray background (#9e9e9e) with no gradient, no floor, no shadow, no scenery, no text, no letters, no numbers, no labels, no logo, no watermark, no extra visual effects beyond what is described, no motion lines, no speed lines.",
    "sheet_seq": "rev the tank treads in place, lean forward toward the LEFT, charge toward the LEFT, keep charging, ram forward toward the LEFT, skid, wobble, recover",
    "refs": [
     "images/jupanbot/E13_neutral.png",
-    "images/_sheets/motion/R1_robo.png"
+    "images/_sheets/motion/R4_robo.png"
    ]
   },
   {
@@ -1249,30 +1179,16 @@
     "images/motions/jupanbot/R5_f07.webp",
     "images/motions/jupanbot/R5_f08.webp"
    ],
-   "stand_in": {
-    "sheet": "R2",
-    "frames": [
-     "images/motions/jupanbot/R2_f01.webp",
-     "images/motions/jupanbot/R2_f02.webp",
-     "images/motions/jupanbot/R2_f03.webp",
-     "images/motions/jupanbot/R2_f04.webp",
-     "images/motions/jupanbot/R2_f05.webp",
-     "images/motions/jupanbot/R2_f06.webp",
-     "images/motions/jupanbot/R2_f07.webp",
-     "images/motions/jupanbot/R2_f08.webp"
-    ],
-    "frame_size": [
-     202,
-     260
-    ],
-    "ground_y": 238
-   },
-   "frame_size": null,
+   "frame_size": [
+    293,
+    321
+   ],
+   "ground_y": 316,
    "prompt_sheet": "Pixel art sprite sheet of one original character: boxy beige retro CRT-monitor robot (about 70% of the doctor's height), dark green screen face with mint pixel eyes and mouth, short antenna topped with a red-brown abacus bead, gray segmented arms, two small tank treads, holding a wooden abacus, side view (3/4 toward the viewer). IMPORTANT: the character faces LEFT in every frame (looking toward the left edge of the image, the attack reaches to the LEFT). Do not mirror. Grid 4 columns x 2 rows, aspect ratio 16:9. special: antenna bolt of 100% certainty, 8 frames, read left to right then top to bottom: raise both arms, the antenna bead glows, lean back proudly, arms high, lightning pose with the antenna, screen face proud, screen face dizzy, recover. Same face, same proportions, same colors in every frame; only the pose changes. No round white head, no yellow eyes, no ball antenna, no chest lights, no floating, no gold coins. Never mirror the character. 16-bit RPG pixel art sprite sheet, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, full body, same character scale and same ground line in every frame, every frame inside its own equal grid cell with empty margin, nothing crossing cell borders, flat solid plain medium gray background (#9e9e9e) with no gradient, no floor, no shadow, no scenery, no text, no letters, no numbers, no labels, no logo, no watermark, no extra visual effects beyond what is described, no motion lines, no speed lines.",
    "sheet_seq": "raise both arms, the antenna bead glows, lean back proudly, arms high, lightning pose with the antenna, screen face proud, screen face dizzy, recover",
    "refs": [
     "images/jupanbot/E13_neutral.png",
-    "images/_sheets/motion/R2_robo.png"
+    "images/_sheets/motion/R5_robo.png"
    ]
   }
  ]

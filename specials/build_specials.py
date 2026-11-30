@@ -208,7 +208,14 @@ for m in MOVES:
     o["facing"] = face
     o["showcase"] = f"images/specials/{who}/{m['id']}_showcase.webp"
     o["prompt_showcase"] = showcase_prompt(m)
-    if m.get("new"):
+    if m.get("new") and m["id"] in SHEETS:
+        # 새 시트가 들어온 뒤: 기존 시트처럼 쓴다
+        o["sheet"] = m["id"]
+        fr, sz, gy = frames_of(m["id"], who)
+        o["frames"], o["frame_size"], o["ground_y"] = fr, sz, gy
+        o["prompt_sheet"] = sheet_prompt(m)
+        o["sheet_seq"] = m["sheet_seq"]
+    elif m.get("new"):
         o["sheet"] = m["id"]
         o["frames"] = [f"images/motions/{who}/{m['id']}_f{i:02d}.webp" for i in range(1, 9)]
         si, sz, gy = frames_of(m["stand_in"], who)
@@ -220,7 +227,7 @@ for m in MOVES:
         o["sheet"] = m["id"]
         fr, sz, gy = frames_of(m["id"], who)
         o["frames"], o["frame_size"], o["ground_y"] = fr, sz, gy
-    o["refs"] = [f"images/{who}/E13_neutral.png", f"images/_sheets/motion/{(m.get('stand_in') or m['id'])}_{ABBR[who]}.png"]
+    o["refs"] = [f"images/{who}/E13_neutral.png", f"images/_sheets/motion/{(m['id'] if m['id'] in SHEETS else (m.get('stand_in') or m['id']))}_{ABBR[who]}.png"]
     out_moves.append(o)
 
 DATA = {"version": "1.0", "date": "2026-11-30", "langs": LANGS, "order": ORDER, "chars": CHARS, "moves": out_moves}
@@ -264,7 +271,7 @@ head = """# 필살기 쇼케이스 · Genspark 이미지 프롬프트 (v1.0, 202
 """
 lines = [head, "## 한눈에 보기\n", "| ID | 캐릭터 | 필살기 | 커맨드 | 보는 쪽 | 필살기 화면 | 동적 화면 프레임 |", "|---|---|---|---|---|---|---|"]
 for o, m in zip(out_moves, MOVES):
-    fr = f"{o['id']} 새 시트 필요" if m.get("new") else f"{o['id']} 기존"
+    fr = f"{o['id']} 새 시트 (1.3)" if m.get("new") else f"{o['id']} 기존"
     lines.append(f"| {o['id']} | {CHARS[o['who']]['name']['ko']} | {o['name']['ko']} | {cmd_ko(m)} | {FACE_KO[o['facing']]} | 만들기 | {fr} |")
 lines.append("")
 
@@ -296,7 +303,7 @@ open(os.path.join(ROOT, "specs/specials/PROMPTS_specials.md"), "w", encoding="ut
 # 3) motions.json planned (초파리·주판봇 새 시트)
 planned = [p for p in M.get("planned", []) if p.get("id") not in {o["id"] for o in out_moves}]
 for o, m in zip(out_moves, MOVES):
-    if not m.get("new"):
+    if not m.get("new") or m["id"] in SHEETS:
         continue
     key = {"fruitfly": "fly", "jupanbot": "robo"}[o["who"]]
     planned.append({"since": "1.3", "id": o["id"], "who": o["who"], "key": f"{key}_fight_{o['id'].lower()}",

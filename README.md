@@ -97,7 +97,7 @@
 캐릭터 6명 × 필살기 3개 = **18개**. 동작 갤러리 [`motions.html#special`](motions.html#special) 맨 위에서 캐릭터를 골라 봅니다. 필살기마다 **필살기 화면**(한 장에 핵심 자세·궤적·충격 효과, 커맨드는 코드로 얹음)과 **동적 화면**(프레임 8장을 궤적 따라 움직이며 잔상·충격 효과)을 나란히 보여 줍니다. 랩타운 3층 추가수련실도 같은 엔진을 씁니다.
 
 - 필살기 화면 그림: Genspark로 만들어 `images/specials/{캐릭터}/{ID}_showcase.webp`(1600×900)로 넣으면 페이지가 자동으로 바꿔 보여 줍니다. 그림이 없으면 프레임으로 합성한 임시 화면이 나옵니다.
-- 초파리(F4~F6)·주판봇(R3~R5)은 필살기 동작 시트가 새로 필요합니다. 시트가 들어오기 전까지 동적 화면은 F1~F3·R1~R2 프레임으로 임시 재생합니다.
+- 18개 필살기 화면 그림이 모두 들어왔습니다(1360×768). 초파리 F4~F6·주판봇 R3~R5 필살기 동작 시트도 새로 만들어 프레임 48장으로 잘랐습니다(`specials/cut_sheet.py`). 동작 라이브러리는 시트 65장·프레임 512장이 되었습니다.
 - 프롬프트: [`specs/specials/PROMPTS_specials.md`](specs/specials/PROMPTS_specials.md) · Genspark 대화별 요청문: [`specs/specials/requests/`](specs/specials/requests/) · 명세: [`specs/specials/README.md`](specs/specials/README.md)
 
 ## 동작·의상 라이브러리 (motion v1.1, 2026-11-08)
