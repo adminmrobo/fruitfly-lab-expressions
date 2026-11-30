@@ -7,7 +7,7 @@
 specials/build_specials.py        데이터 원본(이름 7개 언어·커맨드·궤적·효과·프롬프트) → 아래 파일을 만든다
 specials/specials-data.js         엔진이 읽는 데이터 (손으로 고치지 말 것)
 specials/specials.js              엔진: SPX.mount(요소, {base, lang, who, chips})
-specials/cut_sheet.py             4×2 시트 → 투명 배경 프레임 8장 (칸 기준 위치 보존, frame_size·ground_y 출력)
+specials/cut_sheet.py             4×2 시트 → 투명 배경 프레임 8장 (구역 기준 위치 보존, frame_size·ground_y 출력)
 specials/inject_motions.py        motions*.html 7개 언어판에 쇼케이스·planned 시트를 넣는다
 specs/specials/specials.json      같은 데이터, 사람이 보는 명세
 specs/specials/PROMPTS_specials.md  Genspark 프롬프트 전체

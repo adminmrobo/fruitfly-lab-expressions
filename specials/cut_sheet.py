@@ -40,7 +40,7 @@ for r in range(2):
                     alpha[fg == i] = 0
         rgba = np.dstack([cell.astype(np.uint8), alpha])
         cells.append(rgba)
-# 같은 크기로 맞추기(칸 크기가 1px씩 다를 수 있음)
+# 같은 크기로 맞추기(구역 크기가 1px씩 다를 수 있음)
 h = min(c.shape[0] for c in cells); w = min(c.shape[1] for c in cells)
 cells = [c[:h, :w] for c in cells]
 ys, xs = [], []
