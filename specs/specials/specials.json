@@ -1,0 +1,1279 @@
+{
+ "version": "1.0",
+ "date": "2026-11-30",
+ "langs": [
+  "ko",
+  "en",
+  "zh",
+  "ja",
+  "uz",
+  "ru",
+  "vi"
+ ],
+ "order": [
+  "doctor",
+  "haru",
+  "sia",
+  "moa",
+  "fruitfly",
+  "jupanbot"
+ ],
+ "chars": {
+  "doctor": {
+   "name": {
+    "ko": "박사",
+    "en": "Doctor",
+    "zh": "博士",
+    "ja": "博士",
+    "uz": "Doktor",
+    "ru": "Доктор",
+    "vi": "Tiến sĩ"
+   },
+   "color": "#7b5cff",
+   "facing": "right",
+   "scale": 1.0,
+   "role": {
+    "ko": "해설·사회",
+    "en": "Narrator · host",
+    "zh": "解说·主持",
+    "ja": "解説・司会",
+    "uz": "Izohlovchi · boshlovchi",
+    "ru": "Комментатор · ведущий",
+    "vi": "Bình luận · dẫn chương trình"
+   }
+  },
+  "haru": {
+   "name": {
+    "ko": "하루",
+    "en": "Haru",
+    "zh": "小春",
+    "ja": "ハル",
+    "uz": "Haru",
+    "ru": "Хару",
+    "vi": "Haru"
+   },
+   "color": "#ff6fa8",
+   "facing": "left",
+   "scale": 0.95,
+   "role": {
+    "ko": "조수",
+    "en": "Assistant",
+    "zh": "助手",
+    "ja": "助手",
+    "uz": "Yordamchi",
+    "ru": "Ассистент",
+    "vi": "Trợ lý"
+   }
+  },
+  "sia": {
+   "name": {
+    "ko": "시아",
+    "en": "Sia",
+    "zh": "Sia",
+    "ja": "シア",
+    "uz": "Sia",
+    "ru": "Сия",
+    "vi": "Sia"
+   },
+   "color": "#3fc8c0",
+   "facing": "right",
+   "scale": 0.93,
+   "role": {
+    "ko": "메이드 인턴",
+    "en": "Maid intern",
+    "zh": "女仆实习生",
+    "ja": "メイド・インターン",
+    "uz": "Xizmatchi amaliyotchi",
+    "ru": "Стажёр-горничная",
+    "vi": "Thực tập sinh hầu gái"
+   }
+  },
+  "moa": {
+   "name": {
+    "ko": "모아",
+    "en": "Moa",
+    "zh": "Moa",
+    "ja": "モア",
+    "uz": "Moa",
+    "ru": "Моа",
+    "vi": "Moa"
+   },
+   "color": "#ffb02e",
+   "facing": "left",
+   "scale": 0.88,
+   "role": {
+    "ko": "메이드 인턴",
+    "en": "Maid intern",
+    "zh": "女仆实习生",
+    "ja": "メイド・インターン",
+    "uz": "Xizmatchi amaliyotchi",
+    "ru": "Стажёр-горничная",
+    "vi": "Thực tập sinh hầu gái"
+   }
+  },
+  "fruitfly": {
+   "name": {
+    "ko": "초파리",
+    "en": "Fruit Fly",
+    "zh": "果蝇",
+    "ja": "ショウジョウバエ",
+    "uz": "Meva pashshasi",
+    "ru": "Дрозофила",
+    "vi": "Ruồi giấm"
+   },
+   "color": "#e84a5f",
+   "facing": "right",
+   "scale": 0.62,
+   "role": {
+    "ko": "연구원 · 의심",
+    "en": "Researcher · doubt",
+    "zh": "研究员 · 怀疑",
+    "ja": "研究員・疑い",
+    "uz": "Tadqiqotchi · shubha",
+    "ru": "Исследователь · сомнение",
+    "vi": "Nhà nghiên cứu · hoài nghi"
+   }
+  },
+  "jupanbot": {
+   "name": {
+    "ko": "주판봇",
+    "en": "AbaBot",
+    "zh": "算盘机器人",
+    "ja": "そろばんボット",
+    "uz": "AbaBot",
+    "ru": "Абабот",
+    "vi": "AbaBot"
+   },
+   "color": "#2fbf8f",
+   "facing": "left",
+   "scale": 0.82,
+   "role": {
+    "ko": "로봇 · 확신",
+    "en": "Robot · certainty",
+    "zh": "机器人 · 确信",
+    "ja": "ロボット・確信",
+    "uz": "Robot · ishonch",
+    "ru": "Робот · уверенность",
+    "vi": "Robot · chắc chắn"
+   }
+  }
+ },
+ "moves": [
+  {
+   "id": "D5",
+   "who": "doctor",
+   "cmd": [
+    "d",
+    "df",
+    "f"
+   ],
+   "btn": "HP",
+   "path": "step",
+   "hit": 4,
+   "keys": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "fx": "flame",
+   "color": "#9b6cff",
+   "name": {
+    "ko": "특이값 분해 참",
+    "en": "Singular Value Chop",
+    "zh": "奇异值分解手刀",
+    "ja": "特異値分解チョップ",
+    "uz": "Singulyar qiymat zarbasi",
+    "ru": "Удар сингулярного разложения",
+    "vi": "Chặt phân rã giá trị kỳ dị"
+   },
+   "desc": {
+    "ko": "보라 불꽃을 모아 한 번에 내리친다. 큰 줄기만 남기고 잘라 내는 특이값 분해처럼.",
+    "en": "Gathers a purple flame and chops once, keeping only the main parts like a singular value decomposition."
+   },
+   "rep": false,
+   "facing": "right",
+   "showcase": "images/specials/doctor/D5_showcase.webp",
+   "prompt_showcase": "Pixel art special-move showcase illustration of one original character: chibi scientist (big head, about 2.5 heads tall), thin teal rectangular glasses, spiky black hair with one white streak, small ponytail at the back, white lab coat over black vest and tie, dark trousers, brown shoes. One single wide image, not a sprite sheet and not a grid, aspect ratio 16:9. The same character appears 4 times as a time-lapse of one special move (Singular Value Chop): gathering a purple flame in the right hand, raising the open hand high, stepping in, chopping straight down with the open hand, holding the finished pose. The poses are spread from the lower left toward the right, slightly overlapping like a motion sequence, each later pose a little more dynamic. IMPORTANT: the character faces RIGHT in every pose (the attacking hand, leg or prop reaches to the RIGHT). Do not mirror. Between the poses: soft curved motion trails and speed swooshes in the character's colors. Effect: a big purple and white star-shaped impact burst in front of the final chop, with small pixel sparks flying out. Background: plain warm beige paper texture (#e8dcc4), soft round ground shadows only under poses that touch the ground. Leave the top-left quarter of the image completely empty (a command input will be added there later by code). Same face, same proportions, same colors in every pose; only the pose changes. Keep the white hair streak on the same side in every frame. Never mirror the character. 16-bit RPG pixel art, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, bright saturated effect colors with a few white highlight pixels, no text, no letters, no numbers, no arrows, no symbols, no labels, no signature, no watermark, no logo, no other characters, no audience, no scenery.",
+   "sheet": "D5",
+   "frames": [
+    "images/motions/doctor/D5_f01.webp",
+    "images/motions/doctor/D5_f02.webp",
+    "images/motions/doctor/D5_f03.webp",
+    "images/motions/doctor/D5_f04.webp",
+    "images/motions/doctor/D5_f05.webp",
+    "images/motions/doctor/D5_f06.webp",
+    "images/motions/doctor/D5_f07.webp",
+    "images/motions/doctor/D5_f08.webp"
+   ],
+   "frame_size": [
+    283,
+    287
+   ],
+   "ground_y": 272,
+   "refs": [
+    "images/doctor/E13_neutral.png",
+    "images/_sheets/motion/D5_doc.png"
+   ]
+  },
+  {
+   "id": "D6",
+   "who": "doctor",
+   "cmd": [
+    "b*",
+    "f"
+   ],
+   "btn": "HP",
+   "path": "projectile",
+   "hit": 4,
+   "keys": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "fx": "wave",
+   "color": "#5ab8ff",
+   "name": {
+    "ko": "브로드캐스트 웨이브",
+    "en": "Broadcast Wave",
+    "zh": "广播波",
+    "ja": "ブロードキャスト・ウェーブ",
+    "uz": "Broadcast to'lqini",
+    "ru": "Волна бродкастинга",
+    "vi": "Sóng broadcast"
+   },
+   "desc": {
+    "ko": "작은 손바닥 기운이 넓게 퍼지는 파동이 된다. 작은 배열이 큰 배열로 퍼지는 브로드캐스팅처럼.",
+    "en": "A small palm blast spreads into a wide wave, like broadcasting a small array across a big one."
+   },
+   "rep": false,
+   "facing": "right",
+   "showcase": "images/specials/doctor/D6_showcase.webp",
+   "prompt_showcase": "Pixel art special-move showcase illustration of one original character: chibi scientist (big head, about 2.5 heads tall), thin teal rectangular glasses, spiky black hair with one white streak, small ponytail at the back, white lab coat over black vest and tie, dark trousers, brown shoes. One single wide image, not a sprite sheet and not a grid, aspect ratio 16:9. The same character appears 4 times as a time-lapse of one special move (Broadcast Wave): crouching to gather energy, pushing both palms forward, releasing the blast, holding both palms out. The poses are spread from the lower left toward the right, slightly overlapping like a motion sequence, each later pose a little more dynamic. IMPORTANT: the character faces RIGHT in every pose (the attacking hand, leg or prop reaches to the RIGHT). Do not mirror. Between the poses: soft curved motion trails and speed swooshes in the character's colors. Effect: three widening sky-blue arc waves flying forward from the palms, the farthest one breaking into a light blue burst. Background: plain warm beige paper texture (#e8dcc4), soft round ground shadows only under poses that touch the ground. Leave the top-left quarter of the image completely empty (a command input will be added there later by code). Same face, same proportions, same colors in every pose; only the pose changes. Keep the white hair streak on the same side in every frame. Never mirror the character. 16-bit RPG pixel art, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, bright saturated effect colors with a few white highlight pixels, no text, no letters, no numbers, no arrows, no symbols, no labels, no signature, no watermark, no logo, no other characters, no audience, no scenery.",
+   "sheet": "D6",
+   "frames": [
+    "images/motions/doctor/D6_f01.webp",
+    "images/motions/doctor/D6_f02.webp",
+    "images/motions/doctor/D6_f03.webp",
+    "images/motions/doctor/D6_f04.webp",
+    "images/motions/doctor/D6_f05.webp",
+    "images/motions/doctor/D6_f06.webp",
+    "images/motions/doctor/D6_f07.webp",
+    "images/motions/doctor/D6_f08.webp"
+   ],
+   "frame_size": [
+    295,
+    318
+   ],
+   "ground_y": 301,
+   "refs": [
+    "images/doctor/E13_neutral.png",
+    "images/_sheets/motion/D6_doc.png"
+   ]
+  },
+  {
+   "id": "D7",
+   "who": "doctor",
+   "cmd": [
+    "d",
+    "db",
+    "b"
+   ],
+   "btn": "LP",
+   "path": "counter",
+   "hit": 5,
+   "keys": [
+    2,
+    4,
+    5,
+    7
+   ],
+   "fx": "gold",
+   "color": "#ffc34d",
+   "name": {
+    "ko": "역전파 카운터",
+    "en": "Backprop Counter",
+    "zh": "反向传播反击",
+    "ja": "逆伝播カウンター",
+    "uz": "Teskari tarqalish qarshi zarbasi",
+    "ru": "Контрудар обратного распространения",
+    "vi": "Phản đòn lan truyền ngược"
+   },
+   "desc": {
+    "ko": "맞은 만큼 거꾸로 되돌려 준다. 오차를 뒤로 보내 고치는 역전파처럼.",
+    "en": "Sends the hit back the way it came, like backpropagation sending the error backward."
+   },
+   "rep": false,
+   "facing": "right",
+   "showcase": "images/specials/doctor/D7_showcase.webp",
+   "prompt_showcase": "Pixel art special-move showcase illustration of one original character: chibi scientist (big head, about 2.5 heads tall), thin teal rectangular glasses, spiky black hair with one white streak, small ponytail at the back, white lab coat over black vest and tie, dark trousers, brown shoes. One single wide image, not a sprite sheet and not a grid, aspect ratio 16:9. The same character appears 4 times as a time-lapse of one special move (Backprop Counter): guarding with crossed arms, sliding one step back, a golden glow flashing on the arms, lunging forward with a straight counter punch. The poses are spread from the lower left toward the right, slightly overlapping like a motion sequence, each later pose a little more dynamic. IMPORTANT: the character faces RIGHT in every pose (the attacking hand, leg or prop reaches to the RIGHT). Do not mirror. Between the poses: soft curved motion trails and speed swooshes in the character's colors. Effect: a golden ring-shaped shockwave and a gold star burst at the fist. Background: plain warm beige paper texture (#e8dcc4), soft round ground shadows only under poses that touch the ground. Leave the top-left quarter of the image completely empty (a command input will be added there later by code). Same face, same proportions, same colors in every pose; only the pose changes. Keep the white hair streak on the same side in every frame. Never mirror the character. 16-bit RPG pixel art, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, bright saturated effect colors with a few white highlight pixels, no text, no letters, no numbers, no arrows, no symbols, no labels, no signature, no watermark, no logo, no other characters, no audience, no scenery.",
+   "sheet": "D7",
+   "frames": [
+    "images/motions/doctor/D7_f01.webp",
+    "images/motions/doctor/D7_f02.webp",
+    "images/motions/doctor/D7_f03.webp",
+    "images/motions/doctor/D7_f04.webp",
+    "images/motions/doctor/D7_f05.webp",
+    "images/motions/doctor/D7_f06.webp",
+    "images/motions/doctor/D7_f07.webp",
+    "images/motions/doctor/D7_f08.webp"
+   ],
+   "frame_size": [
+    267,
+    326
+   ],
+   "ground_y": 313,
+   "refs": [
+    "images/doctor/E13_neutral.png",
+    "images/_sheets/motion/D7_doc.png"
+   ]
+  },
+  {
+   "id": "A5",
+   "who": "haru",
+   "cmd": [],
+   "btn": "LP",
+   "path": "barrage",
+   "hit": 3,
+   "keys": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "fx": "dust",
+   "color": "#ff6fa8",
+   "name": {
+    "ko": "원-핫 연타",
+    "en": "One-Hot Barrage",
+    "zh": "独热连打",
+    "ja": "ワンホット連打",
+    "uz": "One-hot ketma-ket zarbasi",
+    "ru": "Шквал one-hot",
+    "vi": "Liên hoàn one-hot"
+   },
+   "desc": {
+    "ko": "한 번에 주먹 하나만 앞으로. 한 자리만 1인 원-핫 인코딩처럼.",
+    "en": "Only one fist forward at a time, like one-hot encoding with a single 1."
+   },
+   "rep": true,
+   "facing": "left",
+   "showcase": "images/specials/haru/A5_showcase.webp",
+   "prompt_showcase": "Pixel art special-move showcase illustration of one original character: chibi girl researcher (big head, about 2.5 heads tall, slightly shorter than the doctor), long pink hair with two round buns and a navy streak, blue eyes, white lab coat over lavender hoodie, blue jeans, white sneakers. One single wide image, not a sprite sheet and not a grid, aspect ratio 16:9. The same character appears 4 times as a time-lapse of one special move (One-Hot Barrage): stepping in, rapid alternating straight punches with one fist forward at a time, the final punch fully extended. The poses are spread from the lower right toward the left, slightly overlapping like a motion sequence, each later pose a little more dynamic. IMPORTANT: the character faces LEFT in every pose (the attacking hand, leg or prop reaches to the LEFT). Do not mirror. Between the poses: soft curved motion trails and speed swooshes in the character's colors. Effect: many small pink star-shaped hit sparks in a row in front of the fists, the last one bigger. Background: plain warm beige paper texture (#e8dcc4), soft round ground shadows only under poses that touch the ground. Leave the top-right quarter of the image completely empty (a command input will be added there later by code). Same face, same proportions, same colors in every pose; only the pose changes. Keep the navy hair streak on the same side in every frame. Never mirror the character. 16-bit RPG pixel art, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, bright saturated effect colors with a few white highlight pixels, no text, no letters, no numbers, no arrows, no symbols, no labels, no signature, no watermark, no logo, no other characters, no audience, no scenery.",
+   "sheet": "A5",
+   "frames": [
+    "images/motions/haru/A5_f01.webp",
+    "images/motions/haru/A5_f02.webp",
+    "images/motions/haru/A5_f03.webp",
+    "images/motions/haru/A5_f04.webp",
+    "images/motions/haru/A5_f05.webp",
+    "images/motions/haru/A5_f06.webp",
+    "images/motions/haru/A5_f07.webp",
+    "images/motions/haru/A5_f08.webp"
+   ],
+   "frame_size": [
+    229,
+    297
+   ],
+   "ground_y": 292,
+   "refs": [
+    "images/haru/E13_neutral.png",
+    "images/_sheets/motion/A5_asst.png"
+   ]
+  },
+  {
+   "id": "A6",
+   "who": "haru",
+   "cmd": [
+    "d",
+    "df",
+    "f"
+   ],
+   "btn": "HK",
+   "path": "arc",
+   "hit": 4,
+   "keys": [
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "fx": "slash",
+   "color": "#ff8a3d",
+   "name": {
+    "ko": "경사하강 킥",
+    "en": "Gradient Descent Kick",
+    "zh": "梯度下降踢",
+    "ja": "勾配降下キック",
+    "uz": "Gradiyent tushish tepkisi",
+    "ru": "Удар градиентного спуска",
+    "vi": "Cú đá hạ gradient"
+   },
+   "desc": {
+    "ko": "높이 뛰어 비탈을 따라 내려오며 찬다. 기울기를 따라 내려가는 경사하강법처럼.",
+    "en": "Jumps high and kicks while sliding down a slope, like gradient descent following the slope."
+   },
+   "rep": false,
+   "facing": "left",
+   "showcase": "images/specials/haru/A6_showcase.webp",
+   "prompt_showcase": "Pixel art special-move showcase illustration of one original character: chibi girl researcher (big head, about 2.5 heads tall, slightly shorter than the doctor), long pink hair with two round buns and a navy streak, blue eyes, white lab coat over lavender hoodie, blue jeans, white sneakers. One single wide image, not a sprite sheet and not a grid, aspect ratio 16:9. The same character appears 5 times as a time-lapse of one special move (Gradient Descent Kick): running up, jumping high, tucking in the air, a diagonal flying kick going downward, landing on one knee. The poses are spread from the lower right toward the left, slightly overlapping like a motion sequence, each later pose a little more dynamic. IMPORTANT: the character faces LEFT in every pose (the attacking hand, leg or prop reaches to the LEFT). Do not mirror. Between the poses: soft curved motion trails and speed swooshes in the character's colors. Effect: a large orange and yellow spiky impact burst at the kicking foot, with a curved orange motion trail along the jump path. Background: plain warm beige paper texture (#e8dcc4), soft round ground shadows only under poses that touch the ground. Leave the top-right quarter of the image completely empty (a command input will be added there later by code). Same face, same proportions, same colors in every pose; only the pose changes. Keep the navy hair streak on the same side in every frame. Never mirror the character. 16-bit RPG pixel art, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, bright saturated effect colors with a few white highlight pixels, no text, no letters, no numbers, no arrows, no symbols, no labels, no signature, no watermark, no logo, no other characters, no audience, no scenery.",
+   "sheet": "A6",
+   "frames": [
+    "images/motions/haru/A6_f01.webp",
+    "images/motions/haru/A6_f02.webp",
+    "images/motions/haru/A6_f03.webp",
+    "images/motions/haru/A6_f04.webp",
+    "images/motions/haru/A6_f05.webp",
+    "images/motions/haru/A6_f06.webp",
+    "images/motions/haru/A6_f07.webp",
+    "images/motions/haru/A6_f08.webp"
+   ],
+   "frame_size": [
+    259,
+    303
+   ],
+   "ground_y": 263,
+   "refs": [
+    "images/haru/E13_neutral.png",
+    "images/_sheets/motion/A6_asst.png"
+   ]
+  },
+  {
+   "id": "A10",
+   "who": "haru",
+   "cmd": [
+    "d",
+    "db",
+    "b"
+   ],
+   "btn": "LP",
+   "path": "counter",
+   "hit": 5,
+   "keys": [
+    2,
+    4,
+    5,
+    7
+   ],
+   "fx": "gold",
+   "color": "#ffc34d",
+   "name": {
+    "ko": "역전파 카운터",
+    "en": "Backprop Counter",
+    "zh": "反向传播反击",
+    "ja": "逆伝播カウンター",
+    "uz": "Teskari tarqalish qarshi zarbasi",
+    "ru": "Контрудар обратного распространения",
+    "vi": "Phản đòn lan truyền ngược"
+   },
+   "desc": {
+    "ko": "막고, 물러섰다가, 받은 힘을 그대로 돌려준다.",
+    "en": "Guards, steps back, then returns the force it received."
+   },
+   "rep": false,
+   "facing": "left",
+   "showcase": "images/specials/haru/A10_showcase.webp",
+   "prompt_showcase": "Pixel art special-move showcase illustration of one original character: chibi girl researcher (big head, about 2.5 heads tall, slightly shorter than the doctor), long pink hair with two round buns and a navy streak, blue eyes, white lab coat over lavender hoodie, blue jeans, white sneakers. One single wide image, not a sprite sheet and not a grid, aspect ratio 16:9. The same character appears 4 times as a time-lapse of one special move (Backprop Counter): guarding, sliding one step back, a golden glow on the arms, lunging forward with a counter palm strike. The poses are spread from the lower right toward the left, slightly overlapping like a motion sequence, each later pose a little more dynamic. IMPORTANT: the character faces LEFT in every pose (the attacking hand, leg or prop reaches to the LEFT). Do not mirror. Between the poses: soft curved motion trails and speed swooshes in the character's colors. Effect: a golden ring-shaped shockwave and a gold star burst at the hand. Background: plain warm beige paper texture (#e8dcc4), soft round ground shadows only under poses that touch the ground. Leave the top-right quarter of the image completely empty (a command input will be added there later by code). Same face, same proportions, same colors in every pose; only the pose changes. Keep the navy hair streak on the same side in every frame. Never mirror the character. 16-bit RPG pixel art, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, bright saturated effect colors with a few white highlight pixels, no text, no letters, no numbers, no arrows, no symbols, no labels, no signature, no watermark, no logo, no other characters, no audience, no scenery.",
+   "sheet": "A10",
+   "frames": [
+    "images/motions/haru/A10_f01.webp",
+    "images/motions/haru/A10_f02.webp",
+    "images/motions/haru/A10_f03.webp",
+    "images/motions/haru/A10_f04.webp",
+    "images/motions/haru/A10_f05.webp",
+    "images/motions/haru/A10_f06.webp",
+    "images/motions/haru/A10_f07.webp",
+    "images/motions/haru/A10_f08.webp"
+   ],
+   "frame_size": [
+    268,
+    297
+   ],
+   "ground_y": 274,
+   "refs": [
+    "images/haru/E13_neutral.png",
+    "images/_sheets/motion/A10_asst.png"
+   ]
+  },
+  {
+   "id": "S5",
+   "who": "sia",
+   "cmd": [
+    "d",
+    "df",
+    "f"
+   ],
+   "btn": "HK",
+   "path": "rush",
+   "hit": 5,
+   "keys": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "fx": "slash",
+   "color": "#3fc8c0",
+   "name": {
+    "ko": "결측치 걸레질",
+    "en": "Missing-Value Mop",
+    "zh": "缺失值擦地",
+    "ja": "欠損値ぞうきんがけ",
+    "uz": "Yetishmayotgan qiymat lattasi",
+    "ru": "Швабра пропусков",
+    "vi": "Lau sạch giá trị thiếu"
+   },
+   "desc": {
+    "ko": "낮게 미끄러지며 빈 곳을 닦아 낸다. 비어 있는 값을 정리하는 결측치 처리처럼.",
+    "en": "Slides low and wipes the empty spots clean, like handling missing values."
+   },
+   "rep": false,
+   "facing": "right",
+   "showcase": "images/specials/sia/S5_showcase.webp",
+   "prompt_showcase": "Pixel art special-move showcase illustration of one original character: chibi girl maid intern (big head, about 2.5 heads tall, slightly shorter than the assistant), long straight jet-black hair to the waist with side-swept bangs, gray eyes, small silver earrings, no headdress, charcoal-black long-sleeved maid dress with white lace cuffs, large gray bow at the collar, long white frilled apron tied with a big bow at the back, white socks, black flat shoes. One single wide image, not a sprite sheet and not a grid, aspect ratio 16:9. The same character appears 4 times as a time-lapse of one special move (Missing-Value Mop): pulling a white cleaning cloth from the apron, crouching low, sliding forward with a long sweeping wipe, spinning once, the cloth fully extended. The poses are spread from the lower left toward the right, slightly overlapping like a motion sequence, each later pose a little more dynamic. IMPORTANT: the character faces RIGHT in every pose (the attacking hand, leg or prop reaches to the RIGHT). Do not mirror. Between the poses: soft curved motion trails and speed swooshes in the character's colors. Effect: a long teal sweeping arc along the floor and a teal and white burst at the end of the cloth, small clean sparkles. Background: plain warm beige paper texture (#e8dcc4), soft round ground shadows only under poses that touch the ground. Leave the top-left quarter of the image completely empty (a command input will be added there later by code). Same face, same proportions, same colors in every pose; only the pose changes. Keep the side-swept bangs parted on the same side in every frame. No headdress. Never mirror the character. 16-bit RPG pixel art, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, bright saturated effect colors with a few white highlight pixels, no text, no letters, no numbers, no arrows, no symbols, no labels, no signature, no watermark, no logo, no other characters, no audience, no scenery.",
+   "sheet": "S5",
+   "frames": [
+    "images/motions/sia/S5_f01.webp",
+    "images/motions/sia/S5_f02.webp",
+    "images/motions/sia/S5_f03.webp",
+    "images/motions/sia/S5_f04.webp",
+    "images/motions/sia/S5_f05.webp",
+    "images/motions/sia/S5_f06.webp",
+    "images/motions/sia/S5_f07.webp",
+    "images/motions/sia/S5_f08.webp"
+   ],
+   "frame_size": [
+    260,
+    280
+   ],
+   "ground_y": 272,
+   "refs": [
+    "images/sia/E13_neutral.png",
+    "images/_sheets/motion/S5_sia.png"
+   ]
+  },
+  {
+   "id": "S6",
+   "who": "sia",
+   "cmd": [
+    "f",
+    "d",
+    "df"
+   ],
+   "btn": "HP",
+   "path": "projectile",
+   "hit": 5,
+   "keys": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "fx": "tray",
+   "color": "#9fb3d1",
+   "name": {
+    "ko": "정규화 쟁반 돌리기",
+    "en": "Normalization Tray Spin",
+    "zh": "归一化托盘旋转",
+    "ja": "正規化トレイ回し",
+    "uz": "Normallashtirish patnisi aylanishi",
+    "ru": "Нормализующий поднос",
+    "vi": "Khay chuẩn hóa xoay"
+   },
+   "desc": {
+    "ko": "쟁반을 고르게 돌려 날린다. 값의 크기를 고르게 맞추는 정규화처럼.",
+    "en": "Spins a tray evenly and throws it, like normalization evening out the scale of values."
+   },
+   "rep": false,
+   "facing": "right",
+   "showcase": "images/specials/sia/S6_showcase.webp",
+   "prompt_showcase": "Pixel art special-move showcase illustration of one original character: chibi girl maid intern (big head, about 2.5 heads tall, slightly shorter than the assistant), long straight jet-black hair to the waist with side-swept bangs, gray eyes, small silver earrings, no headdress, charcoal-black long-sleeved maid dress with white lace cuffs, large gray bow at the collar, long white frilled apron tied with a big bow at the back, white socks, black flat shoes. One single wide image, not a sprite sheet and not a grid, aspect ratio 16:9. The same character appears 4 times as a time-lapse of one special move (Normalization Tray Spin): holding a round silver tray, spinning it on one finger, winding up, throwing the spinning tray forward, catching it again. The poses are spread from the lower left toward the right, slightly overlapping like a motion sequence, each later pose a little more dynamic. IMPORTANT: the character faces RIGHT in every pose (the attacking hand, leg or prop reaches to the RIGHT). Do not mirror. Between the poses: soft curved motion trails and speed swooshes in the character's colors. Effect: the spinning silver tray flying forward with circular silver motion rings, a silver-white burst where it strikes. Background: plain warm beige paper texture (#e8dcc4), soft round ground shadows only under poses that touch the ground. Leave the top-left quarter of the image completely empty (a command input will be added there later by code). Same face, same proportions, same colors in every pose; only the pose changes. Keep the side-swept bangs parted on the same side in every frame. No headdress. Never mirror the character. 16-bit RPG pixel art, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, bright saturated effect colors with a few white highlight pixels, no text, no letters, no numbers, no arrows, no symbols, no labels, no signature, no watermark, no logo, no other characters, no audience, no scenery.",
+   "sheet": "S6",
+   "frames": [
+    "images/motions/sia/S6_f01.webp",
+    "images/motions/sia/S6_f02.webp",
+    "images/motions/sia/S6_f03.webp",
+    "images/motions/sia/S6_f04.webp",
+    "images/motions/sia/S6_f05.webp",
+    "images/motions/sia/S6_f06.webp",
+    "images/motions/sia/S6_f07.webp",
+    "images/motions/sia/S6_f08.webp"
+   ],
+   "frame_size": [
+    222,
+    280
+   ],
+   "ground_y": 272,
+   "refs": [
+    "images/sia/E13_neutral.png",
+    "images/_sheets/motion/S6_sia.png"
+   ]
+  },
+  {
+   "id": "S7",
+   "who": "sia",
+   "cmd": [
+    "d",
+    "db",
+    "b"
+   ],
+   "btn": "LP",
+   "path": "counter",
+   "hit": 5,
+   "keys": [
+    2,
+    4,
+    5,
+    7
+   ],
+   "fx": "gold",
+   "color": "#ffc34d",
+   "name": {
+    "ko": "역전파 카운터",
+    "en": "Backprop Counter",
+    "zh": "反向传播反击",
+    "ja": "逆伝播カウンター",
+    "uz": "Teskari tarqalish qarshi zarbasi",
+    "ru": "Контрудар обратного распространения",
+    "vi": "Phản đòn lan truyền ngược"
+   },
+   "desc": {
+    "ko": "차분하게 받아 넘기고 한 번에 되돌린다.",
+    "en": "Calmly parries, then returns it in one move."
+   },
+   "rep": false,
+   "facing": "right",
+   "showcase": "images/specials/sia/S7_showcase.webp",
+   "prompt_showcase": "Pixel art special-move showcase illustration of one original character: chibi girl maid intern (big head, about 2.5 heads tall, slightly shorter than the assistant), long straight jet-black hair to the waist with side-swept bangs, gray eyes, small silver earrings, no headdress, charcoal-black long-sleeved maid dress with white lace cuffs, large gray bow at the collar, long white frilled apron tied with a big bow at the back, white socks, black flat shoes. One single wide image, not a sprite sheet and not a grid, aspect ratio 16:9. The same character appears 4 times as a time-lapse of one special move (Backprop Counter): a calm guard, a small step back, a golden glow on the hands, a quick forward counter strike. The poses are spread from the lower left toward the right, slightly overlapping like a motion sequence, each later pose a little more dynamic. IMPORTANT: the character faces RIGHT in every pose (the attacking hand, leg or prop reaches to the RIGHT). Do not mirror. Between the poses: soft curved motion trails and speed swooshes in the character's colors. Effect: a golden ring-shaped shockwave and a gold star burst at the hand. Background: plain warm beige paper texture (#e8dcc4), soft round ground shadows only under poses that touch the ground. Leave the top-left quarter of the image completely empty (a command input will be added there later by code). Same face, same proportions, same colors in every pose; only the pose changes. Keep the side-swept bangs parted on the same side in every frame. No headdress. Never mirror the character. 16-bit RPG pixel art, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, bright saturated effect colors with a few white highlight pixels, no text, no letters, no numbers, no arrows, no symbols, no labels, no signature, no watermark, no logo, no other characters, no audience, no scenery.",
+   "sheet": "S7",
+   "frames": [
+    "images/motions/sia/S7_f01.webp",
+    "images/motions/sia/S7_f02.webp",
+    "images/motions/sia/S7_f03.webp",
+    "images/motions/sia/S7_f04.webp",
+    "images/motions/sia/S7_f05.webp",
+    "images/motions/sia/S7_f06.webp",
+    "images/motions/sia/S7_f07.webp",
+    "images/motions/sia/S7_f08.webp"
+   ],
+   "frame_size": [
+    208,
+    280
+   ],
+   "ground_y": 272,
+   "refs": [
+    "images/sia/E13_neutral.png",
+    "images/_sheets/motion/S7_sia.png"
+   ]
+  },
+  {
+   "id": "M5",
+   "who": "moa",
+   "cmd": [],
+   "btn": "LP",
+   "path": "barrage",
+   "hit": 4,
+   "keys": [
+    1,
+    3,
+    5,
+    6
+   ],
+   "fx": "dust",
+   "color": "#ffd23f",
+   "name": {
+    "ko": "이상치 먼지털이",
+    "en": "Outlier Duster",
+    "zh": "异常值掸子",
+    "ja": "外れ値はたき",
+    "uz": "Chetlanma chang supurgichi",
+    "ru": "Метёлка выбросов",
+    "vi": "Chổi phủi giá trị ngoại lai"
+   },
+   "desc": {
+    "ko": "튀어나온 먼지만 골라 털어 낸다. 혼자 동떨어진 이상치를 찾아내는 것처럼.",
+    "en": "Dusts off only the specks that stick out, like spotting outliers."
+   },
+   "rep": true,
+   "facing": "left",
+   "showcase": "images/specials/moa/M5_showcase.webp",
+   "prompt_showcase": "Pixel art special-move showcase illustration of one original character: chibi girl maid intern (big head, about 2.5 heads tall, the smallest of the human characters), long ash-beige hair to the waist with wavy ends, white frilled maid headband, amber-brown eyes, camel knit cardigan over a white shirt with a red and navy plaid bow tie, white frilled apron, black skirt, white socks, brown loafers. One single wide image, not a sprite sheet and not a grid, aspect ratio 16:9. The same character appears 4 times as a time-lapse of one special move (Outlier Duster): pulling out a fluffy feather duster, twirling it, rapid dusting swipes high and low, one big final flick. The poses are spread from the lower right toward the left, slightly overlapping like a motion sequence, each later pose a little more dynamic. IMPORTANT: the character faces LEFT in every pose (the attacking hand, leg or prop reaches to the LEFT). Do not mirror. Between the poses: soft curved motion trails and speed swooshes in the character's colors. Effect: a cloud of small yellow sparkles and dust puffs in front of the duster, one bigger yellow star burst at the final flick. Background: plain warm beige paper texture (#e8dcc4), soft round ground shadows only under poses that touch the ground. Leave the top-right quarter of the image completely empty (a command input will be added there later by code). Same face, same proportions, same colors in every pose; only the pose changes. Keep the white headband and the ribbon over the left ear on the same side in every frame. Never mirror the character. 16-bit RPG pixel art, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, bright saturated effect colors with a few white highlight pixels, no text, no letters, no numbers, no arrows, no symbols, no labels, no signature, no watermark, no logo, no other characters, no audience, no scenery.",
+   "sheet": "M5",
+   "frames": [
+    "images/motions/moa/M5_f01.webp",
+    "images/motions/moa/M5_f02.webp",
+    "images/motions/moa/M5_f03.webp",
+    "images/motions/moa/M5_f04.webp",
+    "images/motions/moa/M5_f05.webp",
+    "images/motions/moa/M5_f06.webp",
+    "images/motions/moa/M5_f07.webp",
+    "images/motions/moa/M5_f08.webp"
+   ],
+   "frame_size": [
+    244,
+    280
+   ],
+   "ground_y": 272,
+   "refs": [
+    "images/moa/E13_neutral.png",
+    "images/_sheets/motion/M5_moa.png"
+   ]
+  },
+  {
+   "id": "M6",
+   "who": "moa",
+   "cmd": [
+    "d",
+    "df",
+    "f"
+   ],
+   "btn": "HP",
+   "path": "projectile",
+   "hit": 5,
+   "keys": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "fx": "cups",
+   "color": "#ff9fb8",
+   "name": {
+    "ko": "배치 서빙",
+    "en": "Batch Serving",
+    "zh": "批量上菜",
+    "ja": "バッチ・サービング",
+    "uz": "Partiyali xizmat",
+    "ru": "Пакетная подача",
+    "vi": "Phục vụ theo lô"
+   },
+   "desc": {
+    "ko": "찻잔을 한 번에 여러 개씩 내보낸다. 데이터를 묶음으로 보내는 배치처럼.",
+    "en": "Serves several teacups at once, like sending data in batches."
+   },
+   "rep": false,
+   "facing": "left",
+   "showcase": "images/specials/moa/M6_showcase.webp",
+   "prompt_showcase": "Pixel art special-move showcase illustration of one original character: chibi girl maid intern (big head, about 2.5 heads tall, the smallest of the human characters), long ash-beige hair to the waist with wavy ends, white frilled maid headband, amber-brown eyes, camel knit cardigan over a white shirt with a red and navy plaid bow tie, white frilled apron, black skirt, white socks, brown loafers. One single wide image, not a sprite sheet and not a grid, aspect ratio 16:9. The same character appears 4 times as a time-lapse of one special move (Batch Serving): holding a tray with three teacups, stepping forward, sliding the cups forward one batch at a time, a polite bow. The poses are spread from the lower right toward the left, slightly overlapping like a motion sequence, each later pose a little more dynamic. IMPORTANT: the character faces LEFT in every pose (the attacking hand, leg or prop reaches to the LEFT). Do not mirror. Between the poses: soft curved motion trails and speed swooshes in the character's colors. Effect: three small pink teacups flying forward in a neat row with soft pink trails, a pink and cream burst where they land. Background: plain warm beige paper texture (#e8dcc4), soft round ground shadows only under poses that touch the ground. Leave the top-right quarter of the image completely empty (a command input will be added there later by code). Same face, same proportions, same colors in every pose; only the pose changes. Keep the white headband and the ribbon over the left ear on the same side in every frame. Never mirror the character. 16-bit RPG pixel art, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, bright saturated effect colors with a few white highlight pixels, no text, no letters, no numbers, no arrows, no symbols, no labels, no signature, no watermark, no logo, no other characters, no audience, no scenery.",
+   "sheet": "M6",
+   "frames": [
+    "images/motions/moa/M6_f01.webp",
+    "images/motions/moa/M6_f02.webp",
+    "images/motions/moa/M6_f03.webp",
+    "images/motions/moa/M6_f04.webp",
+    "images/motions/moa/M6_f05.webp",
+    "images/motions/moa/M6_f06.webp",
+    "images/motions/moa/M6_f07.webp",
+    "images/motions/moa/M6_f08.webp"
+   ],
+   "frame_size": [
+    232,
+    280
+   ],
+   "ground_y": 272,
+   "refs": [
+    "images/moa/E13_neutral.png",
+    "images/_sheets/motion/M6_moa.png"
+   ]
+  },
+  {
+   "id": "M7",
+   "who": "moa",
+   "cmd": [
+    "d",
+    "db",
+    "b"
+   ],
+   "btn": "LP",
+   "path": "counter",
+   "hit": 5,
+   "keys": [
+    2,
+    4,
+    5,
+    7
+   ],
+   "fx": "gold",
+   "color": "#ffc34d",
+   "name": {
+    "ko": "역전파 카운터",
+    "en": "Backprop Counter",
+    "zh": "反向传播反击",
+    "ja": "逆伝播カウンター",
+    "uz": "Teskari tarqalish qarshi zarbasi",
+    "ru": "Контрудар обратного распространения",
+    "vi": "Phản đòn lan truyền ngược"
+   },
+   "desc": {
+    "ko": "깜짝 놀라 물러섰다가 용기를 내 되돌려 준다.",
+    "en": "Jumps back in surprise, then bravely returns the hit."
+   },
+   "rep": false,
+   "facing": "left",
+   "showcase": "images/specials/moa/M7_showcase.webp",
+   "prompt_showcase": "Pixel art special-move showcase illustration of one original character: chibi girl maid intern (big head, about 2.5 heads tall, the smallest of the human characters), long ash-beige hair to the waist with wavy ends, white frilled maid headband, amber-brown eyes, camel knit cardigan over a white shirt with a red and navy plaid bow tie, white frilled apron, black skirt, white socks, brown loafers. One single wide image, not a sprite sheet and not a grid, aspect ratio 16:9. The same character appears 4 times as a time-lapse of one special move (Backprop Counter): a surprised guard, a hop back, a golden glow on the hands, a brave forward counter push. The poses are spread from the lower right toward the left, slightly overlapping like a motion sequence, each later pose a little more dynamic. IMPORTANT: the character faces LEFT in every pose (the attacking hand, leg or prop reaches to the LEFT). Do not mirror. Between the poses: soft curved motion trails and speed swooshes in the character's colors. Effect: a golden ring-shaped shockwave and a gold star burst at the hands. Background: plain warm beige paper texture (#e8dcc4), soft round ground shadows only under poses that touch the ground. Leave the top-right quarter of the image completely empty (a command input will be added there later by code). Same face, same proportions, same colors in every pose; only the pose changes. Keep the white headband and the ribbon over the left ear on the same side in every frame. Never mirror the character. 16-bit RPG pixel art, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, bright saturated effect colors with a few white highlight pixels, no text, no letters, no numbers, no arrows, no symbols, no labels, no signature, no watermark, no logo, no other characters, no audience, no scenery.",
+   "sheet": "M7",
+   "frames": [
+    "images/motions/moa/M7_f01.webp",
+    "images/motions/moa/M7_f02.webp",
+    "images/motions/moa/M7_f03.webp",
+    "images/motions/moa/M7_f04.webp",
+    "images/motions/moa/M7_f05.webp",
+    "images/motions/moa/M7_f06.webp",
+    "images/motions/moa/M7_f07.webp",
+    "images/motions/moa/M7_f08.webp"
+   ],
+   "frame_size": [
+    204,
+    280
+   ],
+   "ground_y": 272,
+   "refs": [
+    "images/moa/E13_neutral.png",
+    "images/_sheets/motion/M7_moa.png"
+   ]
+  },
+  {
+   "id": "F4",
+   "who": "fruitfly",
+   "cmd": [
+    "d",
+    "df",
+    "f"
+   ],
+   "btn": "LK",
+   "path": "rush",
+   "hit": 5,
+   "keys": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "fx": "clones",
+   "color": "#e84a5f",
+   "name": {
+    "ko": "드롭아웃 분신술",
+    "en": "Dropout Clones",
+    "zh": "丢弃分身术",
+    "ja": "ドロップアウト分身",
+    "uz": "Dropout klonlari",
+    "ru": "Дропаут-клоны",
+    "vi": "Phân thân dropout"
+   },
+   "desc": {
+    "ko": "분신 몇 개가 아무렇게나 꺼지며 돌진한다. 뉴런 몇 개를 꺼 두고 학습하는 드롭아웃처럼.",
+    "en": "Dashes with clones that randomly blink out, like dropout switching off some neurons while training."
+   },
+   "rep": false,
+   "facing": "right",
+   "showcase": "images/specials/fruitfly/F4_showcase.webp",
+   "prompt_showcase": "Pixel art special-move showcase illustration of one original character: anthropomorphic fruit fly researcher, small (about 40% of the doctor's height), black body, big red compound eyes, blue helmet with a gold stripe and pink and blue cables at the back, white lab coat over a black vest, black gloves, transparent wings. One single wide image, not a sprite sheet and not a grid, aspect ratio 16:9. The same character appears 4 times as a time-lapse of one special move (Dropout Clones): buzzing the wings, dashing forward low, leaving faint see-through copies of itself behind, some copies fading out, a quick kick. The poses are spread from the lower left toward the right, slightly overlapping like a motion sequence, each later pose a little more dynamic. IMPORTANT: the character faces RIGHT in every pose (the attacking hand, leg or prop reaches to the RIGHT). Do not mirror. Between the poses: soft curved motion trails and speed swooshes in the character's colors. Effect: a red and white star burst at the kicking foot, half-transparent afterimage copies of the fruit fly along the dash. Background: plain warm beige paper texture (#e8dcc4), soft round ground shadows only under poses that touch the ground. Leave the top-left quarter of the image completely empty (a command input will be added there later by code). Same face, same proportions, same colors in every pose; only the pose changes. Six limbs total (two arms, four legs) stay visible and consistent. 16-bit RPG pixel art, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, bright saturated effect colors with a few white highlight pixels, no text, no letters, no numbers, no arrows, no symbols, no labels, no signature, no watermark, no logo, no other characters, no audience, no scenery.",
+   "sheet": "F4",
+   "frames": [
+    "images/motions/fruitfly/F4_f01.webp",
+    "images/motions/fruitfly/F4_f02.webp",
+    "images/motions/fruitfly/F4_f03.webp",
+    "images/motions/fruitfly/F4_f04.webp",
+    "images/motions/fruitfly/F4_f05.webp",
+    "images/motions/fruitfly/F4_f06.webp",
+    "images/motions/fruitfly/F4_f07.webp",
+    "images/motions/fruitfly/F4_f08.webp"
+   ],
+   "stand_in": {
+    "sheet": "F1",
+    "frames": [
+     "images/motions/fruitfly/F1_f01.webp",
+     "images/motions/fruitfly/F1_f02.webp",
+     "images/motions/fruitfly/F1_f03.webp",
+     "images/motions/fruitfly/F1_f04.webp",
+     "images/motions/fruitfly/F1_f05.webp",
+     "images/motions/fruitfly/F1_f06.webp",
+     "images/motions/fruitfly/F1_f07.webp",
+     "images/motions/fruitfly/F1_f08.webp"
+    ],
+    "frame_size": [
+     269,
+     273
+    ],
+    "ground_y": 264
+   },
+   "frame_size": null,
+   "prompt_sheet": "Pixel art sprite sheet of one original character: anthropomorphic fruit fly researcher, small (about 40% of the doctor's height), black body, big red compound eyes, blue helmet with a gold stripe and pink and blue cables at the back, white lab coat over a black vest, black gloves, transparent wings, side view (3/4 toward the viewer). IMPORTANT: the character faces RIGHT in every frame (looking toward the right edge of the image, the attack reaches to the RIGHT). Do not mirror. Grid 4 columns x 2 rows, aspect ratio 16:9. special: dropout clones, 8 frames, read left to right then top to bottom: buzz the wings, lean forward, dash forward toward the RIGHT low to the ground, keep dashing, a quick flying kick toward the RIGHT with one leg, land, wings flutter, stand. Same face, same proportions, same colors in every frame; only the pose changes. Six limbs total (two arms, four legs) stay visible and consistent. Never mirror the character. 16-bit RPG pixel art sprite sheet, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, full body, same character scale and same ground line in every frame, every frame inside its own equal grid cell with empty margin, nothing crossing cell borders, flat solid plain medium gray background (#9e9e9e) with no gradient, no floor, no shadow, no scenery, no text, no letters, no numbers, no labels, no logo, no watermark, no extra visual effects beyond what is described, no motion lines, no speed lines.",
+   "sheet_seq": "buzz the wings, lean forward, dash forward toward the RIGHT low to the ground, keep dashing, a quick flying kick toward the RIGHT with one leg, land, wings flutter, stand",
+   "refs": [
+    "images/fruitfly/E13_neutral.png",
+    "images/_sheets/motion/F1_fly.png"
+   ]
+  },
+  {
+   "id": "F5",
+   "who": "fruitfly",
+   "cmd": [
+    "b",
+    "db",
+    "d",
+    "df",
+    "f"
+   ],
+   "btn": "HP",
+   "path": "projectile",
+   "hit": 4,
+   "keys": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "fx": "beams",
+   "color": "#ff3b5c",
+   "name": {
+    "ko": "겹눈 교차검증 빔",
+    "en": "Compound-Eye Cross-Validation Beam",
+    "zh": "复眼交叉验证光束",
+    "ja": "複眼クロスバリデーション・ビーム",
+    "uz": "Murakkab ko'z kross-validatsiya nuri",
+    "ru": "Луч кросс-валидации фасеточных глаз",
+    "vi": "Tia kiểm định chéo mắt kép"
+   },
+   "desc": {
+    "ko": "겹눈에서 가는 빛 다섯 줄을 차례로 쏜다. 데이터를 다섯 번 나눠 확인하는 교차검증처럼.",
+    "en": "Fires five thin beams one after another, like checking a model five times in cross-validation."
+   },
+   "rep": false,
+   "facing": "right",
+   "showcase": "images/specials/fruitfly/F5_showcase.webp",
+   "prompt_showcase": "Pixel art special-move showcase illustration of one original character: anthropomorphic fruit fly researcher, small (about 40% of the doctor's height), black body, big red compound eyes, blue helmet with a gold stripe and pink and blue cables at the back, white lab coat over a black vest, black gloves, transparent wings. One single wide image, not a sprite sheet and not a grid, aspect ratio 16:9. The same character appears 4 times as a time-lapse of one special move (Compound-Eye Cross-Validation Beam): adjusting the helmet, the big red compound eyes glowing, leaning forward, five thin red beams shooting forward from the eyes, recovering. The poses are spread from the lower left toward the right, slightly overlapping like a motion sequence, each later pose a little more dynamic. IMPORTANT: the character faces RIGHT in every pose (the attacking hand, leg or prop reaches to the RIGHT). Do not mirror. Between the poses: soft curved motion trails and speed swooshes in the character's colors. Effect: five thin parallel red light beams flying forward, a red and white burst where the beams meet. Background: plain warm beige paper texture (#e8dcc4), soft round ground shadows only under poses that touch the ground. Leave the top-left quarter of the image completely empty (a command input will be added there later by code). Same face, same proportions, same colors in every pose; only the pose changes. Six limbs total (two arms, four legs) stay visible and consistent. 16-bit RPG pixel art, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, bright saturated effect colors with a few white highlight pixels, no text, no letters, no numbers, no arrows, no symbols, no labels, no signature, no watermark, no logo, no other characters, no audience, no scenery.",
+   "sheet": "F5",
+   "frames": [
+    "images/motions/fruitfly/F5_f01.webp",
+    "images/motions/fruitfly/F5_f02.webp",
+    "images/motions/fruitfly/F5_f03.webp",
+    "images/motions/fruitfly/F5_f04.webp",
+    "images/motions/fruitfly/F5_f05.webp",
+    "images/motions/fruitfly/F5_f06.webp",
+    "images/motions/fruitfly/F5_f07.webp",
+    "images/motions/fruitfly/F5_f08.webp"
+   ],
+   "stand_in": {
+    "sheet": "F2",
+    "frames": [
+     "images/motions/fruitfly/F2_f01.webp",
+     "images/motions/fruitfly/F2_f02.webp",
+     "images/motions/fruitfly/F2_f03.webp",
+     "images/motions/fruitfly/F2_f04.webp",
+     "images/motions/fruitfly/F2_f05.webp",
+     "images/motions/fruitfly/F2_f06.webp",
+     "images/motions/fruitfly/F2_f07.webp",
+     "images/motions/fruitfly/F2_f08.webp"
+    ],
+    "frame_size": [
+     293,
+     261
+    ],
+    "ground_y": 250
+   },
+   "frame_size": null,
+   "prompt_sheet": "Pixel art sprite sheet of one original character: anthropomorphic fruit fly researcher, small (about 40% of the doctor's height), black body, big red compound eyes, blue helmet with a gold stripe and pink and blue cables at the back, white lab coat over a black vest, black gloves, transparent wings, side view (3/4 toward the viewer). IMPORTANT: the character faces RIGHT in every frame (looking toward the right edge of the image, the attack reaches to the RIGHT). Do not mirror. Grid 4 columns x 2 rows, aspect ratio 16:9. special: compound-eye cross-validation beam, 8 frames, read left to right then top to bottom: adjust the helmet with one hand, the big red compound eyes start glowing, lean forward toward the RIGHT, eyes glow brightest, hold the pose, glow fades, step back, stand. Same face, same proportions, same colors in every frame; only the pose changes. Six limbs total (two arms, four legs) stay visible and consistent. Never mirror the character. 16-bit RPG pixel art sprite sheet, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, full body, same character scale and same ground line in every frame, every frame inside its own equal grid cell with empty margin, nothing crossing cell borders, flat solid plain medium gray background (#9e9e9e) with no gradient, no floor, no shadow, no scenery, no text, no letters, no numbers, no labels, no logo, no watermark, no extra visual effects beyond what is described, no motion lines, no speed lines.",
+   "sheet_seq": "adjust the helmet with one hand, the big red compound eyes start glowing, lean forward toward the RIGHT, eyes glow brightest, hold the pose, glow fades, step back, stand",
+   "refs": [
+    "images/fruitfly/E13_neutral.png",
+    "images/_sheets/motion/F2_fly.png"
+   ]
+  },
+  {
+   "id": "F6",
+   "who": "fruitfly",
+   "cmd": [
+    "f",
+    "d",
+    "df"
+   ],
+   "btn": "HK",
+   "path": "rise_dive",
+   "hit": 6,
+   "keys": [
+    1,
+    3,
+    4,
+    5,
+    7
+   ],
+   "fx": "slash",
+   "color": "#4a8cff",
+   "name": {
+    "ko": "가설 검정 급강하",
+    "en": "Hypothesis-Test Dive",
+    "zh": "假设检验俯冲",
+    "ja": "仮説検定ダイブ",
+    "uz": "Gipoteza tekshiruvi sho'ng'ishi",
+    "ru": "Пике проверки гипотез",
+    "vi": "Bổ nhào kiểm định giả thuyết"
+   },
+   "desc": {
+    "ko": "높이 떠올라 살핀 뒤 한 지점으로 내리꽂는다. 의심을 확인하고 결론을 내리는 가설 검정처럼.",
+    "en": "Rises to look around, then dives at one spot, like a hypothesis test checking a doubt before concluding."
+   },
+   "rep": false,
+   "facing": "right",
+   "showcase": "images/specials/fruitfly/F6_showcase.webp",
+   "prompt_showcase": "Pixel art special-move showcase illustration of one original character: anthropomorphic fruit fly researcher, small (about 40% of the doctor's height), black body, big red compound eyes, blue helmet with a gold stripe and pink and blue cables at the back, white lab coat over a black vest, black gloves, transparent wings. One single wide image, not a sprite sheet and not a grid, aspect ratio 16:9. The same character appears 5 times as a time-lapse of one special move (Hypothesis-Test Dive): crouching, flying straight up with fast wings, pausing high to look down, diving diagonally forward feet first, landing in a ready stance. The poses are spread from the lower left toward the right, slightly overlapping like a motion sequence, each later pose a little more dynamic. IMPORTANT: the character faces RIGHT in every pose (the attacking hand, leg or prop reaches to the RIGHT). Do not mirror. Between the poses: soft curved motion trails and speed swooshes in the character's colors. Effect: a blue spiky impact burst at the landing point and a blue motion trail along the dive. Background: plain warm beige paper texture (#e8dcc4), soft round ground shadows only under poses that touch the ground. Leave the top-left quarter of the image completely empty (a command input will be added there later by code). Same face, same proportions, same colors in every pose; only the pose changes. Six limbs total (two arms, four legs) stay visible and consistent. 16-bit RPG pixel art, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, bright saturated effect colors with a few white highlight pixels, no text, no letters, no numbers, no arrows, no symbols, no labels, no signature, no watermark, no logo, no other characters, no audience, no scenery.",
+   "sheet": "F6",
+   "frames": [
+    "images/motions/fruitfly/F6_f01.webp",
+    "images/motions/fruitfly/F6_f02.webp",
+    "images/motions/fruitfly/F6_f03.webp",
+    "images/motions/fruitfly/F6_f04.webp",
+    "images/motions/fruitfly/F6_f05.webp",
+    "images/motions/fruitfly/F6_f06.webp",
+    "images/motions/fruitfly/F6_f07.webp",
+    "images/motions/fruitfly/F6_f08.webp"
+   ],
+   "stand_in": {
+    "sheet": "F3",
+    "frames": [
+     "images/motions/fruitfly/F3_f01.webp",
+     "images/motions/fruitfly/F3_f02.webp",
+     "images/motions/fruitfly/F3_f03.webp",
+     "images/motions/fruitfly/F3_f04.webp",
+     "images/motions/fruitfly/F3_f05.webp",
+     "images/motions/fruitfly/F3_f06.webp",
+     "images/motions/fruitfly/F3_f07.webp",
+     "images/motions/fruitfly/F3_f08.webp"
+    ],
+    "frame_size": [
+     255,
+     238
+    ],
+    "ground_y": 231
+   },
+   "frame_size": null,
+   "prompt_sheet": "Pixel art sprite sheet of one original character: anthropomorphic fruit fly researcher, small (about 40% of the doctor's height), black body, big red compound eyes, blue helmet with a gold stripe and pink and blue cables at the back, white lab coat over a black vest, black gloves, transparent wings, side view (3/4 toward the viewer). IMPORTANT: the character faces RIGHT in every frame (looking toward the right edge of the image, the attack reaches to the RIGHT). Do not mirror. Grid 4 columns x 2 rows, aspect ratio 16:9. special: hypothesis-test dive, 8 frames, read left to right then top to bottom: crouch, fly straight up with fast wings, hover high looking down, start a diagonal dive toward the RIGHT feet first, dive kick toward the RIGHT, land, wings fold, stand. Same face, same proportions, same colors in every frame; only the pose changes. Six limbs total (two arms, four legs) stay visible and consistent. Never mirror the character. 16-bit RPG pixel art sprite sheet, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, full body, same character scale and same ground line in every frame, every frame inside its own equal grid cell with empty margin, nothing crossing cell borders, flat solid plain medium gray background (#9e9e9e) with no gradient, no floor, no shadow, no scenery, no text, no letters, no numbers, no labels, no logo, no watermark, no extra visual effects beyond what is described, no motion lines, no speed lines.",
+   "sheet_seq": "crouch, fly straight up with fast wings, hover high looking down, start a diagonal dive toward the RIGHT feet first, dive kick toward the RIGHT, land, wings fold, stand",
+   "refs": [
+    "images/fruitfly/E13_neutral.png",
+    "images/_sheets/motion/F3_fly.png"
+   ]
+  },
+  {
+   "id": "R3",
+   "who": "jupanbot",
+   "cmd": [
+    "d",
+    "df",
+    "f"
+   ],
+   "btn": "LP",
+   "path": "projectile",
+   "hit": 4,
+   "keys": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "fx": "beads",
+   "color": "#b5651d",
+   "name": {
+    "ko": "주판알 미니배치 난사",
+    "en": "Abacus Mini-Batch Volley",
+    "zh": "算珠小批量连射",
+    "ja": "そろばん玉ミニバッチ連射",
+    "uz": "Cho't donalari mini-partiya o'qi",
+    "ru": "Залп мини-батча из костяшек",
+    "vi": "Loạt bắn mini-batch hạt bàn tính"
+   },
+   "desc": {
+    "ko": "주판알을 몇 개씩 묶어 연달아 튕긴다. 데이터를 작은 묶음으로 나눠 보내는 미니배치처럼.",
+    "en": "Flicks abacus beads a few at a time, like sending data in small mini-batches."
+   },
+   "rep": false,
+   "facing": "left",
+   "showcase": "images/specials/jupanbot/R3_showcase.webp",
+   "prompt_showcase": "Pixel art special-move showcase illustration of one original character: boxy beige retro CRT-monitor robot (about 70% of the doctor's height), dark green screen face with mint pixel eyes and mouth, short antenna topped with a red-brown abacus bead, gray segmented arms, two small tank treads, holding a wooden abacus. One single wide image, not a sprite sheet and not a grid, aspect ratio 16:9. The same character appears 4 times as a time-lapse of one special move (Abacus Mini-Batch Volley): raising the wooden abacus, aiming it forward, flicking beads forward in small groups, the screen face grinning. The poses are spread from the lower right toward the left, slightly overlapping like a motion sequence, each later pose a little more dynamic. IMPORTANT: the character faces LEFT in every pose (the attacking hand, leg or prop reaches to the LEFT). Do not mirror. Between the poses: soft curved motion trails and speed swooshes in the character's colors. Effect: groups of small round red-brown beads flying forward in short bursts, small brown pixel sparks where they hit. Background: plain warm beige paper texture (#e8dcc4), soft round ground shadows only under poses that touch the ground. Leave the top-right quarter of the image completely empty (a command input will be added there later by code). Same face, same proportions, same colors in every pose; only the pose changes. No round white head, no yellow eyes, no ball antenna, no chest lights, no floating, no gold coins. 16-bit RPG pixel art, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, bright saturated effect colors with a few white highlight pixels, no text, no letters, no numbers, no arrows, no symbols, no labels, no signature, no watermark, no logo, no other characters, no audience, no scenery.",
+   "sheet": "R3",
+   "frames": [
+    "images/motions/jupanbot/R3_f01.webp",
+    "images/motions/jupanbot/R3_f02.webp",
+    "images/motions/jupanbot/R3_f03.webp",
+    "images/motions/jupanbot/R3_f04.webp",
+    "images/motions/jupanbot/R3_f05.webp",
+    "images/motions/jupanbot/R3_f06.webp",
+    "images/motions/jupanbot/R3_f07.webp",
+    "images/motions/jupanbot/R3_f08.webp"
+   ],
+   "stand_in": {
+    "sheet": "R1",
+    "frames": [
+     "images/motions/jupanbot/R1_f01.webp",
+     "images/motions/jupanbot/R1_f02.webp",
+     "images/motions/jupanbot/R1_f03.webp",
+     "images/motions/jupanbot/R1_f04.webp",
+     "images/motions/jupanbot/R1_f05.webp",
+     "images/motions/jupanbot/R1_f06.webp",
+     "images/motions/jupanbot/R1_f07.webp",
+     "images/motions/jupanbot/R1_f08.webp"
+    ],
+    "frame_size": [
+     291,
+     351
+    ],
+    "ground_y": 327
+   },
+   "frame_size": null,
+   "prompt_sheet": "Pixel art sprite sheet of one original character: boxy beige retro CRT-monitor robot (about 70% of the doctor's height), dark green screen face with mint pixel eyes and mouth, short antenna topped with a red-brown abacus bead, gray segmented arms, two small tank treads, holding a wooden abacus, side view (3/4 toward the viewer). IMPORTANT: the character faces LEFT in every frame (looking toward the left edge of the image, the attack reaches to the LEFT). Do not mirror. Grid 4 columns x 2 rows, aspect ratio 16:9. special: abacus mini-batch volley, 8 frames, read left to right then top to bottom: raise the wooden abacus, aim it toward the LEFT, flick beads toward the LEFT with one hand, flick again, flick again, the screen face grinning, lower the abacus, idle. Same face, same proportions, same colors in every frame; only the pose changes. No round white head, no yellow eyes, no ball antenna, no chest lights, no floating, no gold coins. Never mirror the character. 16-bit RPG pixel art sprite sheet, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, full body, same character scale and same ground line in every frame, every frame inside its own equal grid cell with empty margin, nothing crossing cell borders, flat solid plain medium gray background (#9e9e9e) with no gradient, no floor, no shadow, no scenery, no text, no letters, no numbers, no labels, no logo, no watermark, no extra visual effects beyond what is described, no motion lines, no speed lines.",
+   "sheet_seq": "raise the wooden abacus, aim it toward the LEFT, flick beads toward the LEFT with one hand, flick again, flick again, the screen face grinning, lower the abacus, idle",
+   "refs": [
+    "images/jupanbot/E13_neutral.png",
+    "images/_sheets/motion/R1_robo.png"
+   ]
+  },
+  {
+   "id": "R4",
+   "who": "jupanbot",
+   "cmd": [
+    "b*",
+    "f"
+   ],
+   "btn": "HK",
+   "path": "rush",
+   "hit": 6,
+   "keys": [
+    1,
+    3,
+    5,
+    6,
+    8
+   ],
+   "fx": "slash",
+   "color": "#2fbf8f",
+   "name": {
+    "ko": "과적합 무한궤도 돌진",
+    "en": "Overfit Tread Rush",
+    "zh": "过拟合履带冲锋",
+    "ja": "過学習キャタピラ突進",
+    "uz": "Ortiqcha moslashuv zanjir hujumi",
+    "ru": "Таран переобучения на гусеницах",
+    "vi": "Lao xích quá khớp"
+   },
+   "desc": {
+    "ko": "한 길로만 너무 세게 달리다 멈추지 못한다. 연습 문제에만 너무 맞춘 과적합처럼.",
+    "en": "Charges down one path too hard to stop, like overfitting to the practice data."
+   },
+   "rep": false,
+   "facing": "left",
+   "showcase": "images/specials/jupanbot/R4_showcase.webp",
+   "prompt_showcase": "Pixel art special-move showcase illustration of one original character: boxy beige retro CRT-monitor robot (about 70% of the doctor's height), dark green screen face with mint pixel eyes and mouth, short antenna topped with a red-brown abacus bead, gray segmented arms, two small tank treads, holding a wooden abacus. One single wide image, not a sprite sheet and not a grid, aspect ratio 16:9. The same character appears 5 times as a time-lapse of one special move (Overfit Tread Rush): revving the tank treads in place, leaning forward, charging forward at full speed, ramming, skidding to a stop and wobbling. The poses are spread from the lower right toward the left, slightly overlapping like a motion sequence, each later pose a little more dynamic. IMPORTANT: the character faces LEFT in every pose (the attacking hand, leg or prop reaches to the LEFT). Do not mirror. Between the poses: soft curved motion trails and speed swooshes in the character's colors. Effect: a mint green ram burst at the front, dust clouds and tread marks behind. Background: plain warm beige paper texture (#e8dcc4), soft round ground shadows only under poses that touch the ground. Leave the top-right quarter of the image completely empty (a command input will be added there later by code). Same face, same proportions, same colors in every pose; only the pose changes. No round white head, no yellow eyes, no ball antenna, no chest lights, no floating, no gold coins. 16-bit RPG pixel art, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, bright saturated effect colors with a few white highlight pixels, no text, no letters, no numbers, no arrows, no symbols, no labels, no signature, no watermark, no logo, no other characters, no audience, no scenery.",
+   "sheet": "R4",
+   "frames": [
+    "images/motions/jupanbot/R4_f01.webp",
+    "images/motions/jupanbot/R4_f02.webp",
+    "images/motions/jupanbot/R4_f03.webp",
+    "images/motions/jupanbot/R4_f04.webp",
+    "images/motions/jupanbot/R4_f05.webp",
+    "images/motions/jupanbot/R4_f06.webp",
+    "images/motions/jupanbot/R4_f07.webp",
+    "images/motions/jupanbot/R4_f08.webp"
+   ],
+   "stand_in": {
+    "sheet": "R1",
+    "frames": [
+     "images/motions/jupanbot/R1_f01.webp",
+     "images/motions/jupanbot/R1_f02.webp",
+     "images/motions/jupanbot/R1_f03.webp",
+     "images/motions/jupanbot/R1_f04.webp",
+     "images/motions/jupanbot/R1_f05.webp",
+     "images/motions/jupanbot/R1_f06.webp",
+     "images/motions/jupanbot/R1_f07.webp",
+     "images/motions/jupanbot/R1_f08.webp"
+    ],
+    "frame_size": [
+     291,
+     351
+    ],
+    "ground_y": 327
+   },
+   "frame_size": null,
+   "prompt_sheet": "Pixel art sprite sheet of one original character: boxy beige retro CRT-monitor robot (about 70% of the doctor's height), dark green screen face with mint pixel eyes and mouth, short antenna topped with a red-brown abacus bead, gray segmented arms, two small tank treads, holding a wooden abacus, side view (3/4 toward the viewer). IMPORTANT: the character faces LEFT in every frame (looking toward the left edge of the image, the attack reaches to the LEFT). Do not mirror. Grid 4 columns x 2 rows, aspect ratio 16:9. special: overfit tread rush, 8 frames, read left to right then top to bottom: rev the tank treads in place, lean forward toward the LEFT, charge toward the LEFT, keep charging, ram forward toward the LEFT, skid, wobble, recover. Same face, same proportions, same colors in every frame; only the pose changes. No round white head, no yellow eyes, no ball antenna, no chest lights, no floating, no gold coins. Never mirror the character. 16-bit RPG pixel art sprite sheet, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, full body, same character scale and same ground line in every frame, every frame inside its own equal grid cell with empty margin, nothing crossing cell borders, flat solid plain medium gray background (#9e9e9e) with no gradient, no floor, no shadow, no scenery, no text, no letters, no numbers, no labels, no logo, no watermark, no extra visual effects beyond what is described, no motion lines, no speed lines.",
+   "sheet_seq": "rev the tank treads in place, lean forward toward the LEFT, charge toward the LEFT, keep charging, ram forward toward the LEFT, skid, wobble, recover",
+   "refs": [
+    "images/jupanbot/E13_neutral.png",
+    "images/_sheets/motion/R1_robo.png"
+   ]
+  },
+  {
+   "id": "R5",
+   "who": "jupanbot",
+   "cmd": [
+    "d",
+    "d"
+   ],
+   "btn": "HP",
+   "path": "spin",
+   "hit": 5,
+   "keys": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "fx": "bolt",
+   "color": "#ffd23f",
+   "name": {
+    "ko": "확신 100% 안테나 낙뢰",
+    "en": "Antenna Bolt of 100% Certainty",
+    "zh": "100%确信天线落雷",
+    "ja": "確信100%アンテナ落雷",
+    "uz": "100% ishonch antenna chaqmog'i",
+    "ru": "Молния 100% уверенности",
+    "vi": "Sét ăng-ten chắc chắn 100%"
+   },
+   "desc": {
+    "ko": "확신에 찬 안테나가 번개를 부른다. 너무 확신하면 엉뚱한 곳에 떨어지기도 한다.",
+    "en": "Its over-confident antenna calls lightning, which sometimes lands in the wrong place."
+   },
+   "rep": false,
+   "facing": "left",
+   "showcase": "images/specials/jupanbot/R5_showcase.webp",
+   "prompt_showcase": "Pixel art special-move showcase illustration of one original character: boxy beige retro CRT-monitor robot (about 70% of the doctor's height), dark green screen face with mint pixel eyes and mouth, short antenna topped with a red-brown abacus bead, gray segmented arms, two small tank treads, holding a wooden abacus. One single wide image, not a sprite sheet and not a grid, aspect ratio 16:9. The same character appears 4 times as a time-lapse of one special move (Antenna Bolt of 100% Certainty): raising both arms, the antenna bead glowing, a lightning bolt coming down, the screen face proud, then dizzy. The poses are spread from the lower right toward the left, slightly overlapping like a motion sequence, each later pose a little more dynamic. IMPORTANT: the character faces LEFT in every pose (the attacking hand, leg or prop reaches to the LEFT). Do not mirror. Between the poses: soft curved motion trails and speed swooshes in the character's colors. Effect: a bright yellow zigzag lightning bolt striking the ground in front, a yellow and white burst on the ground. Background: plain warm beige paper texture (#e8dcc4), soft round ground shadows only under poses that touch the ground. Leave the top-right quarter of the image completely empty (a command input will be added there later by code). Same face, same proportions, same colors in every pose; only the pose changes. No round white head, no yellow eyes, no ball antenna, no chest lights, no floating, no gold coins. 16-bit RPG pixel art, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, bright saturated effect colors with a few white highlight pixels, no text, no letters, no numbers, no arrows, no symbols, no labels, no signature, no watermark, no logo, no other characters, no audience, no scenery.",
+   "sheet": "R5",
+   "frames": [
+    "images/motions/jupanbot/R5_f01.webp",
+    "images/motions/jupanbot/R5_f02.webp",
+    "images/motions/jupanbot/R5_f03.webp",
+    "images/motions/jupanbot/R5_f04.webp",
+    "images/motions/jupanbot/R5_f05.webp",
+    "images/motions/jupanbot/R5_f06.webp",
+    "images/motions/jupanbot/R5_f07.webp",
+    "images/motions/jupanbot/R5_f08.webp"
+   ],
+   "stand_in": {
+    "sheet": "R2",
+    "frames": [
+     "images/motions/jupanbot/R2_f01.webp",
+     "images/motions/jupanbot/R2_f02.webp",
+     "images/motions/jupanbot/R2_f03.webp",
+     "images/motions/jupanbot/R2_f04.webp",
+     "images/motions/jupanbot/R2_f05.webp",
+     "images/motions/jupanbot/R2_f06.webp",
+     "images/motions/jupanbot/R2_f07.webp",
+     "images/motions/jupanbot/R2_f08.webp"
+    ],
+    "frame_size": [
+     202,
+     260
+    ],
+    "ground_y": 238
+   },
+   "frame_size": null,
+   "prompt_sheet": "Pixel art sprite sheet of one original character: boxy beige retro CRT-monitor robot (about 70% of the doctor's height), dark green screen face with mint pixel eyes and mouth, short antenna topped with a red-brown abacus bead, gray segmented arms, two small tank treads, holding a wooden abacus, side view (3/4 toward the viewer). IMPORTANT: the character faces LEFT in every frame (looking toward the left edge of the image, the attack reaches to the LEFT). Do not mirror. Grid 4 columns x 2 rows, aspect ratio 16:9. special: antenna bolt of 100% certainty, 8 frames, read left to right then top to bottom: raise both arms, the antenna bead glows, lean back proudly, arms high, lightning pose with the antenna, screen face proud, screen face dizzy, recover. Same face, same proportions, same colors in every frame; only the pose changes. No round white head, no yellow eyes, no ball antenna, no chest lights, no floating, no gold coins. Never mirror the character. 16-bit RPG pixel art sprite sheet, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, full body, same character scale and same ground line in every frame, every frame inside its own equal grid cell with empty margin, nothing crossing cell borders, flat solid plain medium gray background (#9e9e9e) with no gradient, no floor, no shadow, no scenery, no text, no letters, no numbers, no labels, no logo, no watermark, no extra visual effects beyond what is described, no motion lines, no speed lines.",
+   "sheet_seq": "raise both arms, the antenna bead glows, lean back proudly, arms high, lightning pose with the antenna, screen face proud, screen face dizzy, recover",
+   "refs": [
+    "images/jupanbot/E13_neutral.png",
+    "images/_sheets/motion/R2_robo.png"
+   ]
+  }
+ ]
+}

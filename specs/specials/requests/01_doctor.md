@@ -1,0 +1,31 @@
+# Genspark 요청 01 · 박사 필살기 화면 3장
+
+- 대화 하나에서 차례로 만든다. 그림 크기 16:9. 첨부: 아래 각 항목의 참고 그림.
+- 그림 안에 글자·화살표·숫자를 넣지 않는다(커맨드는 페이지가 코드로 얹는다).
+
+### D5 · 특이값 분해 참 (Singular Value Chop)
+- 커맨드: **↓ ↘ → + 강손** · 동작: 보라 불꽃을 모아 한 번에 내리친다. 큰 줄기만 남기고 잘라 내는 특이값 분해처럼.
+- 저장 이름: `images/specials/doctor/D5_showcase.webp`
+- 첨부할 참고 그림: `images/doctor/E13_neutral.png`, `images/_sheets/motion/D5_doc.png`
+
+```
+Pixel art special-move showcase illustration of one original character: chibi scientist (big head, about 2.5 heads tall), thin teal rectangular glasses, spiky black hair with one white streak, small ponytail at the back, white lab coat over black vest and tie, dark trousers, brown shoes. One single wide image, not a sprite sheet and not a grid, aspect ratio 16:9. The same character appears 4 times as a time-lapse of one special move (Singular Value Chop): gathering a purple flame in the right hand, raising the open hand high, stepping in, chopping straight down with the open hand, holding the finished pose. The poses are spread from the lower left toward the right, slightly overlapping like a motion sequence, each later pose a little more dynamic. IMPORTANT: the character faces RIGHT in every pose (the attacking hand, leg or prop reaches to the RIGHT). Do not mirror. Between the poses: soft curved motion trails and speed swooshes in the character's colors. Effect: a big purple and white star-shaped impact burst in front of the final chop, with small pixel sparks flying out. Background: plain warm beige paper texture (#e8dcc4), soft round ground shadows only under poses that touch the ground. Leave the top-left quarter of the image completely empty (a command input will be added there later by code). Same face, same proportions, same colors in every pose; only the pose changes. Keep the white hair streak on the same side in every frame. Never mirror the character. 16-bit RPG pixel art, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, bright saturated effect colors with a few white highlight pixels, no text, no letters, no numbers, no arrows, no symbols, no labels, no signature, no watermark, no logo, no other characters, no audience, no scenery.
+```
+
+### D6 · 브로드캐스트 웨이브 (Broadcast Wave)
+- 커맨드: **← (모으기) → + 강손** · 동작: 작은 손바닥 기운이 넓게 퍼지는 파동이 된다. 작은 배열이 큰 배열로 퍼지는 브로드캐스팅처럼.
+- 저장 이름: `images/specials/doctor/D6_showcase.webp`
+- 첨부할 참고 그림: `images/doctor/E13_neutral.png`, `images/_sheets/motion/D6_doc.png`
+
+```
+Pixel art special-move showcase illustration of one original character: chibi scientist (big head, about 2.5 heads tall), thin teal rectangular glasses, spiky black hair with one white streak, small ponytail at the back, white lab coat over black vest and tie, dark trousers, brown shoes. One single wide image, not a sprite sheet and not a grid, aspect ratio 16:9. The same character appears 4 times as a time-lapse of one special move (Broadcast Wave): crouching to gather energy, pushing both palms forward, releasing the blast, holding both palms out. The poses are spread from the lower left toward the right, slightly overlapping like a motion sequence, each later pose a little more dynamic. IMPORTANT: the character faces RIGHT in every pose (the attacking hand, leg or prop reaches to the RIGHT). Do not mirror. Between the poses: soft curved motion trails and speed swooshes in the character's colors. Effect: three widening sky-blue arc waves flying forward from the palms, the farthest one breaking into a light blue burst. Background: plain warm beige paper texture (#e8dcc4), soft round ground shadows only under poses that touch the ground. Leave the top-left quarter of the image completely empty (a command input will be added there later by code). Same face, same proportions, same colors in every pose; only the pose changes. Keep the white hair streak on the same side in every frame. Never mirror the character. 16-bit RPG pixel art, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, bright saturated effect colors with a few white highlight pixels, no text, no letters, no numbers, no arrows, no symbols, no labels, no signature, no watermark, no logo, no other characters, no audience, no scenery.
+```
+
+### D7 · 역전파 카운터 (Backprop Counter)
+- 커맨드: **↓ ↙ ← + 약손** · 동작: 맞은 만큼 거꾸로 되돌려 준다. 오차를 뒤로 보내 고치는 역전파처럼.
+- 저장 이름: `images/specials/doctor/D7_showcase.webp`
+- 첨부할 참고 그림: `images/doctor/E13_neutral.png`, `images/_sheets/motion/D7_doc.png`
+
+```
+Pixel art special-move showcase illustration of one original character: chibi scientist (big head, about 2.5 heads tall), thin teal rectangular glasses, spiky black hair with one white streak, small ponytail at the back, white lab coat over black vest and tie, dark trousers, brown shoes. One single wide image, not a sprite sheet and not a grid, aspect ratio 16:9. The same character appears 4 times as a time-lapse of one special move (Backprop Counter): guarding with crossed arms, sliding one step back, a golden glow flashing on the arms, lunging forward with a straight counter punch. The poses are spread from the lower left toward the right, slightly overlapping like a motion sequence, each later pose a little more dynamic. IMPORTANT: the character faces RIGHT in every pose (the attacking hand, leg or prop reaches to the RIGHT). Do not mirror. Between the poses: soft curved motion trails and speed swooshes in the character's colors. Effect: a golden ring-shaped shockwave and a gold star burst at the fist. Background: plain warm beige paper texture (#e8dcc4), soft round ground shadows only under poses that touch the ground. Leave the top-left quarter of the image completely empty (a command input will be added there later by code). Same face, same proportions, same colors in every pose; only the pose changes. Keep the white hair streak on the same side in every frame. Never mirror the character. 16-bit RPG pixel art, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, bright saturated effect colors with a few white highlight pixels, no text, no letters, no numbers, no arrows, no symbols, no labels, no signature, no watermark, no logo, no other characters, no audience, no scenery.
+```

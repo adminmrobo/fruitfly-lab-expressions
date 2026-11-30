@@ -92,6 +92,14 @@
    └─ original/                 # 원본 캐릭터 시트 7장
 ```
 
+## 필살기 쇼케이스 (specials v1.0, 2026-11-30)
+
+캐릭터 6명 × 필살기 3개 = **18개**. 동작 갤러리 [`motions.html#special`](motions.html#special) 맨 위에서 캐릭터를 골라 봅니다. 필살기마다 **필살기 화면**(한 장에 핵심 자세·궤적·충격 효과, 커맨드는 코드로 얹음)과 **동적 화면**(프레임 8장을 궤적 따라 움직이며 잔상·충격 효과)을 나란히 보여 줍니다. 랩타운 3층 추가수련실도 같은 엔진을 씁니다.
+
+- 필살기 화면 그림: Genspark로 만들어 `images/specials/{캐릭터}/{ID}_showcase.webp`(1600×900)로 넣으면 페이지가 자동으로 바꿔 보여 줍니다. 그림이 없으면 프레임으로 합성한 임시 화면이 나옵니다.
+- 초파리(F4~F6)·주판봇(R3~R5)은 필살기 동작 시트가 새로 필요합니다. 시트가 들어오기 전까지 동적 화면은 F1~F3·R1~R2 프레임으로 임시 재생합니다.
+- 프롬프트: [`specs/specials/PROMPTS_specials.md`](specs/specials/PROMPTS_specials.md) · Genspark 대화별 요청문: [`specs/specials/requests/`](specs/specials/requests/) · 명세: [`specs/specials/README.md`](specs/specials/README.md)
+
 ## 동작·의상 라이브러리 (motion v1.1, 2026-11-08)
 
 표정과 별도로, 여섯 캐릭터와 미공개 식구의 **전신 동작 시트 59장(프레임 464장)**을 더했습니다(시아 S1~S15 · 모아 M1~M16 · 미공개 X1A~X3A 포함). 갤러리: [`motions.html`](motions.html) · 명세: [`specs/motions/README.md`](specs/motions/README.md)
@@ -334,6 +342,10 @@ This series is available in the Korean original and six foreign-language edition
    ├─ specs/jupanbot/00_character_core.md   # 세계관·캐릭터 설정서
    └─ original/                 # 원본 캐릭터 시트 7장
 ```
+
+## Special-move showcase (specials v1.0, 2026-11-30)
+
+Six characters × three special moves = **18 moves**, at the top of [`motions.html#special`](motions.en.html#special). Each move shows a **showcase screen** (key poses, path and impact on one image; the command is drawn by code) next to a **dynamic screen** (8 frames moving along the path with afterimages and impact effects). The Lab Town 3F extra training room uses the same engine. Prompts: [`specs/specials/PROMPTS_specials.md`](specs/specials/PROMPTS_specials.md).
 
 ## Motion and outfit library (motion v1.1, 2026-11-08)
 
