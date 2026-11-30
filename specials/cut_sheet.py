@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """4×2 동작 시트를 투명 배경 프레임 8장으로 자른다.
 python3 specials/cut_sheet.py images/_sheets/motion/F4_fly.png fruitfly F4
-- 칸을 고르게 나누고 칸 테두리(격자선) 안쪽만 쓴다.
-- 칸 둘레에서 배경색을 재고, 둘레와 이어진 배경색 영역만 지운다(날개처럼 안쪽의 비슷한 색은 남김).
-- 8칸 모두 같은 자르기 상자(칸 기준 위치)를 써서 점프 높이·발 기준선을 보존한다.
+- 구역을 고르게 나누고 구역 테두리(격자선) 안쪽만 쓴다.
+- 구역 둘레에서 배경색을 재고, 둘레와 이어진 배경색 영역만 지운다(날개처럼 안쪽의 비슷한 색은 남김).
+- 8개 구역 모두 같은 자르기 상자(구역 기준 위치)를 써서 점프 높이·발 기준선을 보존한다.
 - 결과: images/motions/{who}/{ID}_fNN.webp (무손실) 와 frame_size·ground_y 를 출력."""
 import sys, os, json
 import numpy as np
