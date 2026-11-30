@@ -29,3 +29,4 @@
 | v1.18 | 2026-11-30 | [fruitfly_character_db_v1.18_2026-11-30.xlsx](fruitfly_character_db_v1.18_2026-11-30.xlsx) | 설정 시트 그림 36장 반영(generated) — sheet_vector 메모 열에 재생성 권장 1(박사 S1 3D판) · 선택 2(주판봇·초파리 S3) |
 | v1.19 | 2026-11-30 | [fruitfly_character_db_v1.19_2026-11-30.xlsx](fruitfly_character_db_v1.19_2026-11-30.xlsx) | 헤어스타일 설정 스타일 가이드 — H20~H29 10종 추가: hair_styles 30행, hair_vector 90행(새 30행 generated, 그림 60장), hair_sheets 42행(8~11장·3×3 카탈로그·가이드 G1·G2) |
 | v1.20 | 2026-11-30 | [fruitfly_character_db_v1.20_2026-11-30.xlsx](fruitfly_character_db_v1.20_2026-11-30.xlsx) | 설정 시트 박사 S1 3D판을 성인 비율로 재생성해 교체 (sheet_vector 메모), 남은 재생성 선택 2(주판봇·초파리 S3) |
+| v1.21 | 2026-11-30 | [fruitfly_character_db_v1.21_2026-11-30.xlsx](fruitfly_character_db_v1.21_2026-11-30.xlsx) | 상표 출원 시안 trademark_drafts 추가 — 최종 출원 후보 12행(하루 H-1~4 · 시아모아 D-1~4 · AHNBOAT A-1~4) + 1차 시안 v2 9행, generated, 검수 메모 열 |

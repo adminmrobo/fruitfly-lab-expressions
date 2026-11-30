@@ -242,6 +242,13 @@ git push -u origin main
 - 모든 식구는 20대 성인, 그림 안 글자·이름 없음(구획 이름은 페이지에서 얹음), 교복 느낌·노출 없음, 실사판은 가상의 성인 모델. 참고 양식 그림은 배치·구획만 빌리고 저장소에 넣지 않습니다.
 - 현재 상태: 36장 **generated** (2026-11-30). 박사 S1 3D판은 성인 비율로 재생성해 교체, 남은 재생성 선택 2장(주판봇·초파리 S3, 연대 차이 약함). DB `v1.20`의 `sheet_vector` 탭. 외국어판 6개 언어(`sheets.{en,zh,ja,ru,uz,vi}.html`)와 지식 색인(`kg/pages/sheets.html.*`)이 붙어 있습니다.
 
+## 상표 출원 시안 (trademark v1.1, 2026-11-30)
+출원할 세 건 — **조수 하루**(도형 단독), **시아모아**(항상 세트, 듀오 1건), **AHNBOAT 연구선 심볼**(문자 `AHNBOAT`는 사람이 결합) — 의 Genspark 시안입니다. **최종 출원 후보 12장**(H-1~H-4 · D-1~D-4 · A-1~A-4: 컬러 기본 출원본·흑백 출원본·2도/단순화/배지·픽셀)과 그 앞 단계 **1차 시안 v2 9장**(1-A~1-D · 2-A~2-E)을 함께 둡니다. 카드마다 48×48(로고 32×32) 축소본·검수 메모·프롬프트가 붙습니다.
+- 갤러리 페이지: [trademark.html](https://adminmrobo.github.io/fruitfly-lab-expressions/trademark.html)
+- 그림: `images/trademark/{final,v2}/…/*.webp` (+ `_48.png`·`_32.png` 축소본) · 원본 PNG `images/_sheets/trademark/{final,v2}/`
+- 명세: `specs/trademark/README.md` · 설정값: `specs/trademark/trademark.json` · 요청서: `specs/trademark/PROMPTS_final.md`·`PROMPTS_v2.md`
+- 그림은 모두 시안입니다. 고른 안은 사람이 벡터로 다시 그리고 KIPRIS 선행 조사를 거쳐 하루 → 시아모아 → AHNBOAT 순서로 41류·개인 명의 출원합니다. DB `v1.21`의 `trademark_drafts` 탭. 외국어판은 아직 없습니다(한국어 원본만).
+
 ## 캐릭터 DB (엑셀, `db/`)
 캐릭터·표정·동작·헤어·3D 벡터를 한 파일로 모은 DB입니다. 벡터가 바뀔 때마다 `db/fruitfly_character_db_v{판}_{날짜}.xlsx`를 **새 파일로 추가**하고, 이전 판은 지우지 않습니다. 판별 변경 내용은 `db/README.md`.
 
