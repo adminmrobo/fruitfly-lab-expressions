@@ -160,7 +160,7 @@
   },
   "doctor": {
    "ko": "박사",
-   "keep": "숯색 뾰족 머리 + 앞머리 흰 줄 + 작은 꽁지머리, 굵은 눈썹, 청록 사각 안경",
+   "keep": "숯색 뾰족 머리 + 앞머리 흰 줄 + 작은 꽁지머리, 굵은 눈썹, 안경(기본 둥근 안경 · 기분 좋을 때 청록 사각 안경)",
    "palette": "charcoal, white, black, teal, peach",
    "attach": [
     "refs/original/doctor_sheet.png",

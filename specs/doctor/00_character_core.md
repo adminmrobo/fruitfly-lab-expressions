@@ -2,7 +2,7 @@
 id: CORE
 character: 박사 (Professor)
 alias: 없음
-version: 1.1
+version: 1.2
 status: confirmed   # 원본 시트 기준으로 확정
 reference_images: [refs/original/doctor_sheet.png, refs/original/keyart_rivals.png]
 ---
@@ -25,7 +25,7 @@ reference_images: [refs/original/doctor_sheet.png, refs/original/keyart_rivals.p
 | 비율 | **치비** (큰 머리, 작은 몸) |
 | 헤어 | **짙은 숯색 뾰족 머리**, 앞머리에 **흰 줄 한 가닥**, 뒤쪽 **작은 꽁지머리** |
 | 눈썹 | **매우 굵은 검은 눈썹** (표정 표현의 핵심 파츠) |
-| 안경 | **청록색 사각 테 안경** — 모든 표정에서 유지 |
+| 안경 | 기본 **둥근 안경**(저작권 등록 설정화 기준) · **기분이 좋을 때는 청록색 사각 테 안경** — 어느 쪽이든 모든 표정에서 안경을 쓴다 (2026-12-04 확정) |
 | 눈 | 기본은 웃느라 감은 눈(^ ^). 뜬 눈은 작고 검은 눈 |
 | 피부 | 밝은 살구색 |
 | 의상 | **흰 가운 + 검은 조끼 + 검은 넥타이 + 검은 바지 + 검은 구두** |
@@ -42,9 +42,12 @@ reference_images: [refs/original/doctor_sheet.png, refs/original/keyart_rivals.p
 
 원본 2종 → 24종 (12배)
 
+> **안경 규칙 (v1.2, 2026-12-04)** — 박사의 기본 안경은 **둥근 안경**이다(저작권 등록본 C-2026-065435의 설정화 기준). **기분이 좋을 때**(기쁨·환호·뿌듯함·반짝 눈처럼 신난 장면)에는 **청록색 사각 테 안경**으로 바꿔 쓴다. 이 규칙 전에 만든 픽셀 표정 24종은 모두 청록 사각 안경으로 그려져 있으며, 그림과 프롬프트는 그대로 둔다. 새 그림을 요청할 때는 아래 두 토큰 가운데 장면에 맞는 것을 쓰고, 둥근 안경 장면에서는 부정 프롬프트의 `round glasses`를 뺀다.
+
 ## 4. 프롬프트 토큰 (각 표정 명세 7절에 이미 치환되어 있음)
 ```yaml
-CHARACTER_CORE_EN: "the Professor, a chibi male scientist with a big head, dark charcoal spiky hair with a white streak at the front, a small low ponytail at the back, very thick bold black eyebrows, teal-framed rectangular glasses, light peach skin, white lab coat over a black vest, black tie and black slacks"
+CHARACTER_CORE_EN: "the Professor, a chibi male scientist with a big head, dark charcoal spiky hair with a white streak at the front, a small low ponytail at the back, very thick bold black eyebrows, round glasses, light peach skin, white lab coat over a black vest, black tie and black slacks"   # 기본(둥근 안경)
+CHARACTER_CORE_EN_GOOD_MOOD: "... very thick bold black eyebrows, teal-framed rectangular glasses, ..."   # 기분 좋을 때: 안경 부분만 바꾼다
 FRAMING_EN: "chibi upper body portrait from waist up, facing viewer, centered"
 STYLE_EN: "detailed 16-bit SNES-era pixel art, limited palette, crisp pixels, dithering shading, thick dark outlines, cheerful comedy mood, no readable text, no letters, no words"
 BACKGROUND_EN: "plain flat light gray background"
@@ -54,6 +57,6 @@ NEGATIVE_BASE_EN: "blurry, smooth vector art, 3D render, photorealistic, anti-al
 ## 5. 일관성 규칙
 1. **허리 위 상반신**, 같은 크기, 같은 연회색 배경. 치비 비율을 유지합니다.
 2. 생성할 때는 `doctor_sheet.png`를 레퍼런스로 함께 넣습니다.
-3. **안경은 모든 표정에서 유지**합니다. 눈이 렌즈 반사로 가려지는 연출은 E03·E23에만 씁니다.
+3. **안경은 모든 표정에서 유지**합니다. 기본은 둥근 안경, 기분이 좋을 때는 청록 사각 안경입니다(2절). 눈이 렌즈 반사로 가려지는 연출은 E03·E23에만 씁니다.
 4. 표정은 **굵은 눈썹**의 각도로 크게 표현합니다 (원본 캐릭터의 특징).
 5. `E13_neutral`을 가장 먼저 생성해 승인받고, 이후 2차 레퍼런스로 씁니다.
