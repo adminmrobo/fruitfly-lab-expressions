@@ -11,8 +11,8 @@
 | 키 | 내용 | 크기(생성 → 2배) |
 |---|---|---|
 | `ql_<인물>_full` | 전신 정면, 평소 옷차림 | 832×1216 → 1664×2432 |
-| `ql_<인물>_bust` | 가슴 위, 무표정(E13) | 832×1216 → 1664×2432 |
-| `ql_<인물>_face` | 얼굴 확대 | 1024×1024 → 2048×2048 |
+| `ql_<인물>_bust` | 가슴 위, 무표정(E13) — 고른 전신 그림(`out:ql_<인물>_full`)을 확대해 다시 그림 | 1024×1024 → 2048×2048 |
+| `ql_<인물>_face` | 얼굴 확대 — 같은 방식 | 1024×1024 → 2048×2048 |
 
 인물: 하루(`haru`) · 모아(`moa`) · 시아(`sia`) · 박사(`doctor`, 40세 안팎 성인 남성, 꼬마 아님) · 작화선생(`teacher`, 30대 후반)
 
@@ -29,6 +29,9 @@ python qwen_local_hq.py --variants 3
 ```
 - `qwen_local_hq.py`는 `qwen_local.py`에 화질 단계(`--quality fast·high·max`, 기본 high = 8단계)와 2배 키우기(`--upscale 2`, 4x-AnimeSharp)를 더한 판입니다.
 - 추가로 받을 파일: `ComfyUI\models\loras\Qwen-Image-Edit-2511-Lightning-8steps-V1.0-bf16.safetensors` ([lightx2v](https://huggingface.co/lightx2v/Qwen-Image-Edit-2511-Lightning)), `ComfyUI\models\upscale_models\4x-AnimeSharp.safetensors` ([Kim2091/AnimeSharp](https://huggingface.co/Kim2091/AnimeSharp)). 받은 뒤 ComfyUI를 다시 켭니다.
+
+## 바스트·얼굴은 전신에서
+참고 조각(전신·얼굴)을 붙여 바스트·얼굴을 처음부터 만들면, 참고 그림 순서를 바꿔도 전신이 나왔습니다(2026-12-13 두 번 확인). 그래서 바스트·얼굴은 먼저 만든 전신 그림 한 장만 붙이고 "구도만 바꿔 확대"하도록 고쳤습니다. 전신 후보 가운데 다른 것을 골랐다면 그 파일을 `out\ql_<인물>_full.png` 이름으로 바꿔 둔 뒤 바스트·얼굴을 만듭니다.
 
 ## 상태
 - 2026-12-13: 작업 꾸러미(15장, 후보 3장씩) 준비. 그림은 아직 없음 — 고른 그림은 `<인물>/` 폴더에 PNG로 넣습니다.
