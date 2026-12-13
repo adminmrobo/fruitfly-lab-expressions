@@ -11,9 +11,10 @@
 | [`fruitfly`](fruitfly/README.md) | 초파리 | 초파리 연구원 | 6 → 24 (4배) | `fruitfly_sprites_6.png` | 전신 스프라이트 |
 | [`sia`](sia/README.md) | 시아 (No.005) | 메이드 인턴 | 새로 24 (생성 예정) | `sia_sheet.png` (생성 예정) | 가슴 위 바스트업 |
 | [`moa`](moa/README.md) | 모아 (No.006) | 메이드 인턴 | 새로 24 (생성 예정) | `moa_sheet.png` (생성 예정) | 가슴 위 바스트업 |
+| [`teacher`](teacher/README.md) | 작화선생 | Drawing Teacher · 교사 겸 모델 | 새로 24 (E13 임시, 나머지 제작 예정) | `teacher_sheet.png` | 가슴 위 바스트업 |
 | [`x1`](x1/README.md)·[`x2`](x2/README.md)·[`x3`](x3/README.md) | 미공개 (No.007~009) | 실루엣 슬롯 | 새로 24씩 (생성 예정) | `spares_sheet.png` (생성 예정) | 가슴 위 바스트업 |
 
-원본 이미지 위치: `refs/original/`. 공통 화풍은 **16비트 SNES 시대 픽셀 아트**입니다.
+원본 이미지 위치: `refs/original/`. 로컬(Qwen) 전용 참고 그림은 [`refs/qwen_local/`](../refs/qwen_local/README.md). 모든 그림은 [공통 수위 기준](CONTENT_RATING.md)을 따릅니다. 공통 화풍은 **16비트 SNES 시대 픽셀 아트**입니다.
 
 ## 1:1 연결 규칙
 ```

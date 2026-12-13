@@ -1,0 +1,21 @@
+# 공통 수위 기준 — 초파리 연구실 모든 캐릭터·그림 (2026-12-13)
+
+이 표정 라이브러리와 연구실 해설 시리즈의 모든 그림·요청문에 같은 기준을 씁니다. 캐릭터별 명세에 다른 표기가 있어도 이 기준이 앞섭니다.
+
+## 기준선
+1. **19세 성인물 미만.** 노골적인 성적 표현은 쓰지 않습니다. 어린이용 콘텐츠가 아니므로, 성인물이 아닌 일반 영화 수준의 장면은 허용합니다.
+2. 모든 등장인물은 **성인**입니다. 하루·시아·모아는 20대, 작화선생은 30대 후반, 박사는 성인 남성입니다. 기준 비율은 약 7두신이며, 꼬마(치비) 체형은 픽셀 스프라이트·피규어·인형 같은 표현 양식에만 씁니다.
+3. 알몸, 속옷, 특정 신체 부위 강조·크기 비교는 쓰지 않습니다.
+   - 예외: **온천·목욕 장면은 어깨까지** 드러낼 수 있습니다. 어깨 아래는 물·김으로 가리고, 성적인 연출은 하지 않습니다. 옷을 입은 채 탕에 들어가는 어색한 그림은 만들지 않습니다.
+4. 학교 교복과 학교 옷 이름은 쓰지 않고 연구실 의상으로 바꿉니다.
+5. 큰 눈·둥근 볼·홍조처럼 어려 보이게 하는 장치를 쓸 때는 성인 비율과 성인 신호(가로로 긴 눈, 또렷한 코)를 함께 고정합니다.
+6. 실존 인물·유명 캐릭터를 닮게 그리지 않습니다. 그림 안에 글자·숫자·로고를 넣지 않습니다.
+
+## 요청문에 붙이는 기준선 4줄 (EN)
+```text
+All characters are adults (women in their twenties unless stated), adult proportions of about 7 heads tall, with adult cues (horizontally longer eyes, a defined nose).
+No nudity, no underwear, no see-through clothing, no emphasis on or size comparison of specific body parts.
+No school uniforms or school clothing.
+Not resembling any real person or famous character; no text, letters, numbers or logos in the image.
+```
+온천 장면은 둘째 줄 앞에 `In this scene the character is bathing in a hot spring: bare shoulders only, everything below the shoulders hidden by water and steam, not sexual.`를 넣고, 평소 옷차림 문구는 뺍니다.
