@@ -7,9 +7,9 @@ expression_ko: 설명
 expression_en: Explaining
 spec_file: specs/teacher/expressions/E07_explaining.md
 image_file: images/teacher/E07_explaining.png
-image_status: pending   # pending → generated → approved
+image_status: generated   # pending → generated → approved
 core_ref: specs/teacher/00_character_core.md
-reference_images: [refs/original/teacher_sheet.png, images/teacher/E13_neutral.png]
+reference_images: [refs/original/teacher_sheet_pixel.png, images/teacher/E13_neutral.png]
 original_match: "없음 (신규 표정)"
 version: 0.1
 ---

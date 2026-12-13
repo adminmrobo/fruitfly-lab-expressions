@@ -9,8 +9,8 @@ spec_file: specs/teacher/expressions/E13_neutral.md
 image_file: images/teacher/E13_neutral.png
 image_status: generated   # pending → generated → approved
 core_ref: specs/teacher/00_character_core.md
-reference_images: [refs/original/teacher_sheet.png, images/teacher/E13_neutral.png]
-original_match: "작화선생 설정 시트(drawing_lab_12)의 얼굴을 잘라 쓴 임시 기준 그림 — 픽셀판 제작 전"
+reference_images: [refs/original/teacher_sheet_pixel.png, images/teacher/E13_neutral.png]
+original_match: "픽셀 설정 시트(teacher_sheet_pixel.png)의 바스트업과 같은 기준 얼굴"
 version: 0.1
 ---
 

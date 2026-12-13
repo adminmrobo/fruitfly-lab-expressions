@@ -7,9 +7,9 @@ expression_ko: 두려움
 expression_en: Fear
 spec_file: specs/teacher/expressions/E05_fear.md
 image_file: images/teacher/E05_fear.png
-image_status: pending   # pending → generated → approved
+image_status: generated   # pending → generated → approved
 core_ref: specs/teacher/00_character_core.md
-reference_images: [refs/original/teacher_sheet.png, images/teacher/E13_neutral.png]
+reference_images: [refs/original/teacher_sheet_pixel.png, images/teacher/E13_neutral.png]
 original_match: "없음 (신규 표정)"
 version: 0.1
 ---

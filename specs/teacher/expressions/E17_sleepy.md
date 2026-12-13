@@ -7,9 +7,9 @@ expression_ko: 졸림
 expression_en: Sleepy
 spec_file: specs/teacher/expressions/E17_sleepy.md
 image_file: images/teacher/E17_sleepy.png
-image_status: pending   # pending → generated → approved
+image_status: generated   # pending → generated → approved
 core_ref: specs/teacher/00_character_core.md
-reference_images: [refs/original/teacher_sheet.png, images/teacher/E13_neutral.png]
+reference_images: [refs/original/teacher_sheet_pixel.png, images/teacher/E13_neutral.png]
 original_match: "없음 (신규 표정)"
 version: 0.1
 ---

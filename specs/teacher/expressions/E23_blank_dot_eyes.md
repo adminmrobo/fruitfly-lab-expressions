@@ -7,9 +7,9 @@ expression_ko: 멍(점 눈)
 expression_en: Blank Dot Eyes
 spec_file: specs/teacher/expressions/E23_blank_dot_eyes.md
 image_file: images/teacher/E23_blank_dot_eyes.png
-image_status: pending   # pending → generated → approved
+image_status: generated   # pending → generated → approved
 core_ref: specs/teacher/00_character_core.md
-reference_images: [refs/original/teacher_sheet.png, images/teacher/E13_neutral.png]
+reference_images: [refs/original/teacher_sheet_pixel.png, images/teacher/E13_neutral.png]
 original_match: "없음 (신규 표정)"
 version: 0.1
 ---

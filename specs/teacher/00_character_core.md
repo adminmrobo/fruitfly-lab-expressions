@@ -2,9 +2,9 @@
 id: CORE
 character: 작화선생 (Drawing Teacher)
 version: 0.1
-status: draft   # 픽셀 표정 24종 제작 전, E13은 설정 시트에서 잘라 쓴 임시 그림
+status: generated   # 픽셀 표정 24종 완료 (2026-12-13)
 design_source: [drawing_lab_12 ref_teacher_sheet.png (애니풍 설정 시트)]
-reference_images: [refs/original/teacher_sheet.png, refs/qwen_local/_src/teacher_front.png, refs/qwen_local/_src/teacher_face.png]
+reference_images: [refs/original/teacher_sheet_pixel.png, refs/original/teacher_sheet.png, refs/qwen_local/_src/teacher_front.png, refs/qwen_local/_src/teacher_face.png]
 ---
 
 # 작화선생 · 캐릭터 코어 명세
