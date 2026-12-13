@@ -1,0 +1,26 @@
+﻿대화,ID,표정,저장 이름,저장 위치,비율
+01_기본형,B1,작화선생 픽셀 설정 시트,teacher_sheet_pixel.png,refs/original/teacher_sheet_pixel.png,4:3
+01_기본형,E13,기본(중립) — 기준 이미지,E13_neutral.png,images/teacher/E13_neutral.png,1:1
+02_기본감정,E01,기쁨,E01_joy.png,images/teacher/E01_joy.png,1:1
+02_기본감정,E02,슬픔,E02_sadness.png,images/teacher/E02_sadness.png,1:1
+02_기본감정,E03,분노,E03_anger.png,images/teacher/E03_anger.png,1:1
+02_기본감정,E04,놀람,E04_surprise.png,images/teacher/E04_surprise.png,1:1
+02_기본감정,E05,두려움,E05_fear.png,images/teacher/E05_fear.png,1:1
+02_기본감정,E06,혐오,E06_disgust.png,images/teacher/E06_disgust.png,1:1
+03_업무,E07,설명,E07_explaining.png,images/teacher/E07_explaining.png,1:1
+03_업무,E08,안내,E08_guiding.png,images/teacher/E08_guiding.png,1:1
+03_업무,E09,생각,E09_thinking.png,images/teacher/E09_thinking.png,1:1
+03_업무,E10,확인,E10_confirming.png,images/teacher/E10_confirming.png,1:1
+03_업무,E11,사과,E11_apologizing.png,images/teacher/E11_apologizing.png,1:1
+03_업무,E12,응원,E12_cheering.png,images/teacher/E12_cheering.png,1:1
+04_미묘한감정,E14,머쓱함,E14_sheepish.png,images/teacher/E14_sheepish.png,1:1
+04_미묘한감정,E15,당황,E15_flustered.png,images/teacher/E15_flustered.png,1:1
+04_미묘한감정,E16,뿌듯함,E16_proud.png,images/teacher/E16_proud.png,1:1
+04_미묘한감정,E17,졸림,E17_sleepy.png,images/teacher/E17_sleepy.png,1:1
+04_미묘한감정,E18,삐짐,E18_sulking.png,images/teacher/E18_sulking.png,1:1
+05_코믹과장,E19,반짝눈(감동·기대),E19_sparkle_eyes.png,images/teacher/E19_sparkle_eyes.png,1:1
+05_코믹과장,E20,식은땀,E20_sweat_drop.png,images/teacher/E20_sweat_drop.png,1:1
+05_코믹과장,E21,울먹(폭포 눈물),E21_waterfall_tears.png,images/teacher/E21_waterfall_tears.png,1:1
+05_코믹과장,E22,뿔남,E22_puffed_angry.png,images/teacher/E22_puffed_angry.png,1:1
+05_코믹과장,E23,멍(점 눈),E23_blank_dot_eyes.png,images/teacher/E23_blank_dot_eyes.png,1:1
+05_코믹과장,E24,충격,E24_shock.png,images/teacher/E24_shock.png,1:1
