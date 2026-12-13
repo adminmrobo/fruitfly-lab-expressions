@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""[고화질판] Qwen-Image-Edit-2511(로컬 ComfyUI)로 그림을 만든다. qwen_local.py에 화질 단계와 2배 키우기를 더했다.
+"""Qwen-Image-Edit-2511(로컬 ComfyUI)로 그림을 만든다. 화질 단계(기본 8단계)와 2배 키우기가 들어 있다.
 
 화질 단계 (--quality)
   fast : Lightning 4steps LoRA, 4단계 (장당 30~50초) — 이전 qwen_local.py와 같음
@@ -225,7 +225,8 @@ def run_one(c, key, prompt, ref_paths, size, seed, steps, cfg, out_dir, timeout)
 LOCAL_MARK = "Local rules (Qwen):"
 NAME_MAP = {"x1": "X1", "x2": "X2", "x3": "X3", "doc": "the Professor", "prof": "the Professor", "asst": "Haru",
             "haru": "Haru", "sia": "Sia", "moa": "Moa", "teacher": "the drawing teacher", "robot": "the abacus robot",
-            "fly": "the fruit fly"}
+            "fly": "the fruit fly", "doctor": "the Professor", "ql_haru": "Haru", "ql_moa": "Moa", "ql_sia": "Sia",
+            "ql_doctor": "the Professor", "ql_teacher": "the drawing teacher"}
 TEXT_FREE = ("Every board, screen, monitor, paper, book, sign and poster is either blank or shows only a few large, "
              "plain, solid-color shapes with clean edges. Nothing anywhere looks like writing: no letters, no glyphs, "
              "no symbols resembling characters, no numbers, no scribbles, no lines of fake text.")
@@ -238,7 +239,7 @@ def ref_label(r):
         return f"the earlier image {r[4:]}"
     stem = os.path.splitext(os.path.basename(r))[0]
     tok = stem[4:] if stem.startswith("ref_") else stem
-    for suf in ("_sheet", "_anime_base", "_base"):
+    for suf in ("_sheet", "_anime_base", "_base", "_front", "_face", "_full", "_bust"):
         if tok.endswith(suf):
             tok = tok[: -len(suf)]
     return NAME_MAP.get(tok.lower(), tok)
@@ -249,15 +250,20 @@ def localize(j):
     p = j["prompt"]
     if LOCAL_MARK in p:
         return p
+    import re
     refs = j.get("refs", [])[:3]
     lines = []
     if refs:
         mapping = " ".join(f"Picture {i + 1} is the reference for {ref_label(r)}." for i, r in enumerate(refs))
         lines.append(mapping + " Use the pictures only for each character's design (face, hair, colors, outfit); "
                      "do not copy the sheet layout, multiple views, panels, frames or any writing from them. "
-                     "Draw each character once, in a new full scene.")
+                     "Draw each character once, in a new image.")
+    low = p.lower()
+    if re.search(r"close-up|bust|chest up|head and shoulders|portrait", low) and "full body" not in low.split("\n")[0]:
+        crop = "a face close-up (top of the head to the collar)" if "close-up" in low else "a bust portrait cut at the chest"
+        lines.append(f"Framing is strict: {crop}. Even if a reference picture shows the full body, "
+                     "this image must not show the waist, legs or feet.")
     p = p.replace(BOARD_OLD, BOARD_NEW)
-    import re
     for m in re.finditer(r"(man|woman) in (his|her) (forties|fifties|sixties)", p):
         age = {"forties": 45, "fifties": 55, "sixties": 65}[m.group(3)]
         lines.append(f"The {m.group(1)} in {m.group(2)} {m.group(3)} must look clearly about {age} years old: "
