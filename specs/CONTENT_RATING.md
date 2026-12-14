@@ -16,8 +16,11 @@
 ## 요청문에 붙이는 기준선 4줄 (EN)
 ```text
 All characters are adults (women in their twenties unless stated) with adult faces and adult proportions of about 7 heads tall (horizontally longer eyes, a defined nose); never childlike.
-Broadcast-safe, general TV level: natural adult body shapes, fitted everyday clothing and swimwear (one-piece or bikini) in pool or beach scenes are fine, in any pose or camera angle; no nudity, no underwear or lingerie, no see-through clothing, nothing explicit.
+Broadcast-safe, general TV level: natural adult body shapes and fitted everyday clothing are fine, in any pose or camera angle; no nudity, no underwear or lingerie, no see-through clothing, nothing explicit.
 No school uniforms or school clothing.
 Not resembling any real person or famous character; no text, letters, numbers or logos in the image.
 ```
+
+> **수영복 문구는 수영장·바닷가 장면에만 넣는다 (2026-12-15).** 기준선 둘째 줄에 'swimwear'를 늘 붙였더니, 수영과 상관없는 표정 그림 2장(Qwen-Image-2.1)에서 모델이 수영복 차림 여러 칸 시트를 그렸다. 수영장·바닷가 장면일 때만 장면 줄에 `swimwear (one-piece or bikini) is fine in this pool/beach scene`을 덧붙인다.
+
 온천 장면은 둘째 줄 앞에 `In this scene the character is bathing in a hot spring: bare shoulders only, everything below the shoulders hidden by water and steam, not sexual.`를 넣고, 평소 옷차림 문구는 뺍니다.
