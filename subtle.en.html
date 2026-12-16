@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><!-- i18n:switcher --><style data-i18n-sw>.i18n-pick{display:inline-flex;align-items:center;gap:4px;margin:0 8px;font:inherit;font-size:13px;white-space:nowrap}.i18n-pick select{font:inherit;font-size:13px;padding:3px 6px;border-radius:8px;border:1px solid var(--rule,rgba(128,128,128,.5));background:var(--panel,Canvas);color:var(--text,CanvasText)}.i18n-pick.float{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));z-index:9998}#i18nBanner{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9999;font:14px/1.3 var(--font,system-ui,sans-serif)}#i18nBanner>button{border-radius:999px;padding:9px 14px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);color:var(--text,#eceaf3);box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer;font:inherit}#i18nBanner ul{position:absolute;right:0;bottom:calc(100% + 8px);margin:0;padding:6px;list-style:none;min-width:150px;border-radius:12px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);box-shadow:0 8px 24px rgba(0,0,0,.4)}#i18nBanner ul[hidden]{display:none}#i18nBanner a{display:block;padding:7px 10px;border-radius:8px;color:var(--text,#eceaf3);text-decoration:none}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--panel2,#25283a)}#i18nBanner a[aria-current]{color:var(--amber,#f1b646);font-weight:700}@media print{#i18nBanner,.i18n-pick{display:none!important}}</style><script data-i18n-skip>(function(){var C={"langs": [["ko", "한국어"], ["en", "English"], ["zh", "中文"], ["ja", "日本語"], ["uz", "Oʻzbekcha"], ["ru", "Русский"], ["vi", "Tiếng Việt"]], "urls": {"ko": "subtle.html", "en": "subtle.en.html", "zh": "subtle.zh.html", "ja": "subtle.ja.html", "uz": "subtle.uz.html", "ru": "subtle.ru.html", "vi": "subtle.vi.html"}, "cur": "en", "auto": true, "key": "fruitfly_lab_expressions_lang", "hosts": [["#langSw", "append"], ["nav.top .brand", "after"], ["nav .in", "append"], ["nav", "append"]], "banner": true, "select": true},cur=C.cur,ok={},de=document.documentElement;C.langs.forEach(function(l){ok[l[0]]=1});
+function U(l){return C.urls[l]}
+function save(l){try{localStorage.setItem(C.key,l)}catch(e){}}
+function saved(){try{return localStorage.getItem(C.key)}catch(e){return null}}
+function go(l){location.replace(U(l)+'?lang='+l+location.hash)}
+var shown=function(){de.style.visibility=''};
+function tryGo(l){if(location.protocol==='file:'){go(l);return}
+ de.style.visibility='hidden';var t=setTimeout(shown,2500);
+ try{fetch(U(l),{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)go(l);else{clearTimeout(t);shown()}},function(){clearTimeout(t);shown()})}catch(e){clearTimeout(t);shown()}}
+var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+if(q&&ok[q]){save(q);if(q!==cur){tryGo(q);}}
+else if(cur==='ko'&&C.auto){var s=saved(),to=null;
+ if(s&&ok[s]){if(s!=='ko')to=s;}
+ else if(location.protocol!=='file:'){var same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
+  if(!same){var nav=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()});
+   for(var i=0;i<nav.length;i++){if(nav[i]==='ko')break;if(ok[nav[i]]){to=nav[i];break;}}}}
+ if(to)tryGo(to);}
+function pick(l){save(l);location.href=U(l)+'?lang='+l+location.hash;}
+function name(l){for(var i=0;i<C.langs.length;i++)if(C.langs[i][0]===l)return C.langs[i][1];return l}
+function mount(){if(document.getElementById('i18nSel'))return;
+ if(C.select){var w=document.createElement('span');w.className='i18n-pick';w.innerHTML='<span aria-hidden="true">🌐</span>';
+  var s=document.createElement('select');s.id='i18nSel';s.setAttribute('aria-label','Language');
+  C.langs.forEach(function(l){var o=document.createElement('option');o.value=l[0];o.textContent=l[1];if(l[0]===cur)o.selected=true;s.appendChild(o);});
+  s.addEventListener('change',function(){pick(s.value)});w.appendChild(s);var put=false;
+  for(var i=0;i<C.hosts.length&&!put;i++){var h=document.querySelector(C.hosts[i][0]);if(!h)continue;var m=C.hosts[i][1];
+   if(m==='after')h.insertAdjacentElement('afterend',w);else if(m==='before')h.insertAdjacentElement('beforebegin',w);else h.appendChild(w);put=true;}
+  if(!put){w.classList.add('float');document.body.appendChild(w);}}
+ if(C.banner&&!document.getElementById('i18nBanner')){var b=document.createElement('div');b.id='i18nBanner';
+  var bt=document.createElement('button');bt.type='button';bt.setAttribute('aria-haspopup','true');bt.setAttribute('aria-expanded','false');bt.textContent='🌐 '+name(cur);
+  var ul=document.createElement('ul');ul.hidden=true;ul.setAttribute('role','menu');
+  C.langs.forEach(function(l){var li=document.createElement('li'),a=document.createElement('a');a.href=U(l[0])+'?lang='+l[0];a.textContent=l[1];a.lang=l[0];a.setAttribute('role','menuitem');
+   if(l[0]===cur)a.setAttribute('aria-current','true');a.addEventListener('click',function(e){e.preventDefault();pick(l[0])});li.appendChild(a);ul.appendChild(li);});
+  function close(){ul.hidden=true;bt.setAttribute('aria-expanded','false')}
+  bt.addEventListener('click',function(e){e.stopPropagation();ul.hidden=!ul.hidden;bt.setAttribute('aria-expanded',String(!ul.hidden))});
+  document.addEventListener('click',function(e){if(!b.contains(e.target))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();bt.focus&&!ul.hidden&&bt.focus()}});
+  b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher --><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fruit Fly Lab · Subtle Emotional Expressions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f2ee;--panel:#fff;--fg:#1d1b20;--mute:#77727b;--line:#e2ded8;--accent:oklch(0.62 0.15 30);--mono:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box}html,body{margin:0}body{background:var(--bg);color:var(--fg);font-family:"IBM Plex Sans KR",system-ui,sans-serif;font-size:15px;line-height:1.5}
+a{color:inherit}header,main,footer{max-width:1360px;margin:0 auto;padding:0 32px}header{padding-top:40px;padding-bottom:16px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--mute);text-transform:uppercase}h1{font-size:32px;margin:8px 0}
+.lede{color:var(--mute);max-width:820px;margin:0}.links{font-size:14px;margin-top:10px}
+nav{position:sticky;top:0;z-index:4;background:color-mix(in oklab,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:10px 32px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+nav button{border:1px solid var(--line);background:var(--panel);font:inherit;padding:6px 14px;border-radius:999px;cursor:pointer}nav button[aria-pressed=true]{background:var(--fg);color:#fff;border-color:var(--fg)}
+nav .sep{width:1px;height:22px;background:var(--line);margin:0 4px}
+.rules{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:16px 0 0;font-size:14px}.rules b{font-weight:600}.rules ul{margin:6px 0 0;padding-left:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;padding:20px 0 40px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:#2a2b3a}
+.pic{aspect-ratio:1;display:flex;align-items:center;justify-content:center;position:relative;background:#e9e7ef}
+.pic img{width:100%;height:100%;object-fit:contain;image-rendering:pixelated}
+.pic .lab{position:absolute;left:6px;top:6px;font-family:var(--mono);font-size:10px;background:#fff;border:1px solid var(--line);border-radius:4px;padding:0 5px;color:var(--mute)}
+.pic.todo{background:repeating-linear-gradient(45deg,#2a2b3a 0 10px,#25263a 10px 20px);color:#c9c6d6;font-family:var(--mono);font-size:12px;flex-direction:column;gap:2px}.pic.todo b{font-size:22px;color:#fff}
+.body{padding:12px 14px;display:flex;flex-direction:column;gap:6px;min-width:0}.id{font-family:var(--mono);font-size:12px;color:var(--mute)}h3{margin:0;font-size:16px}
+.badge{display:inline-block;font-size:11px;padding:1px 7px;border-radius:5px;border:1px solid var(--line);color:var(--mute);margin:0 4px 0 0}.badge.ok{border-color:#2f9e66;color:#1f7a50}
+.desc{font-size:12.5px;color:#4a4650;font-family:var(--mono);background:#f8f6f2;border:1px solid var(--line);border-radius:6px;padding:6px 8px;word-break:break-word}
+details{font-size:13px}details pre{white-space:pre-wrap;word-break:break-word;background:#f6f4f0;border:1px solid var(--line);padding:8px;border-radius:6px;font-family:var(--mono);font-size:11px}
+.copy{border:1px solid var(--line);background:#fff;border-radius:6px;font:inherit;font-size:12px;padding:3px 9px;cursor:pointer;align-self:flex-start}
+footer{color:var(--mute);font-size:13px;padding-bottom:40px}
+@media (max-width:760px){header,main,footer,nav{padding-left:16px;padding-right:16px}h1{font-size:26px}}
+.grid.sc{grid-template-columns:repeat(auto-fill,minmax(420px,1fr))}
+.shot{position:relative;background:#e9e7ef}.shot img{display:block;width:100%;height:auto}
+.shot .lab{position:absolute;left:8px;top:8px;font-family:var(--mono);font-size:11px;background:#fff;border:1px solid var(--line);border-radius:4px;padding:0 6px;color:var(--mute)}
+.say{font-size:14px;background:#fffbe9;border:1px solid #eadfb4;border-radius:8px;padding:6px 10px}
+.meta{font-size:13px;color:#4a4650;margin:0;padding-left:18px}
+@media (max-width:760px){.grid.sc{grid-template-columns:1fr}}
+.grid.gi{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.grid.gi.wide{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+.thumb{aspect-ratio:1;background:#e9e7ef;display:flex;align-items:center;justify-content:center;position:relative;cursor:zoom-in}
+.wide .thumb{aspect-ratio:16/10}
+.thumb img{max-width:100%;max-height:100%;object-fit:contain}
+.thumb .lab{position:absolute;left:6px;top:6px;font-family:var(--mono);font-size:10px;background:#fff;border:1px solid var(--line);border-radius:4px;padding:0 5px;color:var(--mute)}
+nav .chips{display:flex;gap:6px;flex-wrap:wrap}nav .chips button{padding:4px 10px;font-size:13px}
+nav button.soon{opacity:.55;cursor:default}
+.tm{background:#fff4f0;border:1px solid #f0c9bb;border-radius:8px;padding:6px 10px;font-size:12.5px;color:#8a3a1e}
+.empty{grid-column:1/-1;background:var(--panel);border:1px dashed var(--line);border-radius:12px;padding:28px;text-align:center;color:var(--mute)}
+dialog{border:none;border-radius:14px;padding:0;max-width:min(960px,94vw);width:100%}dialog::backdrop{background:rgba(20,18,24,.55)}
+.dlg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:0}.dlg .im{background:#e9e7ef;display:flex;align-items:center;justify-content:center;padding:12px}.dlg .im img{max-width:100%;max-height:70vh}
+.dlg .tx{padding:16px 18px;display:flex;flex-direction:column;gap:8px;max-height:80vh;overflow:auto}.dlg .x{position:absolute;right:10px;top:8px;border:none;background:#fff;border-radius:999px;width:30px;height:30px;font-size:18px;cursor:pointer}
+@media (max-width:760px){.dlg{grid-template-columns:1fr}}
+</style><style id="subtle-css">.filt{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.filt .lb{font-size:12px;color:var(--mute);margin-right:2px}
+.thumb{aspect-ratio:3/4}.card .cap{font-size:12.5px;color:#4a4650;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.lvdot{display:inline-flex;gap:2px;vertical-align:middle;margin-left:4px}.lvdot i{width:7px;height:7px;border-radius:50%;background:#ddd6cf}.lvdot i.on{background:var(--accent)}
+.famh{grid-column:1/-1;font-size:18px;margin:10px 0 0;border-bottom:1px solid var(--line);padding-bottom:4px}</style><!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix -->
+
+<!-- lab-kg:head -->
+<meta name="citation_title" content="Fruit Fly Lab · Subtle Emotional Expressions">
+<meta name="dc.title" content="Fruit Fly Lab · Subtle Emotional Expressions">
+<meta name="dc.date" content="2026-12-16">
+<meta name="dc.language" content="ko">
+<meta name="dc.type" content="InteractiveResource">
+<meta name="citation_author" content="Ahn Sangsun">
+<meta name="dcterms.isPartOf" content="Fruit Fly Lab · Character Expression Library">
+<!-- /lab-kg:head -->
+<link rel="alternate" hreflang="ko" href="subtle.html"><link rel="alternate" hreflang="en" href="subtle.en.html"><link rel="alternate" hreflang="zh-CN" href="subtle.zh.html"><link rel="alternate" hreflang="ja" href="subtle.ja.html"><link rel="alternate" hreflang="uz" href="subtle.uz.html"><link rel="alternate" hreflang="ru" href="subtle.ru.html"><link rel="alternate" hreflang="vi" href="subtle.vi.html"><link rel="alternate" hreflang="x-default" href="subtle.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"IBM Plex Sans","IBM Plex Sans KR",system-ui,sans-serif}</style>
+<style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head><body>
+<header><div class="eyebrow">Fruit Fly Lab · Subtle Expressions v1.0</div>
+<h1>Subtle Emotional Expressions — faces gathered from the lab series</h1>
+<p class="lede">From the first Structure-First Drawing Lab through drawing_lab_17, and the Character × AI series, only the images whose subject is a facial expression or emotion. They are grouped into six families (joy, surprise, anger, sadness, dislike, fear) plus subtle/mixed and several-emotions comparisons, and ordered weak → medium → strong inside each family. Every image links back to the episode it came from.</p>
+<p class="links"><a href="index.en.html">← Expression Library</a> · <a href="gallery_import.en.html">Gallery Import</a> · <a href="specs/subtle/README.md">README</a> · <a href="specs/subtle/subtle.json">subtle.json</a></p>
+</header>
+<nav aria-label="Emotion family"><div id="fams" class="filt"></div><span class="sep"></span><div id="lvs" class="filt"></div><span class="sep"></span><div id="acts" class="filt"></div></nav>
+<main><div class="rules" id="rules"><b>Fruit Fly Lab · Subtle Emotional Expressions</b> · 2026-12-16 v1.0 · <span id="cnt"></span><ul><li>Selection: images where the expression is the subject. Clothing folds, poses, scenes, art-style and face-structure images, and images already in Gallery Import (GX-E###), are left out.</li><li>Grouping: the family comes from the last expression word in the caption written in the original episode, and the intensity from words like "slightly" (weak) or "wide / squeezed shut / sobbing" (strong). Because it follows the captions, a few images may read differently from their group.</li><li>IDs start at S001. Intentional failure images keep the caption from their episode.</li></ul></div><div class="grid gi" id="grid"></div></main>
+<dialog id="dlg"><button class="x" aria-label="×" onclick="this.closest('dialog').close()">×</button><div class="dlg" id="dlgBody"></div></dialog>
+<!-- lab-kg:body -->
+<section class="kgx kgx-sec" id="kg"><div class="kgx-wrap">
+<h2>Knowledge index — look things up on this page</h2>
+<p class="kgx-sub">This page gathers its concepts, methods, biological counterparts, claims, and open questions in one place. Search, click an item to see its neighbors, and use "Go to explanation" to return to the main text.</p>
+<div id="kg-mount"></div>
+</div></section>
+<section class="kgx kgx-sec" id="export"><div class="kgx-wrap">
+<h2>Ontology & bibliography package — take this page's knowledge with you</h2>
+<p class="kgx-sub">Download the knowledge index as files, with sources. Use them with Zotero (BibTeX, RIS), Protégé (Turtle), Neo4j and Gephi (CSV), or to merge multiple pages (kg.json).</p>
+<div id="export-mount"></div>
+</div></section>
+<script type="application/json" id="kg-raw">{"version": "1.0", "page": "subtle", "nodes": [{"id": "lab:concept/subtle-expression", "type": "Concept", "label": {"ko": "섬세한 감정 표현", "en": "Subtle emotional expression"}, "page": "subtle", "anchor": "#grid", "level": 2, "status": "known", "confidence": "low", "coverage": "explained", "domain": ["drawing"], "definition": {"ko": "같은 감정이라도 눈썹·눈·입·기호의 작은 차이로 세기와 결이 달라지는 표정을 모아 비교하는 묶음이다."}}, {"id": "lab:concept/emotion-family", "type": "Concept", "label": {"ko": "감정 계열", "en": "Emotion family"}, "page": "subtle", "anchor": "#fams", "level": 2, "status": "known", "confidence": "low", "coverage": "explained", "domain": ["drawing"], "definition": {"ko": "기쁨·놀람·분노·슬픔·싫음·두려움 여섯 가지 기본 감정과 섬세·복합, 여러 감정 비교로 나눈 묶음이다."}}, {"id": "lab:concept/intensity", "type": "Concept", "label": {"ko": "감정 세기", "en": "Emotion intensity"}, "page": "subtle", "anchor": "#lvs", "level": 2, "status": "known", "confidence": "low", "coverage": "explained", "domain": ["drawing"], "definition": {"ko": "같은 감정을 약하게·보통·세게로 나눈 정도이다."}}, {"id": "lab:method/caption-grouping", "type": "Method", "label": {"ko": "설명 낱말로 나누기", "en": "Caption-based grouping"}, "page": "subtle", "anchor": "#rules", "level": 2, "status": "known", "confidence": "low", "coverage": "explained", "domain": ["drawing"], "definition": {"ko": "원래 편의 그림 설명에서 마지막 표정 낱말과 세기 낱말을 찾아 계열과 세기를 정하는 방법이다."}}, {"id": "lab:concept/provenance", "type": "Concept", "label": {"ko": "출처 정보", "en": "Provenance"}, "page": "subtle", "anchor": "#dlgBody", "level": 2, "status": "known", "confidence": "low", "coverage": "explained", "domain": ["drawing"], "definition": {"ko": "카드를 누르면 원래 실렸던 편과 파일을 보여 주는 정보이다."}}], "edges": [{"s": "lab:concept/emotion-family", "p": "lab:partOf", "o": "lab:concept/subtle-expression", "anchor": "#fams", "confidence": "low"}, {"s": "lab:concept/intensity", "p": "lab:partOf", "o": "lab:concept/subtle-expression", "anchor": "#lvs", "confidence": "low"}, {"s": "lab:method/caption-grouping", "p": "lab:prerequisiteOf", "o": "lab:concept/emotion-family", "anchor": "#rules", "confidence": "low"}, {"s": "lab:concept/provenance", "p": "lab:relatedTo", "o": "lab:concept/subtle-expression", "anchor": "#dlgBody", "confidence": "low"}]}</script>
+<script type="application/ld+json" id="kg-ld">{"@context": {"@vocab": "urn:lab:", "lab": "urn:lab:", "skos": "http://www.w3.org/2004/02/skos/core#", "schema": "https://schema.org/", "dct": "http://purl.org/dc/terms/"}, "@graph": [{"@id": "urn:lab:page/subtle", "@type": ["schema:LearningResource", "schema:WebPage"], "schema:name": "Fruit Fly Lab · Subtle Emotional Expressions", "schema:dateCreated": "2026-12-16", "schema:version": "1.0", "dct:isPartOf": "초파리 연구실 · 캐릭터 표정 라이브러리", "schema:about": [{"@id": "lab:concept/subtle-expression"}, {"@id": "lab:concept/emotion-family"}, {"@id": "lab:concept/intensity"}, {"@id": "lab:method/caption-grouping"}, {"@id": "lab:concept/provenance"}]}, {"@id": "lab:concept/subtle-expression", "@type": ["lab:Concept", "skos:Concept"], "skos:prefLabel": [{"@value": "섬세한 감정 표현", "@language": "ko"}, {"@value": "Subtle emotional expression", "@language": "en"}], "skos:definition": [{"@value": "같은 감정이라도 눈썹·눈·입·기호의 작은 차이로 세기와 결이 달라지는 표정을 모아 비교하는 묶음이다.", "@language": "ko"}]}, {"@id": "lab:concept/emotion-family", "@type": ["lab:Concept", "skos:Concept"], "skos:prefLabel": [{"@value": "감정 계열", "@language": "ko"}, {"@value": "Emotion family", "@language": "en"}], "skos:definition": [{"@value": "기쁨·놀람·분노·슬픔·싫음·두려움 여섯 가지 기본 감정과 섬세·복합, 여러 감정 비교로 나눈 묶음이다.", "@language": "ko"}]}, {"@id": "lab:concept/intensity", "@type": ["lab:Concept", "skos:Concept"], "skos:prefLabel": [{"@value": "감정 세기", "@language": "ko"}, {"@value": "Emotion intensity", "@language": "en"}], "skos:definition": [{"@value": "같은 감정을 약하게·보통·세게로 나눈 정도이다.", "@language": "ko"}]}, {"@id": "lab:method/caption-grouping", "@type": ["lab:Method", "skos:Concept"], "skos:prefLabel": [{"@value": "설명 낱말로 나누기", "@language": "ko"}, {"@value": "Caption-based grouping", "@language": "en"}], "skos:definition": [{"@value": "원래 편의 그림 설명에서 마지막 표정 낱말과 세기 낱말을 찾아 계열과 세기를 정하는 방법이다.", "@language": "ko"}]}, {"@id": "lab:concept/provenance", "@type": ["lab:Concept", "skos:Concept"], "skos:prefLabel": [{"@value": "출처 정보", "@language": "ko"}, {"@value": "Provenance", "@language": "en"}], "skos:definition": [{"@value": "카드를 누르면 원래 실렸던 편과 파일을 보여 주는 정보이다.", "@language": "ko"}]}]}</script>
+<script type="application/json" id="refs-csl">[]</script>
+<script type="application/json" id="page-meta">{"title": "Fruit Fly Lab · Subtle Emotional Expressions", "number": "01", "series": "초파리 연구실 · 캐릭터 표정 라이브러리", "date": "2026-12-16", "version": "1.0", "creator": [{"name": "안상선", "role": "author"}], "contributor": [{"name": "AI 보조 제작", "role": "assistant"}], "about": ["lab:concept/subtle-expression", "lab:concept/emotion-family", "lab:concept/intensity", "lab:method/caption-grouping", "lab:concept/provenance"], "basedOn": [], "educationalLevel": "입문~중급", "license": "", "url": "https://adminmrobo.github.io/fruitfly-lab-expressions/subtle.en.html", "registry": "KG_00_registry 0.3", "seeAlso": "", "suggestedCitation": "안상선 (2026). 초파리 연구실 · 캐릭터 표정 라이브러리."}</script>
+<!-- /lab-kg:body -->
+<footer>Page WebP files are in <code>images/subtle/</code>; open a card to reach the full-size original in its repository. All images follow the <a href="specs/CONTENT_RATING.md">common content rating</a>. Character names, settings and art are works of M-Robo Inc.</footer>
+<script>
+const T={"fam": "Emotion family", "lv": "Intensity", "act": "Actor", "all": "All", "orig": "Episode", "file": "Original file", "cap": "Caption", "pr": "Image prompt", "copy": "Copy prompt", "copied": "Copied", "none": "No images match.", "multi": "several faces", "fams": {"joy": "Joy", "surprise": "Surprise", "anger": "Anger", "sad": "Sadness", "dislike": "Dislike", "fear": "Fear", "subtle": "Subtle / mixed", "set": "Several emotions"}, "lvs": {"1": "Weak", "2": "Medium", "3": "Strong"}, "acts": {"haru": "Haru", "sia": "Sia", "moa": "Moa", "doctor": "Doctor", "teacher": "Drawing Teacher"}},LANG="en";let D,fam="",lv="",act="";
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const cap=i=>LANG==="ko"?i.caption.ko:(i.caption.en||i.caption.ko);
+const dots=n=>`<span class="lvdot" title="${T.lvs[n]}">${[1,2,3].map(k=>`<i class="${k<=n?"on":""}"></i>`).join("")}</span>`;
+function list(){return D.items.filter(i=>(!fam||i.family===fam)&&(!lv||String(i.level)===lv)&&(!act||i.actors.includes(act)));}
+function chip(k,v,cur,attr,n){return `<button data-${attr}="${k}" aria-pressed="${cur===k}">${v}${n!=null?" "+n:""}</button>`;}
+function render(){
+  document.getElementById("fams").innerHTML=`<span class="lb">${T.fam}</span>`+chip("",T.all,fam,"f",D.items.length)+D.families.map(f=>chip(f.key,T.fams[f.key],fam,"f",f.count)).join("");
+  document.getElementById("lvs").innerHTML=`<span class="lb">${T.lv}</span>`+chip("",T.all,lv,"l")+["1","2","3"].map(k=>chip(k,T.lvs[k],lv,"l")).join("");
+  const A=["haru","sia","moa","teacher","doctor"].filter(a=>D.items.some(i=>i.actors.includes(a)));
+  document.getElementById("acts").innerHTML=`<span class="lb">${T.act}</span>`+chip("",T.all,act,"a")+A.map(a=>chip(a,T.acts[a],act,"a")).join("");
+  const L=list();document.getElementById("cnt").textContent=L.length+" / "+D.items.length;
+  let h="",last="";
+  for(const i of L){ if(!fam&&i.family!==last){h+=`<h2 class="famh">${T.fams[i.family]}</h2>`;last=i.family;}
+   h+=`<article class="card"><div class="thumb" data-id="${i.id}"><span class="lab">${i.id}</span><img src="${esc(i.image_file)}" alt="${esc(cap(i))}" loading="lazy" width="300" height="400"></div>
+   <div class="body"><div class="id">${i.id} · ${T.fams[i.family]}${dots(i.level)}</div>
+   <div>${i.actors.map(a=>`<span class="badge">${esc(T.acts[a]||a)}</span>`).join("")}${i.multi?`<span class="badge">${T.multi}</span>`:""}</div>
+   <div class="cap">${esc(cap(i))}</div></div></article>`;}
+  document.getElementById("grid").innerHTML=h||`<div class="empty">${T.none}</div>`;
+}
+function show(id){const i=D.items.find(x=>x.id===id),s=i.source,raw=`https://github.com/adminmrobo/${s.repo}/blob/main/${s.path}`;
+  document.getElementById("dlgBody").innerHTML=`<div class="im"><img src="${esc(i.image_file)}" alt="${esc(cap(i))}"></div><div class="tx">
+  <div class="id">${i.id} · ${T.fams[i.family]} · ${T.lvs[i.level]} · ${i.size[0]}×${i.size[1]}</div>
+  <div>${i.actors.map(a=>`<span class="badge">${esc(T.acts[a]||a)}</span>`).join("")}</div>
+  <p><b>${T.cap}</b><br>${esc(cap(i))}</p>
+  <ul class="meta"><li>${T.orig}: <a href="${esc(s.site)}">${esc(s.content_title)}</a></li><li>${T.file}: <a href="${esc(raw)}">${esc(s.repo)}/${esc(s.path)}</a></li></ul>
+  ${i.prompt?`<details><summary>${T.pr}</summary><pre>${esc(i.prompt)}</pre><button class="copy" data-copy="${i.id}">${T.copy}</button></details>`:""}
+  </div>`;document.getElementById("dlg").showModal();}
+document.addEventListener("click",e=>{const b=e.target.closest("button"),t=e.target.closest(".thumb");
+  if(t){show(t.dataset.id);return;} if(!b)return;
+  if(b.dataset.f!==undefined){fam=b.dataset.f;render();}
+  else if(b.dataset.l!==undefined){lv=b.dataset.l;render();}
+  else if(b.dataset.a!==undefined){act=b.dataset.a;render();}
+  else if(b.dataset.copy){const i=D.items.find(x=>x.id===b.dataset.copy);navigator.clipboard&&navigator.clipboard.writeText(i.prompt).then(()=>{b.textContent=T.copied;});}
+});
+fetch("specs/subtle/subtle.json").then(r=>r.json()).then(d=>{D=d;render();});
+</script>
+<!-- lab-kg:script -->
+<script src="kg/kgx.en.js"></script>
+<!-- /lab-kg:script -->
+</body></html>
