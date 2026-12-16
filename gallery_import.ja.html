@@ -125,7 +125,7 @@ dialog{border:none;border-radius:14px;padding:0;max-width:min(960px,94vw);width:
 <script>
 let D,cat="expression",chs=new Set();
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const KO={haru:"ハル",doctor:"博士",jupanbot:"アバボット",fruitfly:"ショウジョウバエ",sia:"シア",moa:"モア",x1:"X1",x2:"X2",x3:"X3",money_robo:"MONEY-ROBO"};
+const KO={haru:"ハル",doctor:"博士",jupanbot:"アバボット",fruitfly:"ショウジョウバエ",sia:"シア",teacher:"作画先生",moa:"モア",x1:"X1",x2:"X2",x3:"X3",money_robo:"MONEY-ROBO"};
 const CATS=[["expression","表情"],["pose","ポーズ"],["sheet","設定シート"],["coord3d","3D座標"]];
 function list(){return D.items.filter(i=>i.category===cat&&[...chs].every(c=>i.characters.includes(c)));}
 function render(){

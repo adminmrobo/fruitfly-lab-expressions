@@ -125,7 +125,7 @@ dialog{border:none;border-radius:14px;padding:0;max-width:min(960px,94vw);width:
 <script>
 let D,cat="expression",chs=new Set();
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const KO={haru:"하루",doctor:"박사",jupanbot:"주판봇",fruitfly:"초파리",sia:"시아",moa:"모아",x1:"X1",x2:"X2",x3:"X3",money_robo:"MONEY-ROBO"};
+const KO={haru:"하루",doctor:"박사",jupanbot:"주판봇",fruitfly:"초파리",sia:"시아",teacher:"작화선생",moa:"모아",x1:"X1",x2:"X2",x3:"X3",money_robo:"MONEY-ROBO"};
 const CATS=[["expression","표정"],["pose","포즈"],["sheet","설정 시트"],["coord3d","3D 좌표"]];
 function list(){return D.items.filter(i=>i.category===cat&&[...chs].every(c=>i.characters.includes(c)));}
 function render(){

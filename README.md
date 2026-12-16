@@ -241,6 +241,7 @@ git push -u origin main
 - 그림: `images/gallery_import/{expressions,poses,sheets}/*.webp` · 원본: `images/_sheets/gallery_import/…`
 - 명세: `specs/gallery_import/README.md` · 목록: `specs/gallery_import/gallery_import.json` (원래 저장소·경로·콘텐츠·생성일·프롬프트 포함)
 - 이미 있는 그림(같은 파일·크기나 배경만 다른 사본·같은 표정 ID)과 가져온 그림끼리의 중복은 빼고 가장 큰 원본만 남겼습니다.
+- **v1.1 (2026-12-16)** [구조 먼저 그리기 연구실 17 · 감정 지도 편](https://adminmrobo.github.io/drawing_lab_17/)의 기본 표정 26(기쁨·놀람·분노·슬픔·싫음·두려움 + 몸 쓰기) 그림 152장을 표정(`GX-E070`~`GX-E221`)으로 더했습니다. 표정 작법서 쪽 79장을 배우로 다시 그린 쪽 배치 그림 79장과 가장 큰 얼굴을 옮긴 표정 카드 73장이며, 작화선생 그림이 처음 들어와 캐릭터 고르기에 '작화선생'을 더했습니다. 항목마다 `lab17`(감정 계열·항목·참고 쪽 번호)을 적었습니다. 그림은 GPT 이미지로 만들었습니다.
 
 ## 캐릭터 설정 시트 (sheets v1.4, 2026-11-30)
 한 식구를 여러 각도·표정·부위·화풍·옷으로 한 장에 모은 기준 그림입니다. 다른 해설에서 캐릭터를 같은 모습으로 다시 그릴 때 첨부합니다. **S1 기본 설정 시트**(전신 5각도·얼굴 5각도·표정 5·머리·이목구비·피부·신체 부위·일상 장면 5 — 하루·시아·모아·박사 × 벡터·3D·실사 코스프레판), **S2 레퍼런스·턴어라운드**(바디샷 4·앞옆뒤 3·표정 4·포즈 2, 여섯 식구), **S3 연대별 화풍 4분할**(80·90·2000·2010년대, 여섯 식구), **S4 외출복 프로필 카드**(창가 거실 + 전신 + 얼굴 인셋), **S5 흑백 만화·컬러 애니 표정 9분할**, **S6 컬러 애니 고운 얼굴·개그 얼굴 9분할**(S4~S6은 사람 모습 네 식구) — 모두 36장.
@@ -485,6 +486,7 @@ The seventh axis: images not in this library, picked from the Fruit Fly Lab fami
 - Images: `images/gallery_import/{expressions,poses,sheets}/*.webp` · Originals: `images/_sheets/gallery_import/…`
 - Spec: `specs/gallery_import/README.md` · List: `specs/gallery_import/gallery_import.json` (includes original repository, path, content, creation date, and prompts)
 - Duplicates were removed — images already in the library (same file, same size, or background-only copies, same expression ID) and duplicates among the imported images — keeping only the largest original.
+- **v1.1 (2026-12-16)** Added 152 basic-expression images (`GX-E070`–`GX-E221`) from [Structure-First Drawing Lab 17 · Emotion Coaching](https://adminmrobo.github.io/drawing_lab_17/): 79 page-layout redraws and 73 expression cards. The Drawing Teacher now appears in the character filter. Made with GPT image.
 
 ## Character DB (Excel, `db/`)
 A single file gathering characters, expressions, motions, hair, and 3D vectors. Each time the vectors change, a **new file** is added as `db/fruitfly_character_db_v{version}_{date}.xlsx`, and previous versions are kept. Per-version changes are in `db/README.md`.
