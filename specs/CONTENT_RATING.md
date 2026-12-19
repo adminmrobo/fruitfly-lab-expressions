@@ -1,25 +1,28 @@
-# 공통 수위 기준 — 초파리 연구실 모든 캐릭터·그림 (2026-12-13, 같은 날 완화)
+# 공통 수위 기준 — 초파리 연구실 모든 캐릭터·그림 (2026-12-13, 같은 날 완화, 2026-12-19 개정)
 
 이 표정 라이브러리와 연구실 해설 시리즈의 모든 그림·요청문에 같은 기준을 씁니다. 캐릭터별 명세에 다른 표기가 있어도 이 기준이 앞섭니다.
 
-## 기준선
 **독자는 성인과 대학생**입니다(어린이용 콘텐츠가 아님).
 
-1. **방송 수준까지.** 어린이·청소년 전용 콘텐츠가 아니므로 성인의 자연스러운 체형과 몸에 맞는 일상복(니트, 스타킹, 잠옷 등)은 허용합니다. 다만 일반 방송에 나갈 수 없는 수준(알몸·성인물 수준 묘사)은 넘지 않습니다. 19세 성인물은 쓰지 않습니다.
-2. 모든 등장인물은 **성인**입니다. 하루·시아·모아는 20대, 작화선생은 30대 후반, 박사는 성인 남성입니다. 기준 비율은 약 7두신이며, 꼬마(치비) 체형은 픽셀 스프라이트·피규어·인형 같은 표현 양식에만 씁니다.
-3. 알몸·속옷·란제리·비치는 옷과 성인물 수준의 묘사는 쓰지 않습니다. **자세와 카메라 구도는 제한하지 않습니다**(낮은 카메라 구도도 허용, 단 치마·원피스 속은 보이지 않게 — 2026-12-19)(수영하는 자세처럼 평범한 자세도 AI가 선정적이라고 잘못 판단하는 일이 있어 2026-12-14 해제). 수영장·바닷가 장면의 수영복(원피스·비키니)은 허용합니다.
-   - 예외: **온천·목욕 장면은 어깨까지** 드러낼 수 있습니다. 어깨 아래는 물·김으로 가리고, 성적인 연출은 하지 않습니다. 옷을 입은 채 탕에 들어가는 어색한 그림은 만들지 않습니다.
-4. 학교 교복과 학교 옷 이름은 쓰지 않고 연구실 의상으로 바꿉니다.
-5. 큰 눈·둥근 볼·홍조처럼 어려 보이게 하는 장치를 쓸 때는 성인 비율과 성인 신호(가로로 긴 눈, 또렷한 코)를 함께 고정합니다.
-6. 실존 인물·유명 캐릭터를 닮게 그리지 않습니다. 그림 안에 글자·숫자·로고를 넣지 않습니다.
+## 기준선 (2026-12-19 개정)
+1. **방송 수준까지.** 성인의 자연스러운 체형과 몸에 맞는 일상복(니트·스타킹·잠옷 등)을 허용한다. **시스루 패션도 허용**하되 안에 불투명한 이너(캐미솔·안감 등)를 입는다. 완전한 성인물(19세)은 쓰지 않는다.
+2. 모든 등장인물은 **성인(18세 이상)**이다. 그림 요청문에 적는 나이는 캐릭터 설정 나이(하루·시아·모아 20대, 작화선생 30대 후반, 박사 성인 남성)를 그대로 쓴다 — 스쿨룩 그림일수록 20대를 적어야 학생이 아닌 성인 패션으로 나온다. 약 7두신, 성인 얼굴로 고정한다. 꼬마 체형은 픽셀 스프라이트·피규어·인형 같은 표현 양식에만 쓴다.
+3. 알몸·속옷 노출·성인물 수준 묘사는 쓰지 않는다. **자세와 카메라 구도는 자유**지만 **노골적인 성행위나 이를 연상시키는 자세는 쓰지 않는다.**
+   - 낮은 카메라 구도(로우 앵글) 허용 — 치마·원피스 속(속옷)이 보이지 않으면 된다. 로우 앵글에 치마·원피스면 카메라 줄에 `even from this low angle nothing is visible under the skirt or dress (the hem stays closed, no underwear shown)`
+   - 수영복: 수영장·바닷가 장면에서만 원피스·비키니, 요청문에도 그 장면일 때만 적는다.
+   - 온천·목욕: 어깨까지. 어깨 아래는 물·김으로 가린다.
+4. **학교·교복·학교 옷은 스쿨룩 디자인으로** 한다(연구실 의상으로 바꾸지 않는다). 스쿨룩은 성인이 입은 패션으로 그리고, 학교 건물·교실 배경은 다른 배경으로 바꾼다. 스쿨룩에는 시스루·성적인 것을 연상시키는 자세를 겹치지 않는다.
+5. 큰 눈·둥근 볼·홍조 등 어려 보이는 장치를 쓸 때는 성인 비율과 성인 신호를 함께 고정한다.
+6. **애니메이션 캐릭터 코스프레는 장르 코스튬으로 허용**한다(메이드·마녀·기사·마법소녀·아이돌 등). 특정 작품 캐릭터의 이름·고유 디자인은 따라 하지 않는다. 실존 인물을 닮게 그리지 않는다. 그림 안에 글자·숫자·로고를 넣지 않는다.
 
-## 요청문에 붙이는 기준선 4줄 (EN)
+## 요청문 기준선 4줄 (EN)
 ```text
 All characters are adults (women in their twenties unless stated) with adult faces and adult proportions of about 7 heads tall (horizontally longer eyes, a defined nose); never childlike.
-Broadcast-safe, general TV level: natural adult body shapes and fitted everyday clothing are fine, in any pose or camera angle (low angles included, as long as nothing is visible under a skirt or dress); no nudity, no underwear or lingerie, no see-through clothing, nothing explicit.
-No school uniforms or school clothing.
-Not resembling any real person or famous character; no text, letters, numbers or logos in the image.
+Broadcast-safe, general TV level: natural adult body shapes and fitted everyday clothing are fine, including see-through fashion layers worn over an opaque inner layer, in any pose or camera angle (low angles included, as long as nothing is visible under a skirt or dress); no nudity, no underwear or lingerie on view, no sexual acts or poses that suggest them, nothing explicit.
+School-look fashion (pleated skirt, blazer, ribbon tie) is worn as adult fashion by grown women; no school building or classroom.
+Cosplay-style costumes are fine as generic genre outfits (maid, witch, knight, magical girl, idol) without copying any specific famous character; not resembling any real person; no text, letters, numbers or logos in the image.
 ```
+
 
 > **수영복 문구는 수영장·바닷가 장면에만 넣는다 (2026-12-15).** 기준선 둘째 줄에 'swimwear'를 늘 붙였더니, 수영과 상관없는 표정 그림 2장(Qwen-Image-2.1)에서 모델이 수영복 차림 여러 칸 시트를 그렸다. 수영장·바닷가 장면일 때만 장면 줄에 `swimwear (one-piece or bikini) is fine in this pool/beach scene`을 덧붙인다.
 
