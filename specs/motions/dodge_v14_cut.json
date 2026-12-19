@@ -1,0 +1,68 @@
+{
+ "D11": {
+  "id": "D11",
+  "frame_size": [
+   206,
+   284
+  ],
+  "ground_y": 276,
+  "ref_frame": 1,
+  "frames": [
+   "images/motions/doctor/D11_f01.webp",
+   "images/motions/doctor/D11_f02.webp",
+   "images/motions/doctor/D11_f03.webp",
+   "images/motions/doctor/D11_f04.webp",
+   "images/motions/doctor/D11_f05.webp",
+   "images/motions/doctor/D11_f06.webp",
+   "images/motions/doctor/D11_f07.webp",
+   "images/motions/doctor/D11_f08.webp"
+  ],
+  "bottoms": [
+   276,
+   276,
+   251,
+   277,
+   277,
+   276,
+   276,
+   279
+  ],
+  "row_shift": [
+   0,
+   9
+  ]
+ },
+ "A11": {
+  "id": "A11",
+  "frame_size": [
+   185,
+   247
+  ],
+  "ground_y": 241,
+  "ref_frame": 1,
+  "frames": [
+   "images/motions/haru/A11_f01.webp",
+   "images/motions/haru/A11_f02.webp",
+   "images/motions/haru/A11_f03.webp",
+   "images/motions/haru/A11_f04.webp",
+   "images/motions/haru/A11_f05.webp",
+   "images/motions/haru/A11_f06.webp",
+   "images/motions/haru/A11_f07.webp",
+   "images/motions/haru/A11_f08.webp"
+  ],
+  "bottoms": [
+   241,
+   242,
+   217,
+   241,
+   241,
+   241,
+   242,
+   241
+  ],
+  "row_shift": [
+   0,
+   14
+  ]
+ }
+}

@@ -1,6 +1,6 @@
 # 동작·의상 명세 (motion 라이브러리 v1.1)
 
-표정 라이브러리(E01~E24)와 같은 캐릭터의 **전신 동작 프레임**입니다. 갤러리: [`motions.html`](../../motions.html) · 시트 59장, 프레임 464장 (새 식구·미공개 34장 포함)
+표정 라이브러리(E01~E24)와 같은 캐릭터의 **전신 동작 프레임**입니다. 갤러리: [`motions.html`](../../motions.html) · 시트 67장, 프레임 528장 (새 식구·미공개 34장, 1.3 필살기 6장, 1.4 회피 2장 포함)
 
 ## 연결 규칙
 ```
@@ -49,8 +49,8 @@ specs/motions/motions.json 의 sheets[i]   ↔   images/_sheets/motion/{시트}_
 | R3 | 주판봇 | 필살기 · 주판알 미니배치 난사 | 8 | abacus_mini_batch 1–8 | 왼쪽 | 1.3 |
 | R4 | 주판봇 | 필살기 · 과적합 무한궤도 돌진 | 8 | overfit_tread_rush 1–8 | 왼쪽 | 1.3 |
 | R5 | 주판봇 | 필살기 · 확신 100% 안테나 낙뢰 | 8 | antenna_bolt_of 1–8 | 왼쪽 | 1.3 |
-| D11 | 박사 | 기본 E · 회피 (뒤로 피하기·숙여 피하기) — **제작 예정** | 8 | dodge_back 1–4, dodge_duck 5–8 | 오른쪽 | 1.4 |
-| A11 | 하루 | 기본 E · 회피 (뒤로 피하기·숙여 피하기) — **제작 예정** | 8 | dodge_back 1–4, dodge_duck 5–8 | 왼쪽 | 1.4 |
+| D11 | 박사 | 기본 E · 회피 (뒤로 피하기·숙여 피하기) | 8 | dodge_back 1–4, dodge_duck 5–8 | 오른쪽 | 1.4 |
+| A11 | 하루 | 기본 E · 회피 (뒤로 피하기·숙여 피하기) | 8 | dodge_back 1–4, dodge_duck 5–8 | 왼쪽 | 1.4 |
 
 ## 새 식구 시트
 34장 모두 생성·분할 완료(2026-11-11). 시트당 하나의 배율(시아·모아 S1·M1 기준, 머리 폭으로 검증)로 잘랐고, 칸 안 바닥선을 지켜 점프 높이를 살렸습니다. 프롬프트: [`PROMPTS_interns.md`](PROMPTS_interns.md)
@@ -77,7 +77,7 @@ specs/motions/motions.json 의 sheets[i]   ↔   images/_sheets/motion/{시트}_
 | 사이버 | 청록 회로선 가운, 청록 렌즈, 은색 어깨판 | 청록 회로선 가운, 청록 머리핀, 은색 무릎 보호대 | D8 / A7 | **D10 / A9** |
 
 ## 판 기록
-- **1.4 (예정, 2026-12-19):** 회피 시트 D11·A11 (`planned`). 공격·방어·회피·스킬 네 가지로 움직이는 화면에 회피 전용 동작이 없어서 추가. 프롬프트 [`PROMPTS_v1.4.md`](PROMPTS_v1.4.md), 데이터·7개 언어판 반영은 [`add_dodge_v14.py`](add_dodge_v14.py)
+- **1.4 (2026-12-19):** 회피 시트 D11·A11 (프레임 16장). 공격·방어·회피·스킬 네 가지로 움직이는 화면에 회피 전용 동작이 없어서 추가. 프롬프트 [`PROMPTS_v1.4.md`](PROMPTS_v1.4.md), 자르기 [`../../specials/cut_sheet_v2.py`](../../specials/cut_sheet_v2.py)(칸 경계선 지우기·줄마다 발 높이 맞추기, 결과 [`dodge_v14_cut.json`](dodge_v14_cut.json)), 데이터·7개 언어판 반영 [`add_dodge_v14.py`](add_dodge_v14.py)
 - **1.3 (2026-11-30):** 초파리 F4~F6·주판봇 R3~R5 필살기 시트 6장(프레임 48장). 필살기 쇼케이스용. 프롬프트 [`../specials/PROMPTS_specials.md`](../specials/PROMPTS_specials.md), 자르기 `specials/cut_sheet.py`
 - **1.1 (2026-11-08):** D2·D5·D6을 오른쪽을 보도록 다시 그림(1.0은 왼쪽을 봐서 쓰는 쪽에서 임시 반전했음). 의상별 돌진·필살기 D9·D10·A8·A9, 하루 역전파 카운터 A10 추가. 프롬프트 [`PROMPTS_v1.1.md`](PROMPTS_v1.1.md)
 - **1.0 (2026-11-08):** 시트 20장, 프레임 156장. 프롬프트 [`PROMPTS.md`](PROMPTS.md)
@@ -87,7 +87,7 @@ specs/motions/motions.json 의 sheets[i]   ↔   images/_sheets/motion/{시트}_
 
 | 사이트 | 쓰는 시트 | 상태 |
 |---|---|---|
-| [플레이어의 다음 수 — 마르코프 모델로 읽는 게임 행동](https://adminmrobo.github.io/markov_player/) ([저장소](https://github.com/adminmrobo/markov_player)) | A3 잽·가드·피격 · A11 회피 · A5·A6 필살기 · D3 가드 · D7 역전파 카운터 | 예정 (A11을 받은 뒤 반영) |
+| [플레이어의 다음 수 — 마르코프 모델로 읽는 게임 행동](https://adminmrobo.github.io/markov_player/) ([저장소](https://github.com/adminmrobo/markov_player)) | A3 잽·가드·피격 · A11 회피 · A6 경사하강 킥 · D3 잽·가드·피격 · D7 역전파 카운터 · D11 회피 | 사용 중 (격투 무대 `#stage`, ③ 콤보 그림) |
 
 ## 새 시트를 만들 때
 1. 프롬프트 형식은 `PROMPTS_v1.1.md`를 따릅니다(보는 쪽을 첫 문장 뒤에 못 박음).
@@ -97,3 +97,4 @@ specs/motions/motions.json 의 sheets[i]   ↔   images/_sheets/motion/{시트}_
 ## 알려진 문제
 - R2 환호(1~4)는 주판을 머리 위로 든 탓에 다른 시트보다 몸이 약간 크게 그려졌습니다.
 - F2: 날개 사이 그림자 일부가 옅은 회색으로 남아 있습니다.
+- D11·A11: 4번 칸(착지)이 1번 칸보다 뒤로 물러난 거리가 작게 그려졌습니다. 쓰는 쪽에서 프레임 위치를 옮겨 보정합니다. 생성기가 2줄을 칸 안에서 더 높게 그려서, 자를 때 줄마다 발 높이를 맞췄습니다(D11 9px, A11 14px).

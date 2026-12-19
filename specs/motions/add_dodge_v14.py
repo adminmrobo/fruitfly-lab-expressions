@@ -65,6 +65,13 @@ T = {  # 언어별 문구
     "link": {"ko": "쓰는 사이트 ↓", "en": "Used by ↓", "zh": "使用网站 ↓", "ja": "使用サイト ↓", "uz": "Foydalanuvchi saytlar ↓", "ru": "Где используется ↓", "vi": "Trang sử dụng ↓"},
     "uses": {"ko": "쓰는 시트", "en": "Sheets used", "zh": "使用的图", "ja": "使うシート", "uz": "Foydalaniladigan varaqlar", "ru": "Листы", "vi": "Bảng dùng"},
     "planned": {"ko": "예정", "en": "planned", "zh": "计划中", "ja": "予定", "uz": "rejada", "ru": "в планах", "vi": "dự kiến"},
+    "v14": {"ko": "회피(박사 D11 · 하루 A11, 뒤로 피하기·숙여 피하기)는 1.4에서 더했습니다.",
+            "en": "Dodge (doctor D11 · Haru A11: back-step and duck) was added in 1.4.",
+            "zh": "闪避（博士 D11 · Haru A11：后撤步·下蹲）在 1.4 中加入。",
+            "ja": "回避（博士 D11 · ハル A11：バックステップ・しゃがみ）は 1.4 で追加しました。",
+            "uz": "Chetlanish (doktor D11 · Haru A11: orqaga qadam va egilish) 1.4 da qo'shildi.",
+            "ru": "Уклонение (доктор D11 · Хару A11: шаг назад и нырок) добавлено в 1.4.",
+            "vi": "Né (tiến sĩ D11 · Haru A11: lùi bước và cúi né) được thêm ở bản 1.4."},
     "repo": {"ko": "저장소", "en": "repository", "zh": "仓库", "ja": "リポジトリ", "uz": "ombor", "ru": "репозиторий", "vi": "kho mã"},
 }
 
@@ -79,14 +86,14 @@ USED_BY = [{
               "vi": "Nước đi tiếp theo của người chơi — đọc hành vi game bằng mô hình Markov"},
     "url": "https://adminmrobo.github.io/markov_player/",
     "repo": "https://github.com/adminmrobo/markov_player",
-    "uses": [["A3", "jab·guard·hit"], ["A11", "dodge"], ["A5", "onehot_barrage"], ["A6", "gd_kick"], ["D3", "guard"], ["D7", "backprop_counter"]],
-    "status": "planned",
-    "note": {"ko": "조수(하루)가 공격(잽)·방어(가드)·회피·스킬(필살기)로 움직이고, 박사가 마르코프 모델의 예측대로 막습니다. 맞히면 역전파 카운터, 틀리면 피격. 회피 시트(A11)를 받은 뒤 반영합니다.",
-             "en": "Haru moves with attack (jab), guard, dodge and skill (special); the doctor blocks as the Markov model predicts — a counter when right, a hit when wrong. Goes live once the dodge sheet (A11) arrives.",
-             "zh": "助手（Haru）以攻击（刺拳）·防御（格挡）·闪避·技能（必杀技）行动，博士按马尔可夫模型的预测格挡；猜中则逆传播反击，猜错则受击。收到闪避图（A11）后接入。",
-             "ja": "助手（ハル）が攻撃（ジャブ）・防御（ガード）・回避・スキル（必殺技）で動き、博士がマルコフモデルの予測どおりに受けます。当たれば逆伝播カウンター、外れれば被弾。回避シート（A11）到着後に反映します。",
-             "uz": "Yordamchi (Haru) hujum (zarba), himoya, chetlanish va mahorat (maxsus zarba) bilan harakat qiladi; doktor Markov modeli bashoratiga ko'ra to'sadi — to'g'ri bo'lsa qarshi zarba, xato bo'lsa shikast. Chetlanish varag'i (A11) kelgach qo'shiladi.",
-             "ru": "Ассистент (Хару) атакует (джеб), ставит блок, уклоняется и применяет навык (спецприём); доктор защищается по предсказанию марковской модели: угадал — контрудар, ошибся — получает удар. Подключим после листа уклонения (A11).",
+    "uses": [["A3", "jab·guard·hit"], ["A11", "dodge"], ["A6", "gd_kick"], ["D3", "jab·guard·hit"], ["D7", "backprop_counter"], ["D11", "dodge"]],
+    "status": "live",
+    "note": {"ko": "조수(하루)가 공격(잽)·방어(가드)·회피·스킬(필살기)로 움직이고, 박사가 마르코프 모델의 예측대로 막습니다. 맞히면 역전파 카운터, 틀리면 피격. 회피는 A11 뒤로 피하기를 씁니다.",
+             "en": "Haru moves with attack (jab), guard, dodge and skill (special); the doctor blocks as the Markov model predicts — a counter when right, a hit when wrong. Dodge uses the A11 back-step.",
+             "zh": "助手（Haru）以攻击（刺拳）·防御（格挡）·闪避·技能（必杀技）行动，博士按马尔可夫模型的预测格挡；猜中则逆传播反击，猜错则受击。闪避使用 A11 后撤步。",
+             "ja": "助手（ハル）が攻撃（ジャブ）・防御（ガード）・回避・スキル（必殺技）で動き、博士がマルコフモデルの予測どおりに受けます。当たれば逆伝播カウンター、外れれば被弾。回避は A11 のバックステップを使います。",
+             "uz": "Yordamchi (Haru) hujum (zarba), himoya, chetlanish va mahorat (maxsus zarba) bilan harakat qiladi; doktor Markov modeli bashoratiga ko'ra to'sadi — to'g'ri bo'lsa qarshi zarba, xato bo'lsa shikast. Chetlanish uchun A11 orqaga qadam ishlatiladi.",
+             "ru": "Ассистент (Хару) атакует (джеб), ставит блок, уклоняется и применяет навык (спецприём); доктор защищается по предсказанию марковской модели: угадал — контрудар, ошибся — получает удар. Для уклонения — шаг назад из A11.",
              "vi": "Trợ lý (Haru) dùng tấn công (jab), đỡ, né và kỹ năng (chiêu đặc biệt); tiến sĩ đỡ theo dự đoán của mô hình Markov — đúng thì phản đòn, sai thì trúng đòn. Sẽ dùng khi có bảng né (A11)."},
 }]
 
@@ -101,11 +108,31 @@ def planned_entries(lang):
                     "prompt_en": prompt(ch, face, back)})
     return out
 
+# 받은 그림: specials/cut_sheet_v2.py 결과(dodge_v14_cut.json)와 프레임 파일이 있으면 planned → sheets
+CUT_PATH = os.path.join(ROOT, "specs/motions/dodge_v14_cut.json")
+CUT = json.load(open(CUT_PATH, encoding="utf-8")) if os.path.exists(CUT_PATH) else {}
+RECEIVED = {sid for sid, c in CUT.items() if all(os.path.exists(os.path.join(ROOT, f)) for f in c["frames"])}
+
+def as_sheet(p):
+    c = CUT[p["id"]]
+    order = ["since", "id", "who", "key", "title", "facing", "grid", "n", "frame_size", "ground_y", "ref_frame", "seg", "mirrors", "regen", "use", "sheet", "frames", "prompt_en"]
+    q = {**p, "frame_size": c["frame_size"], "ground_y": c["ground_y"], "ref_frame": c["ref_frame"], "frames": c["frames"],
+         "regen": None}
+    return {k: q[k] for k in order if k in q}
+
+def split(entries):
+    sheets = [as_sheet(p) for p in entries if p["id"] in RECEIVED]
+    planned = [p for p in entries if p["id"] not in RECEIVED]
+    return sheets, planned
+
 # 1) motions.json
-MJ["planned"] = [p for p in MJ.get("planned", []) if p.get("id") not in ("D11", "A11")] + planned_entries("ko")
+_s, _p = split(planned_entries("ko"))
+MJ["sheets"] = [s for s in MJ["sheets"] if s.get("id") not in ("D11", "A11")] + _s
+MJ["planned"] = [p for p in MJ.get("planned", []) if p.get("id") not in ("D11", "A11")] + _p
 MJ["used_by"] = USED_BY
+MJ["source"] = MJ["source"].replace(" · 1.4(예정): 회피 D11·A11 (specs/motions/PROMPTS_v1.4.md)", "")
 if "1.4" not in MJ["source"]:
-    MJ["source"] += " · 1.4(예정): 회피 D11·A11 (specs/motions/PROMPTS_v1.4.md)"
+    MJ["source"] += " · 1.4: 2장 — 회피 D11·A11 (specs/motions/PROMPTS_v1.4.md, 자르기 specials/cut_sheet_v2.py)"
 with open(MJ_PATH, "w", encoding="utf-8") as f:
     json.dump(MJ, f, ensure_ascii=False, indent=1)
 
@@ -180,7 +207,8 @@ def esc(s):
 def section(lang):
     items = []
     for u in USED_BY:
-        tags = "".join(f'<span class="ub-tag{" pl" if sid in ("A11", "D11") else ""}">{sid} · {esc(seg)}{" · " + T["planned"][lang] if sid in ("A11", "D11") else ""}</span>'
+        pend = {"A11", "D11"} - RECEIVED
+        tags = "".join(f'<span class="ub-tag{" pl" if sid in pend else ""}">{sid} · {esc(seg)}{" · " + T["planned"][lang] if sid in pend else ""}</span>'
                        for sid, seg in u["uses"])
         st = f' <span class="ub-tag pl">{T["planned"][lang]}</span>' if u["status"] == "planned" else ""
         items.append(f'<li class="ub-item"><h3><a href="{u["url"]}">{esc(u["title"][lang])}</a>{st}</h3>'
@@ -194,7 +222,9 @@ for lang, fn in FILES.items():
     t = open(path, encoding="utf-8").read()
     m = re.search(r'(<script type="application/json" id="data">)(.*?)(</script>)', t, re.S)
     data = json.loads(m.group(2))
-    data["planned"] = [p for p in data.get("planned", []) if p.get("id") not in ("D11", "A11")] + planned_entries(lang)
+    _s, _p = split(planned_entries(lang))
+    data["sheets"] = [s for s in data["sheets"] if s.get("id") not in ("D11", "A11")] + _s
+    data["planned"] = [p for p in data.get("planned", []) if p.get("id") not in ("D11", "A11")] + _p
     data["used_by"] = [{**{k: v for k, v in u.items() if k not in ("title", "note")}, "title": u["title"][lang], "note": u["note"][lang]} for u in USED_BY]
     t = t[:m.start(2)] + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + t[m.end(2):]
     # 섹션: 갤러리(main) 뒤, 지식 색인 앞
@@ -204,5 +234,15 @@ for lang, fn in FILES.items():
     # 머리말 바로가기
     t = re.sub(r' · <a href="#used-by" data-ub>[^<]*</a>', "", t)
     t = re.sub(r'(<p class="links">.*?)(</p></header>)', lambda mm: mm.group(1) + f' · <a href="#used-by" data-ub>{T["link"][lang]}</a>' + mm.group(2), t, count=1, flags=re.S)
+    # 머리말: 시트·프레임 수, 1.4 회피 한 줄
+    ns, nf = len(data["sheets"]), sum(len(s.get("frames", [])) or s.get("n", 0) for s in data["sheets"])
+    i = t.index('class="lede"'); j = t.index("</p>", i)
+    lede = t[i:j]
+    lede = re.sub(r"(?<!\d)6[57](?!\d)", str(ns), lede, count=1)
+    lede = re.sub(r"(?<!\d)5(12|28)(?!\d)", str(nf), lede, count=1)
+    lede = re.sub(r' <span data-v14>.*?</span>', "", lede)
+    if RECEIVED:
+        lede += f' <span data-v14>{T["v14"][lang]}</span>'
+    t = t[:i] + lede + t[j:]
     open(path, "w", encoding="utf-8").write(t)
-    print(fn, "planned", len(data["planned"]), "used_by", len(data["used_by"]))
+    print(fn, "sheets", ns, "frames", nf, "planned", len(data["planned"]), "used_by", len(data["used_by"]))

@@ -98,6 +98,7 @@
 
 - 필살기 화면 그림: Genspark로 만들어 `images/specials/{캐릭터}/{ID}_showcase.webp`(1600×900)로 넣으면 페이지가 자동으로 바꿔 보여 줍니다. 그림이 없으면 프레임으로 합성한 임시 화면이 나옵니다.
 - 18개 필살기 화면 그림이 모두 들어왔습니다(1360×768). 초파리 F4~F6·주판봇 R3~R5 필살기 동작 시트도 새로 만들어 프레임 48장으로 잘랐습니다(`specials/cut_sheet.py`). 동작 라이브러리는 시트 65장·프레임 512장이 되었습니다.
+- 1.4 (2026-12-19): 회피 시트 D11(박사)·A11(하루)를 더해 시트 67장·프레임 528장. 동작 갤러리에 "이 동작을 쓰는 사이트" 섹션(첫 항목 [markov_player](https://adminmrobo.github.io/markov_player/))을 만들었습니다.
 - 프롬프트: [`specs/specials/PROMPTS_specials.md`](specs/specials/PROMPTS_specials.md) · Genspark 대화별 요청문: [`specs/specials/requests/`](specs/specials/requests/) · 명세: [`specs/specials/README.md`](specs/specials/README.md)
 
 ## 동작·의상 라이브러리 (motion v1.1, 2026-11-08)
