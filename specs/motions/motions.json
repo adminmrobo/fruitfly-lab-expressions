@@ -3,7 +3,7 @@
  "pack": "fight",
  "version": "1.1",
  "date": "2026-11-08",
- "source": "Genspark 생성 시트 (1.0: 20장, 1.1: 8장 — D2·D5·D6 다시 그림, D9·D10·A8·A9·A10 추가). 프롬프트: specs/motions/PROMPTS.md, PROMPTS_v1.1.md · 1.3: 6장 — 초파리 F4~F6·주판봇 R3~R5 필살기(specs/specials/PROMPTS_specials.md)",
+ "source": "Genspark 생성 시트 (1.0: 20장, 1.1: 8장 — D2·D5·D6 다시 그림, D9·D10·A8·A9·A10 추가). 프롬프트: specs/motions/PROMPTS.md, PROMPTS_v1.1.md · 1.3: 6장 — 초파리 F4~F6·주판봇 R3~R5 필살기(specs/specials/PROMPTS_specials.md) · 1.4(예정): 회피 D11·A11 (specs/motions/PROMPTS_v1.4.md)",
  "frame_format": "투명 배경 WebP(무손실), 시트마다 같은 크기 상자, 발 기준선 공통",
  "characters": {
   "doctor": {
@@ -2902,5 +2902,116 @@
    "prompt_en": "Pixel art sprite sheet of one original character: boxy beige retro CRT-monitor robot (about 70% of the doctor's height), dark green screen face with mint pixel eyes and mouth, short antenna topped with a red-brown abacus bead, gray segmented arms, two small tank treads, holding a wooden abacus, side view (3/4 toward the viewer). IMPORTANT: the character faces LEFT in every frame (looking toward the left edge of the image, the attack reaches to the LEFT). Do not mirror. Grid 4 columns x 2 rows, aspect ratio 16:9. special: antenna bolt of 100% certainty, 8 frames, read left to right then top to bottom: raise both arms, the antenna bead glows, lean back proudly, arms high, lightning pose with the antenna, screen face proud, screen face dizzy, recover. Same face, same proportions, same colors in every frame; only the pose changes. No round white head, no yellow eyes, no ball antenna, no chest lights, no floating, no gold coins. Never mirror the character. 16-bit RPG pixel art sprite sheet, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, full body, same character scale and same ground line in every frame, every frame inside its own equal grid cell with empty margin, nothing crossing cell borders, flat solid plain medium gray background (#9e9e9e) with no gradient, no floor, no shadow, no scenery, no text, no letters, no numbers, no labels, no logo, no watermark, no extra visual effects beyond what is described, no motion lines, no speed lines."
   }
  ],
- "planned": []
+ "planned": [
+  {
+   "since": "1.4",
+   "id": "D11",
+   "who": "doctor",
+   "key": "doc_fight_d11",
+   "title": "기본 E · 회피 (뒤로 피하기·숙여 피하기)",
+   "facing": "right",
+   "grid": [
+    2,
+    4
+   ],
+   "n": 8,
+   "seg": {
+    "dodge_back": [
+     1,
+     4
+    ],
+    "dodge_duck": [
+     5,
+     8
+    ]
+   },
+   "mirrors": "A11",
+   "regen": null,
+   "use": "회피 버튼·행동 축 '회피'. markov_player의 공격·방어·회피·스킬 예측 무대",
+   "sheet": "images/_sheets/motion/D11_doc.png",
+   "frames": [],
+   "prompt_en": "Pixel art sprite sheet of one original character: chibi scientist (big head, about 2.5 heads tall), thin teal rectangular glasses, spiky black hair with one white streak, small ponytail at the back, white lab coat over black vest and tie, dark trousers, brown shoes, side view (3/4 toward the viewer). IMPORTANT: the character faces RIGHT in every frame (looking toward the right edge of the image, the opponent is on the RIGHT side). Do not mirror; keep the white hair streak on the same side as in the attached reference. Grid 4 columns x 2 rows, aspect ratio 16:9. Row 1: back-step dodge, 4 frames: ready stance with fists up; lean the upper body back away from an incoming punch from the RIGHT; quick hop backward toward the LEFT, both feet off the ground a little; land and settle in the ready stance, still facing RIGHT. Row 2: duck dodge, 4 frames: bend the knees quickly; duck low with the head down and both forearms raised near the head; stay crouched low, eyes still looking to the RIGHT; spring back up to the ready stance. Same face, same proportions, same colors in every frame; only the pose changes. Keep the white hair streak on the same side in every frame. Never mirror the character. 16-bit RPG pixel art sprite sheet, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, full body, same character scale and same ground line in every frame, every frame inside its own equal grid cell with empty margin, nothing crossing cell borders, flat solid plain medium gray background (#9e9e9e) with no gradient, no floor, no shadow, no scenery, no text, no letters, no numbers, no labels, no logo, no watermark, no extra visual effects beyond what is described, no motion lines, no speed lines, no afterimages."
+  },
+  {
+   "since": "1.4",
+   "id": "A11",
+   "who": "haru",
+   "key": "asst_fight_a11",
+   "title": "기본 E · 회피 (뒤로 피하기·숙여 피하기)",
+   "facing": "left",
+   "grid": [
+    2,
+    4
+   ],
+   "n": 8,
+   "seg": {
+    "dodge_back": [
+     1,
+     4
+    ],
+    "dodge_duck": [
+     5,
+     8
+    ]
+   },
+   "mirrors": "D11",
+   "regen": null,
+   "use": "회피 버튼·행동 축 '회피'. markov_player의 공격·방어·회피·스킬 예측 무대",
+   "sheet": "images/_sheets/motion/A11_asst.png",
+   "frames": [],
+   "prompt_en": "Pixel art sprite sheet of one original character: chibi girl researcher (big head, about 2.5 heads tall, slightly shorter than the doctor), long pink hair with two round buns and a navy streak, blue eyes, white lab coat over lavender hoodie, blue jeans, white sneakers, side view (3/4 toward the viewer). IMPORTANT: the character faces LEFT in every frame (looking toward the left edge of the image, the opponent is on the LEFT side). Do not mirror. Grid 4 columns x 2 rows, aspect ratio 16:9. Row 1: back-step dodge, 4 frames: ready stance with fists up; lean the upper body back away from an incoming punch from the LEFT; quick hop backward toward the RIGHT, both feet off the ground a little; land and settle in the ready stance, still facing LEFT. Row 2: duck dodge, 4 frames: bend the knees quickly; duck low with the head down and both forearms raised near the head; stay crouched low, eyes still looking to the LEFT; spring back up to the ready stance. Same face, same proportions, same colors in every frame; only the pose changes. Keep the navy hair streak on the same side in every frame. Never mirror the character. 16-bit RPG pixel art sprite sheet, crisp pixels, no anti-aliasing blur, bold dark outline (#1d1a22), 2-3 step cel shading with a tiny highlight, full body, same character scale and same ground line in every frame, every frame inside its own equal grid cell with empty margin, nothing crossing cell borders, flat solid plain medium gray background (#9e9e9e) with no gradient, no floor, no shadow, no scenery, no text, no letters, no numbers, no labels, no logo, no watermark, no extra visual effects beyond what is described, no motion lines, no speed lines, no afterimages."
+  }
+ ],
+ "used_by": [
+  {
+   "id": "markov_player",
+   "title": {
+    "ko": "플레이어의 다음 수 — 마르코프 모델로 읽는 게임 행동",
+    "en": "The Player's Next Move — reading game behavior with Markov models",
+    "zh": "玩家的下一步——用马尔可夫模型解读游戏行为",
+    "ja": "プレイヤーの次の一手 — マルコフモデルで読むゲーム行動",
+    "uz": "O'yinchining keyingi yurishi — Markov modellari bilan o'yin xulqini o'qish",
+    "ru": "Следующий ход игрока — игровое поведение через марковские модели",
+    "vi": "Nước đi tiếp theo của người chơi — đọc hành vi game bằng mô hình Markov"
+   },
+   "url": "https://adminmrobo.github.io/markov_player/",
+   "repo": "https://github.com/adminmrobo/markov_player",
+   "uses": [
+    [
+     "A3",
+     "jab·guard·hit"
+    ],
+    [
+     "A11",
+     "dodge"
+    ],
+    [
+     "A5",
+     "onehot_barrage"
+    ],
+    [
+     "A6",
+     "gd_kick"
+    ],
+    [
+     "D3",
+     "guard"
+    ],
+    [
+     "D7",
+     "backprop_counter"
+    ]
+   ],
+   "status": "planned",
+   "note": {
+    "ko": "조수(하루)가 공격(잽)·방어(가드)·회피·스킬(필살기)로 움직이고, 박사가 마르코프 모델의 예측대로 막습니다. 맞히면 역전파 카운터, 틀리면 피격. 회피 시트(A11)를 받은 뒤 반영합니다.",
+    "en": "Haru moves with attack (jab), guard, dodge and skill (special); the doctor blocks as the Markov model predicts — a counter when right, a hit when wrong. Goes live once the dodge sheet (A11) arrives.",
+    "zh": "助手（Haru）以攻击（刺拳）·防御（格挡）·闪避·技能（必杀技）行动，博士按马尔可夫模型的预测格挡；猜中则逆传播反击，猜错则受击。收到闪避图（A11）后接入。",
+    "ja": "助手（ハル）が攻撃（ジャブ）・防御（ガード）・回避・スキル（必殺技）で動き、博士がマルコフモデルの予測どおりに受けます。当たれば逆伝播カウンター、外れれば被弾。回避シート（A11）到着後に反映します。",
+    "uz": "Yordamchi (Haru) hujum (zarba), himoya, chetlanish va mahorat (maxsus zarba) bilan harakat qiladi; doktor Markov modeli bashoratiga ko'ra to'sadi — to'g'ri bo'lsa qarshi zarba, xato bo'lsa shikast. Chetlanish varag'i (A11) kelgach qo'shiladi.",
+    "ru": "Ассистент (Хару) атакует (джеб), ставит блок, уклоняется и применяет навык (спецприём); доктор защищается по предсказанию марковской модели: угадал — контрудар, ошибся — получает удар. Подключим после листа уклонения (A11).",
+    "vi": "Trợ lý (Haru) dùng tấn công (jab), đỡ, né và kỹ năng (chiêu đặc biệt); tiến sĩ đỡ theo dự đoán của mô hình Markov — đúng thì phản đòn, sai thì trúng đòn. Sẽ dùng khi có bảng né (A11)."
+   }
+  }
+ ]
 }
