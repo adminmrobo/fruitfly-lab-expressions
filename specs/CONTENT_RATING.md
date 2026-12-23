@@ -1,8 +1,10 @@
-# 공통 수위 기준 — 초파리 연구실 모든 캐릭터·그림 (2026-12-13, 같은 날 완화, 2026-12-19 개정)
+# 공통 수위 기준 — 초파리 연구실 모든 캐릭터·그림 (2026-12-13, 같은 날 완화, 2026-12-19·12-24 개정)
 
 이 표정 라이브러리와 연구실 해설 시리즈의 모든 그림·요청문에 같은 기준을 씁니다. 캐릭터별 명세에 다른 표기가 있어도 이 기준이 앞섭니다.
 
 **독자는 성인과 대학생**입니다(어린이용 콘텐츠가 아님).
+
+**2026-12-24 개정(가장 앞선다):** 용사물·드라마·RPG 이야기를 담으므로 **15~18세 등급까지** 쓴다. 성인 인물 사이의 **스킨십·포옹·키스를 허용**하고, **노골적인 성묘사·실제 성행위·유사 성행위가 아니면 허용**한다. 노출 의상과 속옷 차림도 노골적이지 않으면 쓸 수 있고, 유두·성기 노출은 노골적인 묘사로 본다. 모든 인물은 성인으로 그리고, 학생처럼 보이는 차림이나 인물에는 성적인 연출을 겹치지 않는다. 아래의 예전 문구가 이보다 엄하면 이 줄을 따른다.
 
 ## 기준선 (2026-12-19 개정)
 1. **방송 수준까지.** 성인의 자연스러운 체형과 몸에 맞는 일상복(니트·스타킹·잠옷 등)을 허용한다. **시스루 패션도 허용**하되 안에 불투명한 이너(캐미솔·안감 등)를 입는다. 완전한 성인물(19세)은 쓰지 않는다.
@@ -18,7 +20,7 @@
 ## 요청문 기준선 4줄 (EN)
 ```text
 All characters are adults (women in their twenties unless stated) with adult faces and adult proportions of about 7 heads tall (horizontally longer eyes, a defined nose); never childlike.
-Broadcast-safe, general TV level: natural adult body shapes and fitted everyday clothing are fine, including see-through fashion layers worn over an opaque inner layer, in any pose or camera angle (low angles included, as long as nothing is visible under a skirt or dress); no nudity, no underwear or lingerie on view, no sexual acts or poses that suggest them, nothing explicit.
+Rated for adult readers (15-18 TV drama and fantasy RPG level): natural adult body shapes, fitted or revealing outfits, affectionate touch, embraces and kisses between adults are fine, in any pose or camera angle (low angles included, as long as nothing is visible under a skirt or dress); no explicit sexual depiction, no sex acts or simulated sex acts, no exposed nipples or genitals.
 School-look fashion (pleated skirt, blazer, ribbon tie) is worn as adult fashion by grown women; no school building or classroom.
 Cosplay-style costumes are fine as generic genre outfits (maid, witch, knight, magical girl, idol) without copying any specific famous character; not resembling any real person; no text, letters, numbers or logos in the image.
 ```
