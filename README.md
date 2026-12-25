@@ -744,7 +744,7 @@ git push -u origin main
 - 图片：`images/phone/{角色}/PH1_selfie3_{pixel|vector}[_G#_装备].png`（按分镜裁出的图 `PH1_p1~p3_…`）
 - 规格：`specs/phone/README.md` · 设定值：`specs/phone/phone.json` · 提示词：`specs/phone/PROMPTS.md`
 - 顶部 12% 留作锁屏时钟位置，台词不放进画面。参考图只借用分镜构成，不使用该作品角色的元素。耳机允许普通设计（圆形耳罩），安全帽需与工厂矢量 U01 的黄色安全帽一致。
-- 当前状态：15 张 **generated**（2026-11-19，768×1360）+ 45 个切图。原 P3 手臂为 3~4 只的 5 张（小茉 G0·G1·G2，茉雅 G2·G3）已在 2026-11-27 单独重新生成 P3 修复（`specs/phone/PROMPTS_p3_fix.md`，原件在 `images/_sheets/phone/p3_regen/`）；剩余 1 张可选重新生成（茉雅 G1，为矢量版但呈像素风）——小茉与茉雅的 P3 自 v1.3 起改为三脚架定时器拍摄
+- 当前状态：15张 **generated**（2026-11-19，768×1360）+ 45张分镜。P3中原本有3~4条手臂的5张（Haru G0·G1·G2，茉雅 G2·G3）已于2026-11-27单独重新生成P3加以修正（`specs/phone/PROMPTS_p3_fix.md`，原稿 `images/_sheets/phone/p3_regen/`）；剩下1张可选重新生成（茉雅 G1，是矢量版却呈像素风）——Haru·茉雅的P3自v1.3起改为三脚架定时拍摄
 
 ## 导入画廊 — 表情·姿势·设定图（gallery_import v1.0，2026-11-27）
 这是从实验室成员画廊（[ahnboat_lab_gallery](https://adminmrobo.github.io/ahnboat_lab_gallery/)）中挑选、复制到本库的、本库没有的图片，第七个板块。表情 69 张（`GX-E###`）· 姿势 26 张（`GX-P###`）· 设定图 31 张（`GX-S###`），共 126 张。3D 坐标用资料（`GX-C###`）计划在下一批追加。
@@ -1261,12 +1261,12 @@ Tushuntirish seriyasining muqovasi, komik kadrlari va karta miniatyuralari kabi 
 - Joriy holat: 6 ta rasm **tasdiqlangan (approved, 2026-11-16)**, ishlatilish joyi optimization_3d_map `first_step_1.html`·`first_step_2.html`.
 
 ## Telefon foni selfi 3 kadr (phone v1.5, 2026-11-27)
-Bu ayollar — **Haru, Sia va Moa** — ning vertikal telefon foniga (9:16) 3 kadrli komiksi. P1 — qoʻllarini koʻtarib quvonish → P2 — yon tomondan hayrat → P3 — selfi, V belgisi yaqin plan. Har bir qahramon uchun **piksel varianti 1 ta + vektor varianti 4 ta** (aksessuar opsiyasi G0 yoʻq, G1 — quloqchin, G2 — niqob, G3 — xavfsizlik kaskasi), jami 15 ta.
+Bu ayol qahramonlar **Haru, Sia va Moa**ning vertikal telefon fonidagi (9:16) 3 kadrli komiksi — P1 qoʻllarni koʻtarib hayqirish → P2 yon profilda hayratlanish → P3 selfi, V-belgi, yaqin plan. Har bir qahramon uchun **1 ta piksel versiya + 4 ta vektor versiya** (jihoz varianti: G0 yoʻq, G1 garnitura, G2 niqob, G3 dubulgʻa), jami 15 ta.
 - Galereya sahifasi: [phone.html](https://adminmrobo.github.io/fruitfly-lab-expressions/phone.uz.html)
 - Rasmlar: `images/phone/{personaj}/PH1_selfie3_{pixel|vector}[_G#_jihoz].png` (kadr bo‘yicha kesilgan `PH1_p1~p3_…`)
 - Spetsifikatsiya: `specs/phone/README.md` · qiymatlar: `specs/phone/phone.json` · promptlar: `specs/phone/PROMPTS.md`
 - Yuqori 12% qulf ekrani soati uchun bo‘sh qoldiriladi, gaplar rasmga kiritilmaydi. Havola rasm faqat kadr tuzilishini oladi, o‘sha asar personajining elementlari ishlatilmaydi. Quloqchin oddiy dizayn (dumaloq quloq qopqog‘i) bo‘lsa ruxsat, xavfsizlik kaskasi ishlab chiqarish vektori U01 bilan bir xil sariq kaska bo‘lishi kerak.
-- Hozirgi holat: 15 ta **generated** tasvir (2026-11-19, 768×1360) + 45 ta kadr. P3da 3–4 ta qoʻl chiqqan 5 ta tasvir (Haru G0·G1·G2, Moa G2·G3) 2026-11-27 da faqat P3 qayta yaratildi (`specs/phone/PROMPTS_p3_fix.md`, asl nusxa `images/_sheets/phone/p3_regen/`); qolgan 1 ta ixtiyoriy qayta yaratish (Moa G1 — vektor variant, lekin piksel uslubida); Haru va Moa P3lari v1.3 dan boshlab shtativ taymer bilan suratga olingan
+- Hozirgi holat: 15 ta **generated** (2026-11-19, 768×1360) + 45 ta kadr. P3da 3–4 ta qoʻli bor edi, shu sababli 5 ta rasm (Haru G0·G1·G2, Moa G2·G3) 2026-11-27 kuni faqat P3ni alohida qayta yaratib tuzatildi (`specs/phone/PROMPTS_p3_fix.md`, asl nusxa `images/_sheets/phone/p3_regen/`); qolgan ixtiyoriy qayta yaratish — 1 ta rasm (Moa G1, vektor versiya, lekin piksel uslubida) — Haru va Moaning P3 kadrlari v1.3 dan boshlab shtativ taymeri bilan suratga olinadi
 
 ## Galereyani import qilish — ifodalar·pozalar·sozlama varaqlari (gallery_import v1.0, 2026-11-27)
 Ettinchi o‘q — oila galereyasi ([ahnboat_lab_gallery](https://adminmrobo.github.io/ahnboat_lab_gallery/))dan bu kutubxonada yo‘q rasmlarni tanlab nusxalab olingan. Ifodalar 69 ta (`GX-E###`) · pozalar 26 ta (`GX-P###`) · sozlama varaqlari 31 ta (`GX-S###`), jami 126. 3D koordinatalar uchun material (`GX-C###`) keyingi to‘plamda qo‘shiladi.
@@ -1522,7 +1522,7 @@ git push -u origin main
 - Текущий статус: 6 изображений **одобрены (approved, 2026-11-16)**, используются в optimization_3d_map `first_step_1.html` и `first_step_2.html`.
 
 ## Три кадра селфи на фоне телефона (phone v1.5, 2026-11-27)
-Трёхкадровый комикс в вертикальном формате телефона (9:16) с женскими персонажами **Хару, Сия и Моа**: P1 — поднимают руки в радости → P2 — профиль, удивление → P3 — крупный план, селфи с «виктори». Для каждого персонажа **1 пиксельный лист + 4 векторных** (вариант без снаряжения G0, G1 — гарнитура, G2 — маска, G3 — каска), всего 15 изображений.
+Трёхкадровый комикс с вертикальным фоном для телефона (9:16) с женскими персонажами **Хару, Сия и Моа** — P1 ура → P2 удивление в профиль → P3 селфи с викторией крупным планом. На каждого персонажа **1 пиксельная версия + 4 векторных** (вариант без экипировки G0, гарнитура G1, маска G2, каска G3), всего 15 изображений.
 - Страница галереи: [phone.html](https://adminmrobo.github.io/fruitfly-lab-expressions/phone.ru.html)
 - Рисунки: `images/phone/{персонаж}/PH1_selfie3_{pixel|vector}[_G#_снаряжение].png` (кадры по отдельности `PH1_p1~p3_…`)
 - Спецификация: `specs/phone/README.md` · значения: `specs/phone/phone.json` · промпты: `specs/phone/PROMPTS.md`
@@ -1783,12 +1783,12 @@ Trục thứ sáu gom tranh cảnh có các thành viên cùng xuất hiện, nh
 - Hiện trạng: 6 ảnh **đã duyệt (approved, 2026-11-16)**, nơi sử dụng optimization_3d_map `first_step_1.html`·`first_step_2.html`.
 
 ## Ảnh selfie nền điện thoại 3 khung (phone v1.5, 2026-11-27)
-Truyện tranh 3 khung nền điện thoại dọc (9:16) của các nhân vật nữ **Haru, Sia, Moa** — P1 giơ tay reo mừng → P2 bất ngờ nhìn nghiêng → P3 cận cảnh tự sướng chữ V. Mỗi nhân vật có **1 bản pixel + 4 bản vector** (không có tùy chọn trang bị G0; G1 tai nghe, G2 khẩu trang, G3 mũ bảo hiểm), tổng 15 tấm.
+Đây là bộ truyện tranh 3 khung với nền điện thoại dọc (9:16) về các nhân vật nữ **Haru, Sia và Moa** — P1 giơ tay hoan hô → P2 nghiêng mặt giật mình → P3 selfie cận cảnh làm dấu chữ V. Mỗi nhân vật có **1 bản pixel + 4 bản vector** (không trang bị G0, tai nghe G1, khẩu trang G2, mũ bảo hộ G3), tổng cộng 15 ảnh.
 - Trang tranh: [phone.html](https://adminmrobo.github.io/fruitfly-lab-expressions/phone.vi.html)
 - Tranh: `images/phone/{nhân vật}/PH1_selfie3_{pixel|vector}[_G#_trang bị].png` (từng khung cắt riêng `PH1_p1~p3_…`)
 - Đặc tả: `specs/phone/README.md` · Giá trị cài đặt: `specs/phone/phone.json` · Prompt: `specs/phone/PROMPTS.md`
 - 12% trên cùng để trống cho vị trí đồng hồ màn hình khóa, lời thoại không đưa vào tranh. Ảnh tham khảo chỉ mượn bố cục khung, không dùng yếu tố nhân vật của tác phẩm đó. Tai nghe kiểu thông thường (chụp tai tròn) được phép; mũ bảo hộ phải cùng màu vàng với mũ bảo hộ vector nhà máy U01.
-- Trạng thái hiện tại: 15 tấm **generated** (2026-11-19, 768×1360) + 45 khung cắt. 5 tấm có P3 bị 3~4 cánh tay (Haru G0·G1·G2, Moa G2·G3) đã được sửa bằng cách chỉ tái tạo riêng P3 vào 2026-11-27 (`specs/phone/PROMPTS_p3_fix.md`, bản gốc `images/_sheets/phone/p3_regen/`); còn 1 tấm tái tạo tùy chọn (Moa G1, bản vector nhưng phong cách pixel) — P3 của Haru·Moa được chụp bằng hẹn giờ trên chân máy từ v1.3
+- Trạng thái hiện tại: 15 ảnh **generated** (2026-11-19, 768×1360) + 45 khung truyện. 5 ảnh có P3 bị 3~4 cánh tay (Haru G0·G1·G2, Moa G2·G3) đã được sửa bằng cách tạo lại riêng P3 vào 2026-11-27 (`specs/phone/PROMPTS_p3_fix.md`, bản gốc `images/_sheets/phone/p3_regen/`); còn 1 ảnh tùy chọn cần tạo lại (Moa G1, là bản vector nhưng lại mang phong cách pixel) — P3 của Haru·Moa từ v1.3 chụp bằng hẹn giờ trên chân máy ba chân
 
 ## Nhập thư viện — biểu cảm·tư thế·sheet thiết lập (gallery_import v1.0, 2026-11-27)
 Thư viện thứ bảy gồm các ảnh chọn từ thư viện thành viên phòng thí nghiệm ([ahnboat_lab_gallery](https://adminmrobo.github.io/ahnboat_lab_gallery/)) mà chưa có trong thư viện này. 69 biểu cảm (`GX-E###`) · 26 tư thế (`GX-P###`) · 31 sheet thiết lập (`GX-S###`), tổng 126 ảnh. Dữ liệu tọa độ 3D (`GX-C###`) sẽ thêm ở đợt sau.
