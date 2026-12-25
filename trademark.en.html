@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><!-- i18n:switcher --><style data-i18n-sw>.i18n-pick{display:inline-flex;align-items:center;gap:4px;margin:0 8px;font:inherit;font-size:13px;white-space:nowrap}.i18n-pick select{font:inherit;font-size:13px;padding:3px 6px;border-radius:8px;border:1px solid var(--rule,rgba(128,128,128,.5));background:var(--panel,Canvas);color:var(--text,CanvasText)}.i18n-pick.float{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));z-index:9998}#i18nBanner{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9999;font:14px/1.3 var(--font,system-ui,sans-serif)}#i18nBanner>button{border-radius:999px;padding:9px 14px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);color:var(--text,#eceaf3);box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer;font:inherit}#i18nBanner ul{position:absolute;right:0;bottom:calc(100% + 8px);margin:0;padding:6px;list-style:none;min-width:150px;border-radius:12px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);box-shadow:0 8px 24px rgba(0,0,0,.4)}#i18nBanner ul[hidden]{display:none}#i18nBanner a{display:block;padding:7px 10px;border-radius:8px;color:var(--text,#eceaf3);text-decoration:none}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--panel2,#25283a)}#i18nBanner a[aria-current]{color:var(--amber,#f1b646);font-weight:700}@media print{#i18nBanner,.i18n-pick{display:none!important}}</style><script data-i18n-skip>(function(){var C={"langs": [["ko", "한국어"], ["en", "English"], ["zh", "中文"], ["ja", "日本語"], ["uz", "Oʻzbekcha"], ["ru", "Русский"], ["vi", "Tiếng Việt"]], "urls": {"ko": "trademark.html", "en": "trademark.en.html", "zh": "trademark.zh.html", "ja": "trademark.ja.html", "uz": "trademark.uz.html", "ru": "trademark.ru.html", "vi": "trademark.vi.html"}, "cur": "en", "auto": true, "key": "fruitfly-lab-expressions_lang", "hosts": [["#langSw", "append"], ["nav.top .brand", "after"], ["nav .in", "append"], ["nav", "append"]], "banner": true, "select": true},cur=C.cur,ok={},de=document.documentElement;C.langs.forEach(function(l){ok[l[0]]=1});
+function U(l){return C.urls[l]}
+function save(l){try{localStorage.setItem(C.key,l)}catch(e){}}
+function saved(){try{return localStorage.getItem(C.key)}catch(e){return null}}
+function go(l){location.replace(U(l)+'?lang='+l+location.hash)}
+var shown=function(){de.style.visibility=''};
+function tryGo(l){if(location.protocol==='file:'){go(l);return}
+ de.style.visibility='hidden';var t=setTimeout(shown,2500);
+ try{fetch(U(l),{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)go(l);else{clearTimeout(t);shown()}},function(){clearTimeout(t);shown()})}catch(e){clearTimeout(t);shown()}}
+var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+if(q&&ok[q]){save(q);if(q!==cur){tryGo(q);}}
+else if(cur==='ko'&&C.auto){var s=saved(),to=null;
+ if(s&&ok[s]){if(s!=='ko')to=s;}
+ else if(location.protocol!=='file:'){var same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
+  if(!same){var nav=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()});
+   for(var i=0;i<nav.length;i++){if(nav[i]==='ko')break;if(ok[nav[i]]){to=nav[i];break;}}}}
+ if(to)tryGo(to);}
+function pick(l){save(l);location.href=U(l)+'?lang='+l+location.hash;}
+function name(l){for(var i=0;i<C.langs.length;i++)if(C.langs[i][0]===l)return C.langs[i][1];return l}
+function mount(){if(document.getElementById('i18nSel'))return;
+ if(C.select){var w=document.createElement('span');w.className='i18n-pick';w.innerHTML='<span aria-hidden="true">🌐</span>';
+  var s=document.createElement('select');s.id='i18nSel';s.setAttribute('aria-label','Language');
+  C.langs.forEach(function(l){var o=document.createElement('option');o.value=l[0];o.textContent=l[1];if(l[0]===cur)o.selected=true;s.appendChild(o);});
+  s.addEventListener('change',function(){pick(s.value)});w.appendChild(s);var put=false;
+  for(var i=0;i<C.hosts.length&&!put;i++){var h=document.querySelector(C.hosts[i][0]);if(!h)continue;var m=C.hosts[i][1];
+   if(m==='after')h.insertAdjacentElement('afterend',w);else if(m==='before')h.insertAdjacentElement('beforebegin',w);else h.appendChild(w);put=true;}
+  if(!put){w.classList.add('float');document.body.appendChild(w);}}
+ if(C.banner&&!document.getElementById('i18nBanner')){var b=document.createElement('div');b.id='i18nBanner';
+  var bt=document.createElement('button');bt.type='button';bt.setAttribute('aria-haspopup','true');bt.setAttribute('aria-expanded','false');bt.textContent='🌐 '+name(cur);
+  var ul=document.createElement('ul');ul.hidden=true;ul.setAttribute('role','menu');
+  C.langs.forEach(function(l){var li=document.createElement('li'),a=document.createElement('a');a.href=U(l[0])+'?lang='+l[0];a.textContent=l[1];a.lang=l[0];a.setAttribute('role','menuitem');
+   if(l[0]===cur)a.setAttribute('aria-current','true');a.addEventListener('click',function(e){e.preventDefault();pick(l[0])});li.appendChild(a);ul.appendChild(li);});
+  function close(){ul.hidden=true;bt.setAttribute('aria-expanded','false')}
+  bt.addEventListener('click',function(e){e.stopPropagation();ul.hidden=!ul.hidden;bt.setAttribute('aria-expanded',String(!ul.hidden))});
+  document.addEventListener('click',function(e){if(!b.contains(e.target))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();bt.focus&&!ul.hidden&&bt.focus()}});
+  b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher --><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fruit Fly Lab · Trademark Application Drafts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--panel:#fff;--fg:#1d1b20;--mute:#77727b;--line:#e2ded8;--mono:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box}html,body{margin:0}body{background:var(--bg);color:var(--fg);font-family:"IBM Plex Sans KR",system-ui,sans-serif;font-size:15px;line-height:1.5}
+a{color:inherit}header,main,footer{max-width:1360px;margin:0 auto;padding:0 32px}header{padding-top:40px;padding-bottom:16px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--mute);text-transform:uppercase}h1{font-size:32px;margin:8px 0}
+.lede{color:var(--mute);max-width:860px;margin:0}.links{font-size:14px;margin-top:10px}
+nav{position:sticky;top:0;z-index:4;background:color-mix(in oklab,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:10px 32px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+nav button{border:1px solid var(--line);background:var(--panel);font:inherit;padding:6px 14px;border-radius:999px;cursor:pointer}nav button[aria-pressed=true]{background:var(--fg);color:#fff;border-color:var(--fg)}
+nav .sep{width:1px;height:22px;background:var(--line);margin:0 4px}
+.box{background:#faf9f7;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:16px 0 0;font-size:14px}.box ol,.box ul{margin:6px 0 0;padding-left:20px}
+table.t{border-collapse:collapse;width:100%;font-size:13.5px;margin-top:6px}table.t td,table.t th{white-space:normal;border-top:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+table.t td:nth-child(3){white-space:nowrap}
+.sw{display:inline-block;width:14px;height:14px;border-radius:3px;border:1px solid #0002;vertical-align:-2px;margin-right:2px}
+h2{font-size:20px;margin:28px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;padding:14px 0 20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.art{aspect-ratio:1/1;background:#fff;border-bottom:1px solid var(--line);position:relative}
+.art img{width:100%;height:100%;object-fit:contain;display:block}
+.mini{position:absolute;right:8px;bottom:8px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:4px;display:flex;align-items:center;gap:6px;font-family:var(--mono);font-size:10px;color:var(--mute)}
+.mini img{width:auto;height:auto;image-rendering:auto}
+.body{padding:12px 14px;display:flex;flex-direction:column;gap:6px;min-width:0}.id{font-family:var(--mono);font-size:12px;color:var(--mute)}h3{margin:0;font-size:16px}
+.badge{display:inline-block;font-size:11px;padding:1px 7px;border-radius:5px;border:1px solid var(--line);color:var(--mute);margin:0 4px 0 0}.badge.main{border-color:#2f6fd1;color:#1f4f9a}.badge.bw{border-color:#1d1b20;color:#1d1b20}
+.rev{font-size:13px;background:#fbf7ef;border-left:3px solid #d9a441;padding:6px 8px;border-radius:0 6px 6px 0}
+details{font-size:13px}details pre{white-space:pre-wrap;word-break:break-word;background:#f6f4f0;border:1px solid var(--line);padding:8px;border-radius:6px;font-family:var(--mono);font-size:11px}
+.row{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid var(--line);background:#fff;border-radius:6px;font:inherit;font-size:12px;padding:3px 9px;cursor:pointer;text-decoration:none}
+footer{color:var(--mute);font-size:13px;padding-bottom:40px}
+@media (max-width:760px){header,main,footer,nav{padding-left:16px;padding-right:16px}h1{font-size:26px}}
+</style>
+<link rel="alternate" hreflang="ko" href="trademark.html"><link rel="alternate" hreflang="en" href="trademark.en.html"><link rel="alternate" hreflang="zh-CN" href="trademark.zh.html"><link rel="alternate" hreflang="ja" href="trademark.ja.html"><link rel="alternate" hreflang="uz" href="trademark.uz.html"><link rel="alternate" hreflang="ru" href="trademark.ru.html"><link rel="alternate" hreflang="vi" href="trademark.vi.html"><link rel="alternate" hreflang="x-default" href="trademark.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"IBM Plex Sans","IBM Plex Sans KR",system-ui,sans-serif}</style>
+<style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head><body>
+<header><div class="eyebrow">Fruit Fly Lab · Trademark Drafts v1.1 · 2026-11-30</div>
+<h1>Trademark Application Drafts</h1>
+<p class="lede">Genspark drafts for the three marks to be filed — <b>Assistant Haru</b> (shape only), <b>Sia & Moa</b> (always as a set, one duo filing), and the <b>AHNBOAT research ship emblem</b>. The top section shows the <b>12 final filing candidates</b> (four options per mark); the bottom section shows the <b>9 first-round drafts v2</b> that came before them. The small image at the bottom right of each card is an actual 48×48 scaled version (logos 32×32). All images here are drafts; the chosen design will be redrawn as a vector by a person and then searched through KIPRIS before filing.</p>
+<p class="links"><a href="index.html">← Expression library</a> · <a href="copyright.html">Copyright registration</a> · <a href="sheets.html">Character sheets</a> · <a href="gallery_import.html">Gallery import</a> · <a href="specs/trademark/README.md">Spec README</a> · <a href="specs/trademark/PROMPTS_final.md">Final prompt sheet</a> · <a href="specs/trademark/PROMPTS_v2.md">v2 prompt sheet</a> · <a href="specs/trademark/trademark.json">trademark.json</a></p>
+</header>
+<nav id="tabs" aria-label="Choose"></nav>
+<main>
+<div class="box" id="targets"></div>
+<div id="sections"></div>
+<div class="box" id="check"></div>
+</main>
+<footer><div class="box" id="tm-notice" style="margin:0 0 16px;color:var(--fg)"><b>Trademark filing notice</b><br>
+'Assistant Haru' (shape) and 'Sia & Moa' (duo shape mark) have been filed with the Korean Intellectual Property Office and are under examination. The images on this page are drafts made before filing and may not be identical to the filed marks.<br>
+The character design sheets (black-and-white) for the six lab members have been registered with the Korea Copyright Commission (2026-12-02, registration nos. C-2026-065432 to C-2026-065437 · <a href="copyright.html">View copyright registration status and creation process</a>).<br>
+Copyright in the character images and settings belongs to the site owner (<a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">Ahn Sangsun</a>) and may not be used commercially without permission.</div>
+Original PNGs (1536×1536) are in <code>images/_sheets/trademark/</code>; web WebP and thumbnails are in <code>images/trademark/</code>. The character DB (Excel) accumulates per version in <a href="db/README.md">db/</a>.</footer>
+<script>
+const G={};let who="all",bw=false;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function card(it,i){
+  const t=G.d.targets[it.who];
+  const cls=/기본 출원/.test(it.role_ko)?"main":/색 무관/.test(it.role_ko)?"bw":"";
+  return `<article class="card"><div class="art"><a href="${it.file}" target="_blank" rel="noopener"><img src="${it.file}" alt="${esc(t.ko)} ${esc(it.variant_ko)}" loading="lazy"></a>
+    <div class="mini" title="Actual ${it.mini_px}px thumbnail"><img src="${it.mini}" width="${it.mini_px}" height="${it.mini_px}" alt="">${it.mini_px}px</div></div>
+   <div class="body"><div class="id">${esc(it.id)} · ${esc(it.who)} · ${it.round==="final"?"최종":"1차 v2"}</div>
+   <h3>${esc(t.ko)} · ${esc(it.variant_ko)}</h3>
+   <div><span class="badge ${cls}">${esc(it.role_ko)}</span><span class="badge">${esc(t.cls)}</span><span class="badge">${esc(it.status)}</span></div>
+   <div class="rev"><b>Review</b> ${esc(it.review_ko)}</div>
+   <details><summary>Prompt</summary><pre>${esc(it.prompt_en)}</pre><pre>Negative: ${esc(it.negative_en)}</pre></details>
+   <div class="row"><button class="btn" data-c="${i}">Copy prompt</button><a class="btn" href="${it.original}" download>Original PNG</a></div>
+   </div></article>`;
+}
+function render(){
+  const D=G.d,keys=Object.keys(D.targets);
+  document.getElementById("tabs").innerHTML=[["all","All"],...keys.map(k=>[k,D.targets[k].ko])].map(([k,n])=>`<button data-k="${k}" aria-pressed="${k===who}">${esc(n)}</button>`).join("")
+   +`<span class="sep"></span><button data-bw="1" aria-pressed="${bw}">Black-and-white / basic filing versions only</button>`;
+  document.getElementById("targets").innerHTML=`<b>Filing targets</b><table class="t"><tr><th>Target</th><th>Mark</th><th>Class</th><th>Fixed value</th><th>Palette</th></tr>${keys.map(k=>{const t=D.targets[k];return `<tr><td><b>${esc(t.ko)}</b></td><td>${esc(t.mark)}</td><td>${esc(t.cls)}</td><td>${esc(t.fixed_ko)}</td><td>${t.palette.map(c=>`<span class="sw" style="background:${c}" title="${c}"></span>`).join("")}</td></tr>`}).join("")}</table>`;
+  document.getElementById("sections").innerHTML=D.rounds.map(r=>{
+    const list=D.items.map((it,i)=>[it,i]).filter(([it])=>it.round===r.id&&(who==="all"||it.who===who)&&(!bw||/기본 출원|색 무관/.test(it.role_ko)));
+    if(!list.length) return "";
+    return `<h2>${esc(r.ko)} <span style="font-weight:400;color:var(--mute);font-size:14px">${list.length} images · <a href="${r.doc}">Prompt sheet</a></span></h2><div class="grid">${list.map(([it,i])=>card(it,i)).join("")}</div>`;
+  }).join("");
+  document.getElementById("check").innerHTML=`<b>Check when choosing</b><ul>${D.checklist_ko.map(c=>`<li>${esc(c)}</li>`).join("")}</ul><b style="display:block;margin-top:8px">Then</b><ol>${D.next_ko.map(c=>`<li>${esc(c)}</li>`).join("")}</ol>`;
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.k){who=b.dataset.k;render();}
+  else if(b.dataset.bw){bw=!bw;render();}
+  else if(b.dataset.c){const it=G.d.items[+b.dataset.c];navigator.clipboard&&navigator.clipboard.writeText(it.prompt_en+"\n\nNegative: "+it.negative_en).then(()=>{b.textContent="Sheet prompt copied";setTimeout(()=>b.textContent="Copy prompt",1400);});}
+});
+fetch("specs/trademark/trademark.json").then(r=>r.json()).then(d=>{G.d=d;const q=new URLSearchParams(location.search).get("c");if(q&&d.targets[q])who=q;render();});
+</script>
+</body></html>

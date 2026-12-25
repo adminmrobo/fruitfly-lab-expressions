@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><!-- i18n:switcher --><style data-i18n-sw>.i18n-pick{display:inline-flex;align-items:center;gap:4px;margin:0 8px;font:inherit;font-size:13px;white-space:nowrap}.i18n-pick select{font:inherit;font-size:13px;padding:3px 6px;border-radius:8px;border:1px solid var(--rule,rgba(128,128,128,.5));background:var(--panel,Canvas);color:var(--text,CanvasText)}.i18n-pick.float{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));z-index:9998}#i18nBanner{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9999;font:14px/1.3 var(--font,system-ui,sans-serif)}#i18nBanner>button{border-radius:999px;padding:9px 14px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);color:var(--text,#eceaf3);box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer;font:inherit}#i18nBanner ul{position:absolute;right:0;bottom:calc(100% + 8px);margin:0;padding:6px;list-style:none;min-width:150px;border-radius:12px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);box-shadow:0 8px 24px rgba(0,0,0,.4)}#i18nBanner ul[hidden]{display:none}#i18nBanner a{display:block;padding:7px 10px;border-radius:8px;color:var(--text,#eceaf3);text-decoration:none}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--panel2,#25283a)}#i18nBanner a[aria-current]{color:var(--amber,#f1b646);font-weight:700}@media print{#i18nBanner,.i18n-pick{display:none!important}}</style><script data-i18n-skip>(function(){var C={"langs": [["ko", "한국어"], ["en", "English"], ["zh", "中文"], ["ja", "日本語"], ["uz", "Oʻzbekcha"], ["ru", "Русский"], ["vi", "Tiếng Việt"]], "urls": {"ko": "copyright.html", "en": "copyright.en.html", "zh": "copyright.zh.html", "ja": "copyright.ja.html", "uz": "copyright.uz.html", "ru": "copyright.ru.html", "vi": "copyright.vi.html"}, "cur": "vi", "auto": true, "key": "fruitfly-lab-expressions_lang", "hosts": [["#langSw", "append"], ["nav.top .brand", "after"], ["nav .in", "append"], ["nav", "append"]], "banner": true, "select": true},cur=C.cur,ok={},de=document.documentElement;C.langs.forEach(function(l){ok[l[0]]=1});
+function U(l){return C.urls[l]}
+function save(l){try{localStorage.setItem(C.key,l)}catch(e){}}
+function saved(){try{return localStorage.getItem(C.key)}catch(e){return null}}
+function go(l){location.replace(U(l)+'?lang='+l+location.hash)}
+var shown=function(){de.style.visibility=''};
+function tryGo(l){if(location.protocol==='file:'){go(l);return}
+ de.style.visibility='hidden';var t=setTimeout(shown,2500);
+ try{fetch(U(l),{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)go(l);else{clearTimeout(t);shown()}},function(){clearTimeout(t);shown()})}catch(e){clearTimeout(t);shown()}}
+var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+if(q&&ok[q]){save(q);if(q!==cur){tryGo(q);}}
+else if(cur==='ko'&&C.auto){var s=saved(),to=null;
+ if(s&&ok[s]){if(s!=='ko')to=s;}
+ else if(location.protocol!=='file:'){var same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
+  if(!same){var nav=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()});
+   for(var i=0;i<nav.length;i++){if(nav[i]==='ko')break;if(ok[nav[i]]){to=nav[i];break;}}}}
+ if(to)tryGo(to);}
+function pick(l){save(l);location.href=U(l)+'?lang='+l+location.hash;}
+function name(l){for(var i=0;i<C.langs.length;i++)if(C.langs[i][0]===l)return C.langs[i][1];return l}
+function mount(){if(document.getElementById('i18nSel'))return;
+ if(C.select){var w=document.createElement('span');w.className='i18n-pick';w.innerHTML='<span aria-hidden="true">🌐</span>';
+  var s=document.createElement('select');s.id='i18nSel';s.setAttribute('aria-label','Language');
+  C.langs.forEach(function(l){var o=document.createElement('option');o.value=l[0];o.textContent=l[1];if(l[0]===cur)o.selected=true;s.appendChild(o);});
+  s.addEventListener('change',function(){pick(s.value)});w.appendChild(s);var put=false;
+  for(var i=0;i<C.hosts.length&&!put;i++){var h=document.querySelector(C.hosts[i][0]);if(!h)continue;var m=C.hosts[i][1];
+   if(m==='after')h.insertAdjacentElement('afterend',w);else if(m==='before')h.insertAdjacentElement('beforebegin',w);else h.appendChild(w);put=true;}
+  if(!put){w.classList.add('float');document.body.appendChild(w);}}
+ if(C.banner&&!document.getElementById('i18nBanner')){var b=document.createElement('div');b.id='i18nBanner';
+  var bt=document.createElement('button');bt.type='button';bt.setAttribute('aria-haspopup','true');bt.setAttribute('aria-expanded','false');bt.textContent='🌐 '+name(cur);
+  var ul=document.createElement('ul');ul.hidden=true;ul.setAttribute('role','menu');
+  C.langs.forEach(function(l){var li=document.createElement('li'),a=document.createElement('a');a.href=U(l[0])+'?lang='+l[0];a.textContent=l[1];a.lang=l[0];a.setAttribute('role','menuitem');
+   if(l[0]===cur)a.setAttribute('aria-current','true');a.addEventListener('click',function(e){e.preventDefault();pick(l[0])});li.appendChild(a);ul.appendChild(li);});
+  function close(){ul.hidden=true;bt.setAttribute('aria-expanded','false')}
+  bt.addEventListener('click',function(e){e.stopPropagation();ul.hidden=!ul.hidden;bt.setAttribute('aria-expanded',String(!ul.hidden))});
+  document.addEventListener('click',function(e){if(!b.contains(e.target))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();bt.focus&&!ul.hidden&&bt.focus()}});
+  b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher --><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phòng thí nghiệm Ruồi giấm · Đăng ký bản quyền nhân vật</title>
+<meta name="description" content="Tình trạng đăng ký bản quyền và quá trình tạo hình thiết kế nhân vật (đen trắng) của 6 thành viên phòng thí nghiệm (trợ lý Haru, thực tập sinh Sia, thực tập sinh Moa, Tiến sĩ, AbaBot, Ruồi giấm)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--panel:#fff;--fg:#1d1b20;--mute:#77727b;--line:#e2ded8;--mono:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box}html,body{margin:0}body{background:var(--bg);color:var(--fg);font-family:"IBM Plex Sans KR",system-ui,sans-serif;font-size:15px;line-height:1.6}
+a{color:inherit}header,main,footer{max-width:1360px;margin:0 auto;padding:0 32px}header{padding-top:40px;padding-bottom:16px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--mute);text-transform:uppercase}h1{font-size:32px;margin:8px 0}
+.lede{color:var(--mute);max-width:860px;margin:0}.links{font-size:14px;margin-top:10px}
+nav{position:sticky;top:0;z-index:4;background:color-mix(in oklab,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:10px 32px;display:flex;gap:8px;flex-wrap:wrap}
+nav a{border:1px solid var(--line);background:var(--panel);padding:5px 13px;border-radius:999px;text-decoration:none;font-size:14px}
+.box{background:#faf9f7;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:16px 0 0;font-size:14px}.box ol,.box ul{margin:6px 0 0;padding-left:20px}
+table.t{border-collapse:collapse;width:100%;font-size:13.5px;margin-top:6px}table.t td,table.t th{border-top:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+table.t td.n{font-family:var(--mono);white-space:nowrap}
+.wrap{overflow-x:auto}
+h2{font-size:22px;margin:40px 0 0;scroll-margin-top:60px}
+.sub{color:var(--mute);font-size:14px;margin:4px 0 0}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:14px 0 6px;align-items:start}
+.step.wide img{max-width:1100px;margin:0 auto}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.step.wide{grid-column:1/-1}
+.step .art{background:#fff;border-bottom:1px solid var(--line)}
+.step img{width:100%;height:auto;display:block}
+.step .body{padding:10px 14px;font-size:14px}
+.step .no{font-family:var(--mono);font-size:12px;color:var(--mute)}
+.step h3{margin:2px 0 4px;font-size:16px}
+.step .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}.btn{border:1px solid var(--line);background:#fff;border-radius:6px;font-size:12px;padding:3px 9px;text-decoration:none}
+.flow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:14px;margin-top:8px}.flow span{border:1px solid var(--line);border-radius:999px;padding:3px 12px;background:#fff}
+.reg{display:inline-block;font-family:var(--mono);font-size:12px;border:1px solid #1d1b20;border-radius:5px;padding:1px 7px;margin-left:6px;vertical-align:3px}
+footer{color:var(--mute);font-size:13px;padding-top:24px;padding-bottom:40px}
+@media (max-width:760px){header,main,footer,nav{padding-left:16px;padding-right:16px}h1{font-size:26px}.steps{grid-template-columns:1fr}}
+</style>
+<link rel="alternate" hreflang="ko" href="copyright.html"><link rel="alternate" hreflang="en" href="copyright.en.html"><link rel="alternate" hreflang="zh-CN" href="copyright.zh.html"><link rel="alternate" hreflang="ja" href="copyright.ja.html"><link rel="alternate" hreflang="uz" href="copyright.uz.html"><link rel="alternate" hreflang="ru" href="copyright.ru.html"><link rel="alternate" hreflang="vi" href="copyright.vi.html"><link rel="alternate" hreflang="x-default" href="copyright.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"IBM Plex Sans",system-ui,sans-serif}</style>
+<style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head><body>
+<header><div class="eyebrow">Fruit Fly Lab · Copyright Registration · 2026-12-03</div>
+<h1>Đăng ký bản quyền nhân vật</h1>
+<p class="lede">Đã đăng ký bản quyền cho <b>bản vẽ thiết kế nhân vật (đen trắng)</b> của 6 thành viên phòng thí nghiệm (trợ lý Haru, thực tập sinh Sia, thực tập sinh Moa, Tiến sĩ, AbaBot, Ruồi giấm) tại Cục Bản quyền Hàn Quốc. Bên dưới đăng đầy đủ <b>① Bản gốc cuối → ② Quá trình tạo → ③ Bản nộp cuối</b> của từng nhân vật. Nét của bản nộp đăng ký đã được chỉnh bằng AI tạo sinh, và quá trình đó cũng được công khai, không giấu.</p>
+<p class="links"><a href="index.html">← Thư viện biểu cảm</a> · <a href="trademark.html">Bản phác đăng ký nhãn hiệu</a> · <a href="sheets.html">Bảng thiết kế nhân vật</a></p>
+</header>
+<nav aria-label="Đi tới nhân vật">
+<a href="#haru">Trợ lý Haru</a><a href="#sia">Thực tập sinh Sia</a><a href="#moa">Thực tập sinh Moa</a><a href="#doctor">Tiến sĩ</a><a href="#jupanbot">AbaBot</a><a href="#fruitfly">Ruồi giấm</a>
+</nav>
+<main>
+
+<div class="box"><b>Tình trạng đăng ký</b>
+<div class="wrap"><table class="t">
+<tr><th>Số đăng ký</th><th>Tên tác phẩm</th><th>Loại</th><th>Ngày sáng tác</th><th>Ngày công bố</th><th>Ngày đăng ký</th></tr>
+<tr><td class="n">C-2026-065434</td><td><a href="#haru">Bản thiết kế nhân vật trợ lý Haru (đen trắng)</a></td><td>Tác phẩm mỹ thuật › Mỹ thuật ứng dụng › Nhân vật</td><td class="n">2026-03-15</td><td class="n">2026-10-26</td><td class="n">2026-12-02</td></tr>
+<tr><td class="n">C-2026-065432</td><td><a href="#sia">Bản thiết kế nhân vật thực tập sinh Sia (đen trắng)</a></td><td>Tác phẩm mỹ thuật › Mỹ thuật ứng dụng › Nhân vật</td><td class="n">2026-03-15</td><td class="n">2026-10-26</td><td class="n">2026-12-02</td></tr>
+<tr><td class="n">C-2026-065433</td><td><a href="#moa">Bản thiết kế nhân vật thực tập sinh Moa (đen trắng)</a></td><td>Tác phẩm mỹ thuật › Mỹ thuật ứng dụng › Nhân vật</td><td class="n">2026-03-15</td><td class="n">2026-10-26</td><td class="n">2026-12-02</td></tr>
+<tr><td class="n">C-2026-065435</td><td><a href="#doctor">Bản thiết kế nhân vật Tiến sĩ (đen trắng)</a></td><td>Tác phẩm mỹ thuật › Mỹ thuật ứng dụng › Nhân vật</td><td class="n">2026-03-15</td><td class="n">2026-10-26</td><td class="n">2026-12-02</td></tr>
+<tr><td class="n">C-2026-065436</td><td><a href="#jupanbot">Bản thiết kế nhân vật AbaBot (đen trắng)</a></td><td>Tác phẩm mỹ thuật › Mỹ thuật ứng dụng › Nhân vật</td><td class="n">2026-03-15</td><td class="n">2026-10-26</td><td class="n">2026-12-02</td></tr>
+<tr><td class="n">C-2026-065437</td><td><a href="#fruitfly">Bản thiết kế nhân vật Ruồi giấm (đen trắng)</a></td><td>Tác phẩm mỹ thuật › Mỹ thuật ứng dụng › Nhân vật</td><td class="n">2026-03-15</td><td class="n">2026-10-26</td><td class="n">2026-12-02</td></tr>
+</table></div>
+Tác giả: Ahn Sangsun · Cơ quan đăng ký: Cục Bản quyền Hàn Quốc · Ngày cấp giấy chứng nhận 2026-12-03</div>
+
+<div class="box"><b>Cách đọc ba hình</b>
+<div class="flow"><span>① Bản gốc cuối</span>→<span>② Quá trình tạo</span>→<span>③ Bản nộp cuối</span></div>
+<ul>
+<li><b>① Bản gốc cuối</b> — Bản thiết kế định hình ngoại hình nhân vật theo ba hướng: chính diện, bên hông và sau lưng. Kiểu tóc, trang phục, đạo cụ đều được quyết định ở đây.</li>
+<li><b>② Quá trình tạo</b> — Màn hình hội thoại khi đưa ① vào AI tạo sinh (Qwen3.8-Max) và yêu cầu <i>"Tạo từng nhân vật thành hình vẽ bằng nét đơn (đen) như thể được vẽ bằng Photoshop từ đầu."</i>. Thiết kế không đổi, chỉ chỉnh nét thành nét đơn đen.</li>
+<li><b>③ Bản nộp cuối</b> — Bản vẽ nét đen trắng thực sự đã nộp để đăng ký bản quyền. Bỏ màu, chỉ giữ lại hình dáng.</li>
+</ul></div>
+
+<section id="haru"><h2>Trợ lý Haru<span class="reg">C-2026-065434</span></h2>
+<p class="sub">Hai búi tóc trên đỉnh đầu, tóc dài thẳng, áo blouse nghiên cứu dài khoác trên áo hoodie có túi.</p>
+<div class="steps">
+<figure class="step" style="margin:0"><div class="art"><img src="images/copyright/haru_1_original.webp" alt="Bản thiết kế gốc cuối của trợ lý Haru. Chính diện, bên hông, sau lưng, nét như bút chì" loading="lazy"></div><figcaption class="body"><div class="no">①</div><h3>Bản gốc cuối</h3><div class="row"><a class="btn" href="images/_sheets/copyright/haru_1_original.png" download>PNG gốc</a></div></figcaption></figure>
+<figure class="step" style="margin:0"><div class="art"><img src="images/copyright/haru_2_process.webp" alt="Màn hình hội thoại khi đưa bản gốc của trợ lý Haru vào Qwen3.8-Max và yêu cầu chỉnh thành nét đơn đen" loading="lazy"></div><figcaption class="body"><div class="no">②</div><h3>Quá trình tạo</h3><div class="row"><a class="btn" href="images/_sheets/copyright/haru_2_process.png" download>PNG gốc</a></div></figcaption></figure>
+<figure class="step wide" style="margin:0"><div class="art"><img src="images/copyright/haru_3_registered.webp" alt="Bản nộp cuối của trợ lý Haru. Bản nét đen trắng chính diện, bên hông, sau lưng" loading="lazy"></div><figcaption class="body"><div class="no">③</div><h3>Bản nộp cuối (bản đăng ký)</h3><div class="row"><a class="btn" href="images/_sheets/copyright/haru_3_registered.png" download>PNG gốc</a></div></figcaption></figure>
+</div></section>
+
+<section id="sia"><h2>Thực tập sinh Sia<span class="reg">C-2026-065432</span></h2>
+<p class="sub">Tóc dài thẳng không đính đạo cụ, váy tạp dề với nơ ở cổ, nơ lớn sau lưng.</p>
+<div class="steps">
+<figure class="step" style="margin:0"><div class="art"><img src="images/copyright/sia_1_original.webp" alt="Bản thiết kế gốc cuối của thực tập sinh Sia. Chính diện, bên hông, sau lưng" loading="lazy"></div><figcaption class="body"><div class="no">①</div><h3>Bản gốc cuối</h3><div class="row"><a class="btn" href="images/_sheets/copyright/sia_1_original.png" download>PNG gốc</a></div></figcaption></figure>
+<figure class="step" style="margin:0"><div class="art"><img src="images/copyright/sia_2_process.webp" alt="Màn hình hội thoại khi chỉnh bản gốc của thực tập sinh Sia thành nét đơn đen bằng Qwen3.8-Max" loading="lazy"></div><figcaption class="body"><div class="no">②</div><h3>Quá trình tạo</h3><div class="row"><a class="btn" href="images/_sheets/copyright/sia_2_process.png" download>PNG gốc</a></div></figcaption></figure>
+<figure class="step wide" style="margin:0"><div class="art"><img src="images/copyright/sia_3_registered.webp" alt="Bản nộp cuối của thực tập sinh Sia. Bản nét đen trắng chính diện, bên hông, sau lưng" loading="lazy"></div><figcaption class="body"><div class="no">③</div><h3>Bản nộp cuối (bản đăng ký)</h3><div class="row"><a class="btn" href="images/_sheets/copyright/sia_3_registered.png" download>PNG gốc</a></div></figcaption></figure>
+</div></section>
+
+<section id="moa"><h2>Thực tập sinh Moa<span class="reg">C-2026-065433</span></h2>
+<p class="sub">Băng đô bèo trắng và nơ trắng trên tai trái, áo cardigan và tạp dề bèo.</p>
+<div class="steps">
+<figure class="step" style="margin:0"><div class="art"><img src="images/copyright/moa_1_original.webp" alt="Bản thiết kế gốc cuối của thực tập sinh Moa. Chính diện, bên hông, sau lưng" loading="lazy"></div><figcaption class="body"><div class="no">①</div><h3>Bản gốc cuối</h3><div class="row"><a class="btn" href="images/_sheets/copyright/moa_1_original.png" download>PNG gốc</a></div></figcaption></figure>
+<figure class="step" style="margin:0"><div class="art"><img src="images/copyright/moa_2_process.webp" alt="Màn hình hội thoại khi chỉnh bản gốc của thực tập sinh Moa thành nét đơn đen bằng Qwen3.8-Max" loading="lazy"></div><figcaption class="body"><div class="no">②</div><h3>Quá trình tạo</h3><div class="row"><a class="btn" href="images/_sheets/copyright/moa_2_process.png" download>PNG gốc</a></div></figcaption></figure>
+<figure class="step wide" style="margin:0"><div class="art"><img src="images/copyright/moa_3_registered.webp" alt="Bản nộp cuối của thực tập sinh Moa. Bản nét đen trắng chính diện, bên hông, sau lưng" loading="lazy"></div><figcaption class="body"><div class="no">③</div><h3>Bản nộp cuối (bản đăng ký)</h3><div class="row"><a class="btn" href="images/_sheets/copyright/moa_3_registered.png" download>PNG gốc</a></div></figcaption></figure>
+</div></section>
+
+<section id="doctor"><h2>Tiến sĩ<span class="reg">C-2026-065435</span></h2>
+<p class="sub">Tóc dựng xù, đuôi tóc buộc ra sau, lông mày đậm, kính tròn (mặc định — khi vui thì đeo kính vuông xanh ngọc), áo blouse nghiên cứu khoác trên gi-lê.</p>
+<div class="steps">
+<figure class="step" style="margin:0"><div class="art"><img src="images/copyright/doctor_1_original.webp" alt="Bản thiết kế gốc cuối của Tiến sĩ. Chính diện, bên hông, sau lưng" loading="lazy"></div><figcaption class="body"><div class="no">①</div><h3>Bản gốc cuối</h3><div class="row"><a class="btn" href="images/_sheets/copyright/doctor_1_original.png" download>PNG gốc</a></div></figcaption></figure>
+<figure class="step" style="margin:0"><div class="art"><img src="images/copyright/doctor_2_process.webp" alt="Màn hình hội thoại khi chỉnh bản gốc của Tiến sĩ thành nét đơn đen bằng Qwen3.8-Max" loading="lazy"></div><figcaption class="body"><div class="no">②</div><h3>Quá trình tạo</h3><div class="row"><a class="btn" href="images/_sheets/copyright/doctor_2_process.png" download>PNG gốc</a></div></figcaption></figure>
+<figure class="step wide" style="margin:0"><div class="art"><img src="images/copyright/doctor_3_registered.webp" alt="Bản nộp cuối của Tiến sĩ. Bản nét đen trắng chính diện, bên hông, sau lưng" loading="lazy"></div><figcaption class="body"><div class="no">③</div><h3>Bản nộp cuối (bản đăng ký)</h3><div class="row"><a class="btn" href="images/_sheets/copyright/doctor_3_registered.png" download>PNG gốc</a></div></figcaption></figure>
+</div></section>
+
+<section id="jupanbot"><h2>AbaBot<span class="reg">C-2026-065436</span></h2>
+<p class="sub">Mặt màn hình và ăng-ten, tay đốt, bàn tính cầm trong tay, bánh xích.</p>
+<div class="steps">
+<figure class="step" style="margin:0"><div class="art"><img src="images/copyright/jupanbot_1_original.webp" alt="Bản thiết kế gốc cuối của AbaBot. Chính diện, bên hông, sau lưng" loading="lazy"></div><figcaption class="body"><div class="no">①</div><h3>Bản gốc cuối</h3><div class="row"><a class="btn" href="images/_sheets/copyright/jupanbot_1_original.png" download>PNG gốc</a></div></figcaption></figure>
+<figure class="step" style="margin:0"><div class="art"><img src="images/copyright/jupanbot_2_process.webp" alt="Màn hình hội thoại khi chỉnh bản gốc của AbaBot thành nét đơn đen bằng Qwen3.8-Max" loading="lazy"></div><figcaption class="body"><div class="no">②</div><h3>Quá trình tạo</h3><div class="row"><a class="btn" href="images/_sheets/copyright/jupanbot_2_process.png" download>PNG gốc</a></div></figcaption></figure>
+<figure class="step wide" style="margin:0"><div class="art"><img src="images/copyright/jupanbot_3_registered.webp" alt="Bản nộp cuối của AbaBot. Bản nét đen trắng chính diện, bên hông, sau lưng" loading="lazy"></div><figcaption class="body"><div class="no">③</div><h3>Bản nộp cuối (bản đăng ký)</h3><div class="row"><a class="btn" href="images/_sheets/copyright/jupanbot_3_registered.png" download>PNG gốc</a></div></figcaption></figure>
+</div></section>
+
+<section id="fruitfly"><h2>Ruồi giấm<span class="reg">C-2026-065437</span></h2>
+<p class="sub">Mũ bảo hộ kính chụp kín và ống nối ra phía sau, cánh trong suốt, áo blouse nghiên cứu, bụng có đốt.</p>
+<div class="steps">
+<figure class="step" style="margin:0"><div class="art"><img src="images/copyright/fruitfly_1_original.webp" alt="Bản thiết kế gốc cuối của Ruồi giấm. Chính diện, bên hông, sau lưng" loading="lazy"></div><figcaption class="body"><div class="no">①</div><h3>Bản gốc cuối</h3><div class="row"><a class="btn" href="images/_sheets/copyright/fruitfly_1_original.png" download>PNG gốc</a></div></figcaption></figure>
+<figure class="step" style="margin:0"><div class="art"><img src="images/copyright/fruitfly_2_process.webp" alt="Màn hình hội thoại khi chỉnh bản gốc của Ruồi giấm thành nét đơn đen bằng Qwen3.8-Max" loading="lazy"></div><figcaption class="body"><div class="no">②</div><h3>Quá trình tạo</h3><div class="row"><a class="btn" href="images/_sheets/copyright/fruitfly_2_process.png" download>PNG gốc</a></div></figcaption></figure>
+<figure class="step wide" style="margin:0"><div class="art"><img src="images/copyright/fruitfly_3_registered.webp" alt="Bản nộp cuối của Ruồi giấm. Bản nét đen trắng chính diện, bên hông, sau lưng" loading="lazy"></div><figcaption class="body"><div class="no">③</div><h3>Bản nộp cuối (bản đăng ký)</h3><div class="row"><a class="btn" href="images/_sheets/copyright/fruitfly_3_registered.png" download>PNG gốc</a></div></figcaption></figure>
+</div></section>
+
+</main>
+<footer><div class="box" style="margin:0 0 16px;color:var(--fg)"><b>Thông tin bản quyền</b><br>
+Bản thiết kế nhân vật (đen trắng) của sáu nhân vật trên đã được đăng ký bản quyền tại Cục Bản quyền Hàn Quốc (số đăng ký C-2026-065432 ~ C-2026-065437). Trợ lý Haru và Sia·Moa (bộ đôi) đang nộp đơn đăng ký nhãn hiệu lên Cục Sở hữu trí tuệ và đang được thẩm định (<a href="trademark.html">Bản phác đăng ký nhãn hiệu</a>).<br>
+Bản quyền tranh và thiết lập nhân vật thuộc về chủ phòng thí nghiệm (<a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">Ahn Sangsun</a>), không được dùng vì mục đích thương mại khi chưa có sự cho phép.</div>
+Bản PNG gốc nằm trong <code>images/_sheets/copyright/</code>, còn bản WebP để hiển thị nằm trong <code>images/copyright/</code>.</footer>
+</body></html>
