@@ -14,7 +14,7 @@ reference_images: [refs/original/teacher_sheet_pixel.png, refs/original/teacher_
 |---|---|
 | 이름 (한국어) | **작화선생** |
 | 외국어판 | Drawing Teacher |
-| 나이 | **30대 후반** 성인 여성 |
+| 나이 | **20대 후반** 성인 여성 |
 | 세계관 내 호칭 | 선생님 (교사 겸 모델) |
 | 성격 | 차분하고 정확함. 칭찬은 짧게, 고칠 곳은 분명하게 짚음 |
 | 기본 자리 | 드로잉 교실의 교사. 하루·시아·모아와 나란히 모델로도 선다 |
