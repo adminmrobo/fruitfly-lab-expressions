@@ -5,7 +5,7 @@
 import json,os,sys
 from PIL import Image
 A=sys.argv[1];R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))
-WHO=[('haru','하루'),('moa','모아'),('sia','시아'),('teacher','작화선생')];G='https://github.com/adminmrobo/drawing_lab_engine_part02';B='asset-parts'
+WHO=[('haru','하루'),('moa','모아'),('sia','시아'),('teacher','작화선생')];G='https://github.com/adminmrobo/drawing_lab_engine_part02';B='main'
 GR=[('얼굴',['face','eye','ear','neck']),('머리카락',['hair_front','hair_side','hair_back','hair_base','hair_bun','hair_ahoge']),('장식',['headband','ribbon','earring','pencil']),('몸',['torso','upperarm','forearm','hand','thigh','shin','foot']),('옷',['tee','shorts'])]
 D={k:json.load(open(f'{A}/{k}/parts.json')) for k,_ in WHO};J=[];NM={}
 for k,n in WHO:

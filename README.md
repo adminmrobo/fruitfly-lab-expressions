@@ -125,7 +125,7 @@ specs/motions/PROMPTS.md, PROMPTS_v1.1.md  캐릭터별 생성 프롬프트
 
 하루·모아·시아·작화선생의 전신을 같은 이름의 2D 파츠와 3D 파츠로 나눈 구성표입니다. 화면: [`parts3d.html`](parts3d.html) · 목록: [`specs/parts3d/parts3d.json`](specs/parts3d/parts3d.json)
 
-- 이 저장소에는 구성표(`images/parts3d/`)만 둡니다. 파츠 그림과 GLB 원본은 [drawing_lab_engine_part02의 asset-parts 브랜치](https://github.com/adminmrobo/drawing_lab_engine_part02/tree/asset-parts/asset_parts)에 있습니다.
+- 이 저장소에는 구성표(`images/parts3d/`)만 둡니다. 파츠 그림과 GLB 원본은 [drawing_lab_engine_part02의 asset_parts 폴더](https://github.com/adminmrobo/drawing_lab_engine_part02/tree/main/asset_parts)에 있습니다.
 - 다시 만들기: `python3 specs/parts3d/build.py <엔진 저장소의 asset_parts 폴더>`
 
 ## 1:1 연결 규칙

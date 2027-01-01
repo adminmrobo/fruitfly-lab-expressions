@@ -1,7 +1,7 @@
 {
  "version": "1.0",
  "date": "2027-01-01",
- "source": "https://github.com/adminmrobo/drawing_lab_engine_part02/tree/asset-parts/asset_parts",
+ "source": "https://github.com/adminmrobo/drawing_lab_engine_part02/tree/main/asset_parts",
  "unit": "m",
  "axes": "Y 위, +Z 앞, +X 캐릭터 왼쪽",
  "characters": [
@@ -9,7 +9,7 @@
    "key": "haru",
    "name": "하루",
    "sheet": "images/parts3d/haru_sheet.webp",
-   "glb": "https://github.com/adminmrobo/drawing_lab_engine_part02/raw/asset-parts/asset_parts/haru/haru_parts.glb",
+   "glb": "https://github.com/adminmrobo/drawing_lab_engine_part02/raw/main/asset_parts/haru/haru_parts.glb",
    "glb_mb": 10.6,
    "parts": [
     {
@@ -391,7 +391,7 @@
    "key": "moa",
    "name": "모아",
    "sheet": "images/parts3d/moa_sheet.webp",
-   "glb": "https://github.com/adminmrobo/drawing_lab_engine_part02/raw/asset-parts/asset_parts/moa/moa_parts.glb",
+   "glb": "https://github.com/adminmrobo/drawing_lab_engine_part02/raw/main/asset_parts/moa/moa_parts.glb",
    "glb_mb": 11.3,
    "parts": [
     {
@@ -760,7 +760,7 @@
    "key": "sia",
    "name": "시아",
    "sheet": "images/parts3d/sia_sheet.webp",
-   "glb": "https://github.com/adminmrobo/drawing_lab_engine_part02/raw/asset-parts/asset_parts/sia/sia_parts.glb",
+   "glb": "https://github.com/adminmrobo/drawing_lab_engine_part02/raw/main/asset_parts/sia/sia_parts.glb",
    "glb_mb": 10.4,
    "parts": [
     {
@@ -1138,7 +1138,7 @@
    "key": "teacher",
    "name": "작화선생",
    "sheet": "images/parts3d/teacher_sheet.webp",
-   "glb": "https://github.com/adminmrobo/drawing_lab_engine_part02/raw/asset-parts/asset_parts/teacher/teacher_parts.glb",
+   "glb": "https://github.com/adminmrobo/drawing_lab_engine_part02/raw/main/asset_parts/teacher/teacher_parts.glb",
    "glb_mb": 10.2,
    "parts": [
     {
